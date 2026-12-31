@@ -86,7 +86,7 @@ You need:
 - `git`, which also restores an exercise when you reset it.
 - On Linux, a C toolchain and linker: `build-essential`, or what your distribution calls it.
 - Basic Rust: structs, traits, closures and borrowing. If these are new to you, do rustlings first.
-- Disk space for build output: about 2 GB for Bevy, and a little over 100 MB more for each exercise that you check.
+- Disk space for build output: about 2 GB for Bevy, and 10 to 20 MB more for each exercise that you check, so about 6 GB for the whole course. On Windows, where Bevy is linked into every exercise, allow a little over 100 MB for each one.
 
 Clone the course and start it:
 
@@ -100,7 +100,7 @@ The first check compiles Bevy, which takes a few minutes on a laptop. After that
 
 To type `bevy-rustling` instead of `cargo run -p bevy-rustling`, install the runner with `cargo install --path runner`. Run it from the course folder.
 
-The build output of a chapter that you have finished can be deleted without compiling Bevy again: `cargo clean -p ch05_commands` does it for chapter 05.
+On Linux and macOS the runner builds Bevy once as a shared library, and every exercise links to it. Setting `BEVY_RUSTLING_DYNAMIC=0` links Bevy into each exercise instead, and `BEVY_RUSTLING_DYNAMIC=1` asks for the shared library on Windows. The build output of a chapter that you have finished can be deleted without compiling Bevy again: `cargo clean -p ch05_commands` does it for chapter 05.
 
 ## Watch mode
 

@@ -134,8 +134,10 @@ cargo run -p bevy-rustling -- dev check --chapter 07_observers -v
 cargo run -p bevy-rustling -- dev check
 ```
 
-`BEVY_RUSTLING_DYNAMIC=1` (for the runner) or `--features bevy/dynamic_linking`
-(for cargo) halves relink time. It is optional and off by default.
+On Linux and macOS the runner builds Bevy as a shared library (`--features
+bevy/dynamic_linking`), which keeps an exercise to a few megabytes and halves relink
+time. `BEVY_RUSTLING_DYNAMIC=0` turns it off; `=1` turns it on for Windows. A full
+`dev check` leaves about 8 GB in `target`.
 
 Build times on the 72-core build host: first build about 65 s, then about 1.5 s to
 rebuild and relink one exercise (0.75 s dynamic). Expect several minutes for the

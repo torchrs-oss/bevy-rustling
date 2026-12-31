@@ -36,9 +36,16 @@ pub struct BuildOptions {
     pub jobs: Option<usize>,
 }
 
-/// Opt-in faster relinking: `BEVY_RUSTLING_DYNAMIC=1` builds Bevy as a shared library.
+/// Bevy is built once as a shared library and every exercise links to it, so an
+/// exercise is a few megabytes and not Bevy over again. That is the default on
+/// Linux and macOS. `BEVY_RUSTLING_DYNAMIC=0` links Bevy into each exercise
+/// instead, and `BEVY_RUSTLING_DYNAMIC=1` asks for the shared library on Windows,
+/// where it is off by default.
 fn dynamic_linking() -> bool {
-    std::env::var_os("BEVY_RUSTLING_DYNAMIC").is_some_and(|v| v != "0" && !v.is_empty())
+    match std::env::var("BEVY_RUSTLING_DYNAMIC") {
+        Ok(v) if !v.is_empty() => v != "0",
+        _ => !cfg!(windows),
+    }
 }
 
 /// Cargo sets up the dynamic library search path for `cargo run`; we launch the

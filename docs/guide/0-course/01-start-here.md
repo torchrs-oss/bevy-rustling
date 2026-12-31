@@ -47,7 +47,7 @@ $ bevy-rustling
 The first check compiles Bevy and everything Bevy depends on. That is a game engine and a few hundred libraries, compiled with optimization, so it takes minutes on a laptop. Cargo keeps the result in the `target` folder. After that, only the exercise you changed is compiled again, which takes seconds.
 
 > [!NOTE]
-> The `target` folder grows as you work, because each exercise becomes a program with Bevy inside it. Expect about two gigabytes for Bevy and the first exercises, and roughly a hundred megabytes for each one after that. When you have finished a chapter, `cargo clean -p ch00_intro` deletes the programs of that chapter and keeps Bevy. Use the name of the chapter's folder with `ch` in front.
+> The `target` folder grows as you work. On Linux and macOS, Bevy is built once as a shared library that every exercise uses: expect about two gigabytes for Bevy, and ten to twenty megabytes for each exercise after that. On Windows, each exercise becomes a program with Bevy inside it, which takes roughly a hundred megabytes for each one. When you have finished a chapter, `cargo clean -p ch00_intro` deletes the programs of that chapter and keeps Bevy. Use the name of the chapter's folder with `ch` in front.
 
 ## What the watch mode shows
 
