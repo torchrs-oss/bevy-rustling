@@ -1,0 +1,75 @@
+title = "Queries"
+intro = """
+Welcome to the sheepdog trial! Queries are how systems find and change data in
+the World. You will learn to fetch and mutate components, filter entities,
+cope with optional parts, look entities up by ID, and compare them in pairs,
+until every sheep is safely in the pen.
+"""
+
+[[exercise]]
+name = "queries1"
+mode = "test"
+hint = """
+`&Position` only lets you look. Ask for `&mut Position` instead, loop over
+`&mut query`, and mark both the `query` parameter and the `position` binding `mut`.
+"""
+
+[[exercise]]
+name = "queries2"
+mode = "test"
+hint = """
+Filters go in the second type parameter of `Query`. `walk_on` needs a `With` and
+a `Without` in a tuple. In `bark`, a tuple means "all of these"; `Or<(..)>` means
+"any of these", and can itself sit in a tuple next to a `With`.
+"""
+
+[[exercise]]
+name = "queries3"
+mode = "test"
+hint = """
+Change the query data to `Option<&Ribbon>` and `Has<BlackWool>`. The first gives
+you an `Option` to unwrap with a default, the second a `bool` to test.
+"""
+
+[[exercise]]
+name = "queries4"
+mode = "test"
+hint = """
+Add `Entity` to the sheep query of `pick_stray`; `sheep.iter().max_by_key(..)`
+finds the easternmost one. In `steer`, `sheep.get(id)` returns `Err` when that
+sheep no longer exists. Remember to handle `Chasing(None)` too.
+"""
+
+[[exercise]]
+name = "queries5"
+mode = "test"
+hint = """
+In `obey`, replace each `Query` by a `Single`; the loops disappear. `judge` must
+run even with 0 or 2 dogs, so give it an ordinary `Query` for the dogs and
+`match` on `.single()`.
+"""
+
+[[exercise]]
+name = "queries6"
+mode = "test"
+hint = """
+Drop `.matched()`. Each item is then a `Result`: `Ok` carries the name, `Err`
+means that sheep did not answer.
+"""
+
+[[exercise]]
+name = "queries7"
+mode = "test"
+hint = """
+After resetting the counts, use `sheep.iter_combinations_mut::<2>()` with a
+`while let ... = pairs.fetch_next()` loop. `i32::abs_diff` measures the gap.
+"""
+
+[[exercise]]
+name = "queries8"
+mode = "test"
+hint = """
+`Single<&Pen>` for the pen. `herd`: filter with `Or`, and query `&mut Position`,
+`Option<&Pace>`, `Has<Lame>` and `Option<&mut Nap>`. `whistle`: ask for `Entity`,
+ignore animals already home, then `max_by_key`. `keep_score`: filter and `count()`.
+"""

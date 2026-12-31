@@ -1,0 +1,80 @@
+title = "UI, Widgets, Picking"
+intro = """
+Upwards & Sons, makers of fine elevators, need a control panel, and you are going
+to build it: a layout that fits every screen, a display with styled text, buttons
+that can be clicked, a slider, a checkbox, and a panel that works without touching
+it at all. You will not see any of it, because this course runs without a window.
+But layout, picking and focus are real: the tests measure the nodes and move a
+simulated finger. To see widgets on a screen, run the official examples, such as
+https://github.com/bevyengine/bevy/blob/v0.20.1/examples/ui/widgets/standard_widgets.rs
+"""
+
+[[exercise]]
+name = "ui1"
+mode = "test"
+hint = """
+The panel and the display only need another unit. The interesting one is the alarm:
+`percent(10)` would be a tenth of its *parent*, and the panel is not as high as the
+screen. Which unit ignores the parent?
+"""
+
+[[exercise]]
+name = "ui2"
+mode = "test"
+hint = """
+Go from the outside in, one test at a time. The panel needs a direction, padding and
+a gap. `Floors` needs `flex_grow` to claim the free space, and then five fields in
+total. One of the four directions puts the first child at the bottom. `Doors` is a row
+already and needs just one field.
+"""
+
+[[exercise]]
+name = "ui3"
+mode = "test"
+hint = """
+A `TextSpan` replaces the `Text` on both children, but not on the root. The number
+gets two more components, `TextFont` and `TextColor`. `update_display` finds nothing
+now, because its queries still ask for `Text` (and a `Single` that finds nothing
+silently skips the system).
+"""
+
+[[exercise]]
+name = "ui4"
+mode = "test"
+hint = """
+There is one small change per rule. The glass needs one more component. In
+`call_floor`, `original_event_target()` is the label if the letters were hit, so use
+the field that says where the click is right now. To stop the click there, the
+parameter has to be `mut click`, as with any propagating event.
+"""
+
+[[exercise]]
+name = "ui5"
+mode = "test"
+hint = """
+Import `Activate` and `Button` from `bevy::ui_widgets`, and `InteractionDisabled` from
+`bevy::ui`. The observer keeps its shape, only the event type changes. To disable just
+one button, keep the `EntityCommands` that `spawn` returns in a variable, and insert
+the marker inside an `if`.
+"""
+
+[[exercise]]
+name = "ui6"
+mode = "test"
+hint = """
+`change.source` is the widget, so `commands.entity(change.source)` is where the new
+value goes. For the slider, compute the clamped value first (`f32::max`), and use it
+for both the `SliderValue` and the motor. Only the motor has to wait for `is_final`.
+"""
+
+[[exercise]]
+name = "ui7"
+mode = "test"
+hint = """
+Take it rule by rule; each has its own test. Two containers inside the panel, one for
+the doors and one for the floors, make both the layout and the tab groups easy: the
+order of a `TabGroup` is independent of its place on the screen. The floors are
+spawned from 4 to 1, so they need different tab indices. A button without a
+`TabIndex` is skipped. The events bubble, so one global observer per event is
+enough, as long as it ignores entities that are not buttons.
+"""

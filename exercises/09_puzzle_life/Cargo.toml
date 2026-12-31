@@ -1,0 +1,44 @@
+[package]
+name = "ch09_puzzle_life"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "life1"
+path = "life1.rs"
+
+[[bin]]
+name = "life1_sol"
+path = "../../solutions/09_puzzle_life/life1.rs"
+
+[[bin]]
+name = "life2"
+path = "life2.rs"
+
+[[bin]]
+name = "life2_sol"
+path = "../../solutions/09_puzzle_life/life2.rs"
+
+[[bin]]
+name = "life3"
+path = "life3.rs"
+
+[[bin]]
+name = "life3_sol"
+path = "../../solutions/09_puzzle_life/life3.rs"
+
+[[bin]]
+name = "life4"
+path = "life4.rs"
+
+[[bin]]
+name = "life4_sol"
+path = "../../solutions/09_puzzle_life/life4.rs"

@@ -1,0 +1,69 @@
+title = "Commands"
+intro = """
+You are apprenticed to a wizard with a summoning circle. Systems don't create
+or destroy things on the spot: they write orders called `Commands`. Learn to
+spawn, change and banish entities, what "deferred" really means, how to survive
+orders that fail, and how to write your own commands, even delayed ones.
+"""
+
+[[exercise]]
+name = "commands1"
+mode = "test"
+hint = """
+A `for place in 0..5` loop with `commands.spawn(..)` handles the candles.
+For the familiar, keep what `spawn(..).id()` returns and hand it to
+`commands.insert_resource(..)`.
+"""
+
+[[exercise]]
+name = "commands2"
+mode = "test"
+hint = """
+You don't need a query to reach something you just spawned. `spawn` returns
+its `EntityCommands`, so you can chain another order onto it (don't add `Bound`
+to the `spawn` itself). Keep the loop:
+it still deals with the strays.
+"""
+
+[[exercise]]
+name = "commands3"
+mode = "test"
+hint = """
+Replace the `spawn` with `commands.entity(apprentice)` and chain `.remove::<..>()`
+and `.insert(..)`. `remove` accepts a tuple of component types.
+"""
+
+[[exercise]]
+name = "commands4"
+mode = "test"
+hint = """
+The system needs two new things: a `Commands` parameter, and `Entity` in the
+query so you know whom to banish. Then `commands.entity(..).despawn()`.
+"""
+
+[[exercise]]
+name = "commands5"
+mode = "test"
+hint = """
+Checking `get_entity` first is not enough: the exiled spirit still exists while
+the system runs. Use the forgiving version of `insert`.
+"""
+
+[[exercise]]
+name = "commands6"
+mode = "test"
+hint = """
+Inside `apply`, use `world.resource_mut::<Mana>()` to check and pay, then
+`world.spawn(..)`. In the ritual, `commands.queue(SummonGolem { cost })` for
+every order, without looking at the mana there.
+"""
+
+[[exercise]]
+name = "commands7"
+mode = "test"
+hint = """
+Spawn the portal with plain `commands` and keep its id, then call
+`commands.delayed()`. Keep the demon's id from the delayed spawn. For the
+chronicle: `delayed.secs(3.0).queue(|world: &mut World| { .. })` with
+`world.resource_mut::<Chronicle>()`.
+"""

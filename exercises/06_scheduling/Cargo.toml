@@ -1,0 +1,68 @@
+[package]
+name = "ch06_scheduling"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "scheduling1"
+path = "scheduling1.rs"
+
+[[bin]]
+name = "scheduling1_sol"
+path = "../../solutions/06_scheduling/scheduling1.rs"
+
+[[bin]]
+name = "scheduling2"
+path = "scheduling2.rs"
+
+[[bin]]
+name = "scheduling2_sol"
+path = "../../solutions/06_scheduling/scheduling2.rs"
+
+[[bin]]
+name = "scheduling3"
+path = "scheduling3.rs"
+
+[[bin]]
+name = "scheduling3_sol"
+path = "../../solutions/06_scheduling/scheduling3.rs"
+
+[[bin]]
+name = "scheduling4"
+path = "scheduling4.rs"
+
+[[bin]]
+name = "scheduling4_sol"
+path = "../../solutions/06_scheduling/scheduling4.rs"
+
+[[bin]]
+name = "scheduling5"
+path = "scheduling5.rs"
+
+[[bin]]
+name = "scheduling5_sol"
+path = "../../solutions/06_scheduling/scheduling5.rs"
+
+[[bin]]
+name = "scheduling6"
+path = "scheduling6.rs"
+
+[[bin]]
+name = "scheduling6_sol"
+path = "../../solutions/06_scheduling/scheduling6.rs"
+
+[[bin]]
+name = "scheduling7"
+path = "scheduling7.rs"
+
+[[bin]]
+name = "scheduling7_sol"
+path = "../../solutions/06_scheduling/scheduling7.rs"

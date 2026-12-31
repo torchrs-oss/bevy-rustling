@@ -1,0 +1,68 @@
+[package]
+name = "ch05_commands"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "commands1"
+path = "commands1.rs"
+
+[[bin]]
+name = "commands1_sol"
+path = "../../solutions/05_commands/commands1.rs"
+
+[[bin]]
+name = "commands2"
+path = "commands2.rs"
+
+[[bin]]
+name = "commands2_sol"
+path = "../../solutions/05_commands/commands2.rs"
+
+[[bin]]
+name = "commands3"
+path = "commands3.rs"
+
+[[bin]]
+name = "commands3_sol"
+path = "../../solutions/05_commands/commands3.rs"
+
+[[bin]]
+name = "commands4"
+path = "commands4.rs"
+
+[[bin]]
+name = "commands4_sol"
+path = "../../solutions/05_commands/commands4.rs"
+
+[[bin]]
+name = "commands5"
+path = "commands5.rs"
+
+[[bin]]
+name = "commands5_sol"
+path = "../../solutions/05_commands/commands5.rs"
+
+[[bin]]
+name = "commands6"
+path = "commands6.rs"
+
+[[bin]]
+name = "commands6_sol"
+path = "../../solutions/05_commands/commands6.rs"
+
+[[bin]]
+name = "commands7"
+path = "commands7.rs"
+
+[[bin]]
+name = "commands7_sol"
+path = "../../solutions/05_commands/commands7.rs"

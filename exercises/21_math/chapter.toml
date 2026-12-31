@@ -1,0 +1,71 @@
+title = "Math, Shapes, Curves, Color"
+intro = """
+The billiards hall is falling apart: balls ignore cushions, the referee is
+blind and the scoreboard is dark. Fix it with vectors and directions,
+rotations, shapes and their measurements, bounding circles, ray casts,
+easing curves and colour mixing. Nothing is drawn: it is all numbers.
+"""
+
+[[exercise]]
+name = "math1"
+mode = "test"
+hint = """
+`Dir2::new(target - cue)` gives a `Result`; `.ok()` turns it into an `Option`,
+and a `Dir2` times the speed is the velocity. In `bounce`, the ball is heading
+into the cushion when `velocity.dot(*normal)` is negative; `reflect` does the rest.
+"""
+
+[[exercise]]
+name = "math2"
+mode = "test"
+hint = """
+`Rot2::degrees(angle) * aim` turns a `Dir2`; a negative angle turns clockwise.
+For the ball: `velocity.0.extend(0.0)` makes a `Vec3`, `try_normalize` copes with
+a resting ball, and the new turn goes on the LEFT:
+`Quat::from_axis_angle(..) * transform.rotation`.
+"""
+
+[[exercise]]
+name = "math3"
+mode = "test"
+hint = """
+`Circle::new` wants a radius. In `survey`, call `area()` and `perimeter()` on
+`felt.0`, and add up `ball.0.area()` over the query with `.iter().map(..).sum()`.
+"""
+
+[[exercise]]
+name = "math4"
+mode = "test"
+hint = """
+Each `BoundingCircle::new(centre, radius)` needs the right radius. For a kiss
+both balls keep theirs. For a pot, make an `Aabb2d` for the pocket (it wants the
+centre and HALF the size) and a circle for the ball, and see whether they intersect.
+"""
+
+[[exercise]]
+name = "math5"
+mode = "test"
+hint = """
+Grow the target: its radius is the two balls' radii added. Then use
+`filter_map` to collect every hit, and `min_by` with `f32::total_cmp` on the
+distances to keep the closest.
+"""
+
+[[exercise]]
+name = "math6"
+mode = "test"
+hint = """
+Start from `EaseFunction::Linear`, call `.ping_pong()`, then `.forever()`
+and unwrap both. For the strike, return an `EasingCurve::new(SOFT, HARD, ..)`.
+You only build the curves: the tests and `main` do the sampling.
+"""
+
+[[exercise]]
+name = "math7"
+mode = "test"
+hint = """
+Blue's share is `blue / (red + blue)` as `f32`; watch out for 0-0. Convert both
+team colours with `Oklaba::from` before `mix`, and `.into()` the result. For the
+banner, sample an `EasingCurve` from 1.0 to 0.0 at `age / FADE_SECONDS` and pass
+it to `set_alpha`.
+"""

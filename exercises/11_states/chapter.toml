@@ -1,0 +1,65 @@
+title = "States"
+intro = """
+The arcade cabinet needs repairs! Learn Bevy's state machine: screens, the
+moments between them, entities that belong to a screen, sub-states and more.
+States need `StatesPlugin` (part of `DefaultPlugins`, not `MinimalPlugins`).
+A `NextState` set before an `app.update()` is applied by that one update; set
+from a system in `Update`, it is applied by the following update.
+"""
+
+[[exercise]]
+name = "states1"
+mode = "test"
+hint = """
+`app.init_state::<Screen>()` creates the state, `next.set(..)` requests a switch, and
+`.run_if(in_state(..))` limits a system to one state.
+"""
+
+[[exercise]]
+name = "states2"
+mode = "test"
+hint = """
+`StateTransition` runs right after `PreUpdate` and before `Update`. In which schedule
+could the button be read so the request is filed before the switch happens?
+"""
+
+[[exercise]]
+name = "states3"
+mode = "test"
+hint = """
+Use the `OnEnter(..)`, `OnExit(..)` and `OnTransition { exited: .., entered: .. }`
+schedules as the first argument of `add_systems`, one system each.
+"""
+
+[[exercise]]
+name = "states4"
+mode = "test"
+hint = """
+Add `DespawnOnExit(..)` to the tuple each ghost is spawned with, naming the state
+whose end should remove it.
+"""
+
+[[exercise]]
+name = "states5"
+mode = "test"
+hint = """
+`set` re-enters the current state, `set_if_different` ignores a request for it.
+Which of the two inputs wants which behaviour?
+"""
+
+[[exercise]]
+name = "states6"
+mode = "test"
+hint = """
+Derive `SubStates` instead of `States`, put `#[source(Screen = Screen::Playing)]`
+under the derive, and register it with `add_sub_state`.
+"""
+
+[[exercise]]
+name = "states7"
+mode = "test"
+hint = """
+In `compute`, `matches!(..)` plus `bool::then_some` is handy; `Playing { .. }` matches
+any level. Register with `add_computed_state`, then use `InGame` for `OnEnter`,
+`DespawnOnExit` and `in_state`. If the HUD gets replaced, reread "One catch".
+"""

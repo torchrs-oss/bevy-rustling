@@ -1,0 +1,60 @@
+[package]
+name = "ch30_one_shot"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "one_shot1"
+path = "one_shot1.rs"
+
+[[bin]]
+name = "one_shot1_sol"
+path = "../../solutions/30_one_shot/one_shot1.rs"
+
+[[bin]]
+name = "one_shot2"
+path = "one_shot2.rs"
+
+[[bin]]
+name = "one_shot2_sol"
+path = "../../solutions/30_one_shot/one_shot2.rs"
+
+[[bin]]
+name = "one_shot3"
+path = "one_shot3.rs"
+
+[[bin]]
+name = "one_shot3_sol"
+path = "../../solutions/30_one_shot/one_shot3.rs"
+
+[[bin]]
+name = "one_shot4"
+path = "one_shot4.rs"
+
+[[bin]]
+name = "one_shot4_sol"
+path = "../../solutions/30_one_shot/one_shot4.rs"
+
+[[bin]]
+name = "one_shot5"
+path = "one_shot5.rs"
+
+[[bin]]
+name = "one_shot5_sol"
+path = "../../solutions/30_one_shot/one_shot5.rs"
+
+[[bin]]
+name = "one_shot6"
+path = "one_shot6.rs"
+
+[[bin]]
+name = "one_shot6_sol"
+path = "../../solutions/30_one_shot/one_shot6.rs"

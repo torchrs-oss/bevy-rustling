@@ -1,0 +1,60 @@
+title = "Animation"
+intro = """
+The lights go down in the puppet theatre. So far you moved things yourself, one
+system and one frame at a time. Now you write scripts instead: clips made of
+curves, played by an `AnimationPlayer` and blended into each other, with events
+that fire at just the right moment. The curves of the maths chapter return here.
+The theatre is dark (there is no window), so the tests check poses at given times.
+To see it all move, run the official examples `animated_transform` and
+`animation_graph`.
+"""
+
+[[exercise]]
+name = "animation1"
+mode = "test"
+hint = """
+The example in the header is nearly what you need: it animates `Transform::scale`
+with two keyframes, and you want `Transform::translation` with three. The function
+already receives the target, so pass that on to `add_curve_to_target`.
+"""
+
+[[exercise]]
+name = "animation2"
+mode = "test"
+hint = """
+There are three knots to tie. `player.play(..)` takes the node index that
+`from_clip` returned (and needs a `mut` player). The hand's id is built with
+`from_names`, from the body's name and then the hand's, as `greeting_clip` does it.
+`AnimatedBy(body)` belongs on both parts; the body's own id is only known after the
+spawn, so insert it afterwards with `commands.entity(body)`.
+"""
+
+[[exercise]]
+name = "animation3"
+mode = "test"
+hint = """
+`play` leaves a running animation alone, `start` rewinds it. Then use the methods of
+`ActiveAnimation` in each arm: `repeat`, `set_repeat` with a `RepeatAnimation`, and
+`set_speed`. They return a reference, so end the line with a semicolon inside braces.
+"""
+
+[[exercise]]
+name = "animation4"
+mode = "test"
+hint = """
+`moth_controls` can return a tuple with `AnimationTransitions::new()` in it. Then add
+`&mut AnimationTransitions` to the query and call `play` on that instead of on the
+player: it wants the player, the node and a `Duration`. If the moth still teleports,
+look for a line that stops the old act before it can fade.
+"""
+
+[[exercise]]
+name = "animation5"
+mode = "test"
+hint = """
+Work rule by rule; the tests are numbered the same way. For rule 2, a system with an
+`Added<AnimationPlayer>` filter sees each new tumbler once. Start the somersault
+through `AnimationTransitions` as well (`Duration::ZERO` means no fade), otherwise
+rule 4 has nothing to fade from. In the observers, `.trigger().target` is the tumbler
+to look up with `get_mut`.
+"""

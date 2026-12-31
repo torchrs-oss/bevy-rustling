@@ -1,0 +1,60 @@
+[package]
+name = "ch27_scenes"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "scenes1"
+path = "scenes1.rs"
+
+[[bin]]
+name = "scenes1_sol"
+path = "../../solutions/27_scenes/scenes1.rs"
+
+[[bin]]
+name = "scenes2"
+path = "scenes2.rs"
+
+[[bin]]
+name = "scenes2_sol"
+path = "../../solutions/27_scenes/scenes2.rs"
+
+[[bin]]
+name = "scenes3"
+path = "scenes3.rs"
+
+[[bin]]
+name = "scenes3_sol"
+path = "../../solutions/27_scenes/scenes3.rs"
+
+[[bin]]
+name = "scenes4"
+path = "scenes4.rs"
+
+[[bin]]
+name = "scenes4_sol"
+path = "../../solutions/27_scenes/scenes4.rs"
+
+[[bin]]
+name = "scenes5"
+path = "scenes5.rs"
+
+[[bin]]
+name = "scenes5_sol"
+path = "../../solutions/27_scenes/scenes5.rs"
+
+[[bin]]
+name = "scenes6"
+path = "scenes6.rs"
+
+[[bin]]
+name = "scenes6_sol"
+path = "../../solutions/27_scenes/scenes6.rs"

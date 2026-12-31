@@ -1,0 +1,76 @@
+title = "Reflection"
+intro = """
+A country house, a stormy night, and a detective with a very unusual magnifying
+glass: it can look at any value and tell you the names, types and contents of its
+fields, even if it has never seen that sort of thing before. That is reflection.
+You will read and change fields by name, follow paths deep into nested data, attach
+components knowing only what they are called, patch them with half a description,
+turn them into text and back, and finally build a small entity inspector.
+All of it runs without a window; game editors and scene files are made of this.
+"""
+
+[[exercise]]
+name = "reflection1"
+mode = "test"
+hint = """
+`measure` uses `get_field`. There is a sibling of that method which gives you a
+`&mut` to the field instead. It also returns an `Option`: `None` is your `false`.
+"""
+
+[[exercise]]
+name = "reflection2"
+mode = "test"
+hint = """
+Lists count from 0, so the second room is number 1. An `Item` is a tuple struct: its
+weight is the second field, at position 1. The variant name `Debt` does not appear in
+the path. In `amend`, use `path_mut::<String>`, and turn the error into text with
+`map_err(|error| error.to_string())`.
+"""
+
+[[exercise]]
+name = "reflection3"
+mode = "test"
+hint = """
+There are three gaps. `Fingerprint` needs the attribute that `Sample` already has.
+`look_up` needs to ask the registration for `data::<ReflectComponent>()`, for example
+in a match guard. And `card_index` needs one `register_type` call per sample type.
+"""
+
+[[exercise]]
+name = "reflection4"
+mode = "test"
+hint = """
+Start with `registry.get_with_short_type_path(..)`, as in the last puzzle. Fetch both
+`ReflectDefault` and `ReflectComponent` with `data` before you touch the world, and
+return `false` if either is missing (`let .. else` is handy). The rest is in the header.
+"""
+
+[[exercise]]
+name = "reflection5"
+mode = "test"
+hint = """
+In the statement, give the number a suffix so that it is a `u32`, and add a `bool`
+field. In `record`, replace `insert` by `reflect_mut`: `None` means the entity has no
+such component. On the value inside, call `try_apply` and check if the result is ok.
+"""
+
+[[exercise]]
+name = "reflection6"
+mode = "test"
+hint = """
+Both fixes are one line. Compare the two serializers in the header: which of them
+writes the name of the type? And in `open`, do not take the value out of the box, but
+build a new `T` from it with `FromReflect`; `&*contents` turns the box into a reference.
+"""
+
+[[exercise]]
+name = "reflection7"
+mode = "test"
+hint = """
+Write `fn describe(path: String, value: &dyn PartialReflect, lines: &mut Vec<String>)`.
+It matches on `value.reflect_ref()`: for the two struct kinds it calls itself for each
+field with a longer path (or pushes only the path if there are no fields), for all
+others it pushes a line with the value. `inspect` calls it once per component, with the
+short name as path. `component.as_partial_reflect()` turns a `&dyn Reflect` into what
+`describe` needs. Sort at the end.
+"""

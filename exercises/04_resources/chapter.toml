@@ -1,0 +1,59 @@
+title = "Resources and Locals"
+intro = """
+Welcome to the First Bank of Bevy. Not all data belongs to an entity of your
+own making: there is one vault, one time lock, one alarm. These are Resources.
+You will insert, initialise and remove them, build them from other data with
+FromWorld, give systems private memory with Local, and discover where
+resources really live (a surprise for anyone counting entities).
+"""
+
+[[exercise]]
+name = "resources1"
+mode = "test"
+hint = """
+Register the value on the app with `insert_resource`. To change a resource the system needs
+`mut vault: ResMut<Vault>` instead of `Res<Vault>`.
+"""
+
+[[exercise]]
+name = "resources2"
+mode = "test"
+hint = """
+Replace `derive(Default)` with your own `impl Default for TimeLock`. Then look for the
+`App` method that only creates a resource when it is missing: `init_resource`.
+"""
+
+[[exercise]]
+name = "resources3"
+mode = "test"
+hint = """
+Remove `Default` from the derive and write `impl FromWorld for KeyRack`. Inside
+`from_world`, `world.resource::<Charter>()` reads the charter; a range can be `collect`ed.
+"""
+
+[[exercise]]
+name = "resources4"
+mode = "test"
+hint = """
+Make the parameter `Option<Res<Alarm>>` and `match` on it. Add a `mut commands: Commands`
+parameter and call `remove_resource::<Alarm>()` after logging the intruder.
+"""
+
+[[exercise]]
+name = "resources5"
+mode = "test"
+hint = """
+The two tellers each own a `Local`, so keep their count in the shared `Tickets` resource
+(what it has issued already tells you the next number). The guards are the opposite case:
+a plain `let` is forgotten after each run, a `Local<u32>` parameter is not.
+"""
+
+[[exercise]]
+name = "resources6"
+mode = "test"
+hint = """
+Filter the query with `Without<IsResource>` and import
+`bevy::ecs::resource::IsResource`. Then use `Option<Res<AuditOrder>>`, a `Local<u32>` for
+the audit number, `impl FromWorld for AuditBook` (drop the `Default` derive) and
+`init_resource`.
+"""

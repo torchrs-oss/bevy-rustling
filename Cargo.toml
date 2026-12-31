@@ -1,0 +1,75 @@
+[workspace]
+resolver = "3"
+members = ["runner", "support", "exercises/*"]
+
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+# Stand-ins for files, windows and input (support/). See AUTHORING.md for when to use it.
+bevy_rustling_support = { path = "support" }
+
+# Headless Bevy: no winit, no wgpu / renderer, no audio. See AUTHORING.md.
+# Every chapter uses exactly this set, so Bevy is compiled only once. Do not add
+# features in a chapter's Cargo.toml.
+[workspace.dependencies.bevy]
+version = "0.20.1"
+default-features = false
+features = [
+  # platform and engine basics
+  "std",                      # std support
+  "async_executor",           # task executor backend used by the ECS and assets
+  "multi_threaded",           # parallel schedules, task pools, par_iter
+  "bevy_log",                 # LogPlugin, info!/warn!/error!
+  "debug",                    # real component/system names in errors and logs
+  # ECS-adjacent
+  "bevy_state",               # States, SubStates, ComputedStates, in_state
+  "bevy_extract",             # main world -> sub world extraction
+  "reflect_auto_register",    # #[derive(Reflect)] types register themselves
+  "reflect_functions",        # function reflection
+  "serialize",                # serde support for engine types
+  # assets and scenes
+  "bevy_asset",               # AssetServer, Assets<T>, handles, custom loaders
+  "bevy_scene",               # bsn! / bsn_list! scenes
+  "bevy_world_serialization", # world <-> .ron serialization
+  # data side of rendering (types and logic only, nothing is drawn)
+  "bevy_color",               # Color, palettes, colour spaces
+  "bevy_curve",               # curves and easing
+  "bevy_image",               # Image asset
+  "png",                      # PNG image loading
+  "hdr",                      # HDR image loading
+  "bevy_mesh",                # Mesh, primitive meshing
+  "bevy_shader",              # Shader asset type
+  "bevy_material",            # material types
+  "bevy_camera",              # Camera, projections, visibility, culling
+  "bevy_light",               # light components
+  "bevy_window",              # Window components and events (no OS window)
+  "bevy_sprite",              # Sprite, Text2d, atlases
+  "bevy_animation",           # AnimationClip, AnimationPlayer, graphs
+  "bevy_gizmos",              # gizmo API and config (no drawing)
+  # input
+  "keyboard",                 # ButtonInput<KeyCode>
+  "mouse",                    # mouse buttons, motion, scroll
+  "gamepad",                  # gamepad components and events (no gilrs backend)
+  "touch",                    # touch input
+  "gestures",                 # pinch / pan / rotate gestures
+  # text, UI, picking
+  "bevy_text",                # text components and layout
+  "default_font",             # built-in ASCII font
+  "bevy_ui",                  # UI nodes and layout
+  "bevy_ui_widgets",          # headless widgets (button, slider, checkbox, ...)
+  "bevy_input_focus",         # keyboard focus and navigation
+  "bevy_picking",             # pointer picking core
+  "mesh_picking",             # mesh picking backend
+  "sprite_picking",           # sprite picking backend
+  "ui_picking",               # UI picking backend
+]
+
+# Dependencies (Bevy) are optimised once; your exercise code builds unoptimised.
+# Only line tables for debug info: backtraces keep file:line, linking is much faster.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 1
+debug = false

@@ -1,0 +1,60 @@
+[package]
+name = "ch08_conflicts"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }   # learners see errors, not noise
+
+[[bin]]
+name = "conflicts1"
+path = "conflicts1.rs"
+
+[[bin]]
+name = "conflicts1_sol"
+path = "../../solutions/08_conflicts/conflicts1.rs"
+
+[[bin]]
+name = "conflicts2"
+path = "conflicts2.rs"
+
+[[bin]]
+name = "conflicts2_sol"
+path = "../../solutions/08_conflicts/conflicts2.rs"
+
+[[bin]]
+name = "conflicts3"
+path = "conflicts3.rs"
+
+[[bin]]
+name = "conflicts3_sol"
+path = "../../solutions/08_conflicts/conflicts3.rs"
+
+[[bin]]
+name = "conflicts4"
+path = "conflicts4.rs"
+
+[[bin]]
+name = "conflicts4_sol"
+path = "../../solutions/08_conflicts/conflicts4.rs"
+
+[[bin]]
+name = "conflicts5"
+path = "conflicts5.rs"
+
+[[bin]]
+name = "conflicts5_sol"
+path = "../../solutions/08_conflicts/conflicts5.rs"
+
+[[bin]]
+name = "conflicts6"
+path = "conflicts6.rs"
+
+[[bin]]
+name = "conflicts6_sol"
+path = "../../solutions/08_conflicts/conflicts6.rs"

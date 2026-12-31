@@ -1,0 +1,84 @@
+title = "Final Puzzle: The Dungeon Tick"
+intro = """
+The last chapter. In five stages you will build a complete, tiny roguelike: packs
+and armour, blows and loot, turns, monsters that walk, and a save game. In the
+end the tests play a whole run from the first step to victory.
+
+Nothing here is new, but everything meets: custom relationships, propagating
+events, a schedule of your own, a custom system parameter, reflection. The files are
+long, but your part is at the top: the current stage comes first, with all the TODOs,
+and the finished stages follow below it. (So each file holds the answers to the one
+before. No peeking!) There is no window: the dungeon is drawn as text.
+"""
+
+[[exercise]]
+name = "dungeon1"
+hint = """
+1. `#[require(..)]` takes a list, and values are written like calls: see `Sword`.
+2. `#[relationship(relationship_target = ..)]` goes on `HeldBy` and `WornBy`,
+   `#[relationship_target(relationship = ..)]` on the other two. Add
+   `linked_spawn` for the pack, and only there.
+3. The pack is an `Option`, and not every item is a blade: `filter_map` over
+   `pack.0` with `blades.get(..).ok()`, then `max()`.
+4. You need `Commands`, a `Single` for the hero (entity, position, and
+   `Option<&Wears>`), the items on the floor, and a `Query<&Armour>`. Remember
+   the best armour so far in a variable and compare with that one, not with what
+   the hero wore at the start: there may be two pieces in one pile. Inserting
+   `WornBy` is enough, the old armour comes off by itself.
+"""
+
+[[exercise]]
+name = "dungeon2"
+hint = """
+1. `#[entity_event(propagate = &'static .., auto_propagate)]`.
+2. `attack_power` from stage 1 does the maths. `wearers.get(victim)` tells you
+   what the victim wears, and `commands.trigger(Hit { .. })` does the rest.
+3. The event has to be changed, so the parameter becomes `mut hit: On<Hit>`.
+   Every hit passes by here: if `hit.entity` has no `Armour`, just return.
+   `hit.propagate(false)` ends the journey.
+4. Same pattern with `bodies.get_mut`.
+5. Query the `Pos` and the `Option<&Backpack>` of `died.entity`. Commands are
+   carried out in order: take the items out of the pack first, despawn last.
+"""
+
+[[exercise]]
+name = "dungeon3"
+hint = """
+1. A `for` loop with two reasons to `return` early. Each access to a resource
+   (`world.resource_mut::<Orders>()`) has to be over before `run_schedule`.
+   Check the outcome in every round: the game may end in the middle of a frame.
+2. `Option<Single<..>>` is `None` when there is no hero; a bare `Single` would
+   skip the whole system then. The amulet knows its holder: `Query<&HeldBy,
+   With<Amulet>>`.
+3. `configure_sets(Turn, (..).chain())`, then `add_systems(Turn, .. .in_set(..))`.
+   The settings go in with `edit_schedule` and `set_build_settings`. If Bevy now
+   reports an ambiguity between `hero_acts` and `pick_up`: well, that's its job.
+"""
+
+[[exercise]]
+name = "dungeon4"
+hint = """
+1. `&'static mut Pos`, `Has<Hero>`, and the `mutable` attribute from the header.
+2. `Query<'w, 's, Body, With<Actor>>`. It writes `Pos` and `walls` reads `Pos`,
+   so Bevy wants proof that no wall is an actor: `Without<Actor>` on the walls.
+3. `iter()` with `find` or `filter` gets you through most of them. Collect the
+   monsters into a `Vec` and `sort_by_key` on the position. `step` can be built
+   from the other methods, plus one `get_mut`.
+4. Work out the list of tiles that a monster would like to go to (one for a bat,
+   `here.steps_towards(..)` for the others), then try them in a loop. `match` on
+   the `Step`, and `break` after a step or an attack.
+"""
+
+[[exercise]]
+name = "dungeon5"
+hint = """
+1. Look at the other types: `Reflect` in the derive, and `#[reflect(Component)]`
+   or `#[reflect(Resource)]` below it. If a pack is empty after restoring, one of
+   the two halves of the relationship is still missing.
+2. Create the query first (`world.query_filtered::<Entity, With<Piece>>()`),
+   because that needs `&mut World`, and only then borrow the registry. The builder
+   takes `pieces.iter(world)`. To be strict about resources, call
+   `deny_all_resources()` and `allow_resource::<T>()` before extracting.
+3. `world.despawn_all::<With<Piece>>()`, then `snapshot.write_to_world(..)` with
+   an empty `EntityHashMap`, and `unwrap` the result.
+"""

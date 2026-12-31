@@ -1,0 +1,67 @@
+title = "One-shot Systems, Callbacks, Errors"
+intro = """
+Welcome to the vending machine business. A vending machine does nothing for hours
+and then has to do exactly the right thing, once, because somebody pressed a
+button. That calls for one-shot systems: you register them, keep a ticket, and run
+them on demand, with input, output, or as a callback stored on an entity. And since
+cards get scratched and slots run empty, you will also learn how systems report
+errors, how severe an error is, and who gets to hear about it.
+"""
+
+[[exercise]]
+name = "one_shot1"
+mode = "test"
+hint = """
+`app.register_system(..)` takes the function and returns the `SystemId` for the
+`Motor` resource. In `accept_coins`, ask for `Res<Motor>` and `Commands`, and queue
+one `run_system` per coin. Do not forget to remove `drop_can` from `Update`.
+"""
+
+[[exercise]]
+name = "one_shot2"
+mode = "test"
+hint = """
+You do not need an id at all. `run_system_cached` on `Commands` takes the function
+itself, and replaces both lines in each of the two systems.
+"""
+
+[[exercise]]
+name = "one_shot3"
+mode = "test"
+hint = """
+`quote` needs a new first parameter, `In(order): In<Order>`, in place of the
+`let order` line. A system with an input is run by the method that ends in `_with`.
+Use that one for both systems. The change is `paid - price`, and what `give_change`
+returns is already what `checkout` should return.
+"""
+
+[[exercise]]
+name = "one_shot4"
+mode = "test"
+hint = """
+`commands.register_system(sell)` returns the id at once, even though the
+registration itself is deferred, so you can put it in an `OnPress` right away.
+`OnPress` is `Copy`: use the same one for Cola and Water. `press_button` needs only
+a `Query<&OnPress>` and `Commands`, and the method that runs an id with an input.
+"""
+
+[[exercise]]
+name = "one_shot5"
+mode = "test"
+hint = """
+Add `-> Result` to the signature and `Ok(())` at the end. Then each `.unwrap()`
+becomes `.context("the message")?`. That works for the `Option`s and for the
+`parse` results, and the latter keep the original error inside.
+"""
+
+[[exercise]]
+name = "one_shot6"
+mode = "test"
+hint = """
+1: `.with_severity(..)` goes between `.context(..)` and the `?`. An error that you
+build yourself can start out right: see `BevyError::new` or `BevyError::error`.
+2: give the closure `-> Result`. The outer result says whether the callback could
+run, the inner one is the callback's own; each of them needs its own `?`.
+3: `match` on `error.severity()`. Severities can be compared with `>=`.
+4: `set_error_handler` takes the function itself.
+"""

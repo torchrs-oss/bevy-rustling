@@ -1,0 +1,66 @@
+title = "Storage, Archetypes, Parallelism"
+intro = """
+Welcome to the ant colony, where thousands of entities do small jobs all day.
+Here you will look below the floor of the ECS: how archetypes, tables and sparse
+sets store your components, what it costs to move between them, how to put all CPU
+cores to work, and how to skip work that nobody needs.
+
+Speed is hard to test, so these puzzles count instead: tables, batches, columns.
+In your own game, measure first (in a release build!) and optimise second.
+"""
+
+[[exercise]]
+name = "performance1"
+mode = "test"
+hint = """
+Look at `pick_up_or_drop`: which component does it insert and remove? Chapter 17
+used the attribute you need, on a marker for books on loan.
+"""
+
+[[exercise]]
+name = "performance2"
+mode = "test"
+hint = """
+`commands.spawn_batch(..)` replaces the whole loop. Map each number from the range
+to a tuple with all three components.
+"""
+
+[[exercise]]
+name = "performance3"
+mode = "test"
+hint = """
+Chain three calls: `par_iter_mut`, `batching_strategy`, `for_each_init`. The first
+closure of `for_each_init` takes the basket; the second gets that basket and the
+query item. Swap `Commands` for `ParallelCommands`, and wrap the insert in
+`command_scope`. The basket empties itself when the batch is done.
+"""
+
+[[exercise]]
+name = "performance4"
+mode = "test"
+hint = """
+`share_honey` wants everything ascending, so `sort` with a tuple of two references
+is enough. `parade` mixes descending and ascending: use `sort_by`, whose closure
+gets two such tuples. Compare the sizes the other way round, and add the names with
+`Ordering::then`.
+"""
+
+[[exercise]]
+name = "performance5"
+mode = "test"
+hint = """
+Loop over `ants.contiguous_iter_mut().unwrap()` and pass the two columns straight
+to `run` (`&mut energy` turns into a slice by itself). If that panics with
+`QueryNotDenseError`, look for the one type in the query that is not stored in a
+table. Keep the filter, change the storage.
+"""
+
+[[exercise]]
+name = "performance6"
+mode = "test"
+hint = """
+Each rule has its own test; take them in order, but note that rule 3 also needs a
+quiet `evaporate`. Rule 2: `set_if_neq`. Rule 3: ask for `Ref<Scent>`, loop with
+`contiguous_iter`, take the `ContiguousRef` apart with `split`, and skip a column
+only when the summary says `Some(false)`. Rule 4 is the parade again, with `take(3)`.
+"""

@@ -1,0 +1,52 @@
+[package]
+name = "ch25_animation"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "animation1"
+path = "animation1.rs"
+
+[[bin]]
+name = "animation1_sol"
+path = "../../solutions/25_animation/animation1.rs"
+
+[[bin]]
+name = "animation2"
+path = "animation2.rs"
+
+[[bin]]
+name = "animation2_sol"
+path = "../../solutions/25_animation/animation2.rs"
+
+[[bin]]
+name = "animation3"
+path = "animation3.rs"
+
+[[bin]]
+name = "animation3_sol"
+path = "../../solutions/25_animation/animation3.rs"
+
+[[bin]]
+name = "animation4"
+path = "animation4.rs"
+
+[[bin]]
+name = "animation4_sol"
+path = "../../solutions/25_animation/animation4.rs"
+
+[[bin]]
+name = "animation5"
+path = "animation5.rs"
+
+[[bin]]
+name = "animation5_sol"
+path = "../../solutions/25_animation/animation5.rs"

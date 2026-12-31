@@ -1,0 +1,49 @@
+title = "Tasks, Diagnostics, Logging"
+intro = """
+The bakery is busy! Order tickets pile up, ovens are slow, the telephone rings
+and the health inspector is on the way. You will bake on background threads
+without stalling a frame, record your own diagnostics, bridge a thread into
+messages and log at the right level.
+"""
+
+[[exercise]]
+name = "tasks1"
+mode = "test"
+hint = """
+`spawn` returns a `Task`. Keep it: insert `Baking(task)` on the ticket's entity
+with `commands.entity(entity).insert(..)`.
+"""
+
+[[exercise]]
+name = "tasks2"
+mode = "test"
+hint = """
+Swap `block_on` for `check_ready(&mut baking.0)`, which returns an `Option`.
+In the `Some` case insert the `Loaf` and also `remove::<Baking>()`.
+"""
+
+[[exercise]]
+name = "tasks3"
+mode = "test"
+hint = """
+In the plugin: `register_diagnostic(Diagnostic::new(QUEUE)` plus
+`.with_max_history_length(4))`. In `update_sign`: `store.get(&QUEUE)`, then
+`average()` on the diagnostic; both give an `Option`.
+"""
+
+[[exercise]]
+name = "tasks4"
+mode = "test"
+hint = """
+`std::thread::spawn` takes a `move ||` closure: call `caller(sender)` inside it
+and do not `join` it. In `answer_phone`, loop over `receiver.try_iter()`
+(`recv` and `iter` would wait; one `try_recv` takes only one call).
+"""
+
+[[exercise]]
+name = "tasks5"
+mode = "test"
+hint = """
+Use `debug!`, `error!` and `info!` in the inspection, `warn_once!` for the
+flour, and `LogPlugin { level: Level::DEBUG, ..default() }`.
+"""

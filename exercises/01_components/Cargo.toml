@@ -1,0 +1,60 @@
+[package]
+name = "ch01_components"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "components1"
+path = "components1.rs"
+
+[[bin]]
+name = "components1_sol"
+path = "../../solutions/01_components/components1.rs"
+
+[[bin]]
+name = "components2"
+path = "components2.rs"
+
+[[bin]]
+name = "components2_sol"
+path = "../../solutions/01_components/components2.rs"
+
+[[bin]]
+name = "components3"
+path = "components3.rs"
+
+[[bin]]
+name = "components3_sol"
+path = "../../solutions/01_components/components3.rs"
+
+[[bin]]
+name = "components4"
+path = "components4.rs"
+
+[[bin]]
+name = "components4_sol"
+path = "../../solutions/01_components/components4.rs"
+
+[[bin]]
+name = "components5"
+path = "components5.rs"
+
+[[bin]]
+name = "components5_sol"
+path = "../../solutions/01_components/components5.rs"
+
+[[bin]]
+name = "components6"
+path = "components6.rs"
+
+[[bin]]
+name = "components6_sol"
+path = "../../solutions/01_components/components6.rs"

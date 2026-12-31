@@ -1,0 +1,68 @@
+[package]
+name = "ch31_world_access"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "world_access1"
+path = "world_access1.rs"
+
+[[bin]]
+name = "world_access1_sol"
+path = "../../solutions/31_world_access/world_access1.rs"
+
+[[bin]]
+name = "world_access2"
+path = "world_access2.rs"
+
+[[bin]]
+name = "world_access2_sol"
+path = "../../solutions/31_world_access/world_access2.rs"
+
+[[bin]]
+name = "world_access3"
+path = "world_access3.rs"
+
+[[bin]]
+name = "world_access3_sol"
+path = "../../solutions/31_world_access/world_access3.rs"
+
+[[bin]]
+name = "world_access4"
+path = "world_access4.rs"
+
+[[bin]]
+name = "world_access4_sol"
+path = "../../solutions/31_world_access/world_access4.rs"
+
+[[bin]]
+name = "world_access5"
+path = "world_access5.rs"
+
+[[bin]]
+name = "world_access5_sol"
+path = "../../solutions/31_world_access/world_access5.rs"
+
+[[bin]]
+name = "world_access6"
+path = "world_access6.rs"
+
+[[bin]]
+name = "world_access6_sol"
+path = "../../solutions/31_world_access/world_access6.rs"
+
+[[bin]]
+name = "world_access7"
+path = "world_access7.rs"
+
+[[bin]]
+name = "world_access7_sol"
+path = "../../solutions/31_world_access/world_access7.rs"

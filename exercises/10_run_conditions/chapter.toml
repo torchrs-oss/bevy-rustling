@@ -1,0 +1,52 @@
+title = "Run Conditions"
+intro = """
+You keep the lighthouse at Gull Rock, where almost nothing should happen all the
+time. Run conditions decide whether a system runs at all: write your own, use the
+built-in ones, combine them, guard a whole system set, and learn when a condition
+is actually asked.
+"""
+
+[[exercise]]
+name = "run_conditions1"
+mode = "test"
+hint = """
+A run condition looks like any other system: it takes `Res<Sky>` and returns
+`bool`. Attach it with `.run_if(...)` on the system inside `add_systems`.
+"""
+
+[[exercise]]
+name = "run_conditions2"
+mode = "test"
+hint = """
+One condition asks whether a resource exists, the other whether any entity has
+a component. Both take the type as `::<T>`. Each system needs its own `run_if`,
+so call it on each system separately rather than on the whole tuple.
+"""
+
+[[exercise]]
+name = "run_conditions3"
+mode = "test"
+hint = """
+Join conditions with `.or_else(..)` and `.and_then(..)`, and flip one with
+`not(..)`. "Not dark and not foggy" is the same as "not (dark or foggy)".
+`resource_exists::<Fog>` answers "is it foggy?".
+"""
+
+[[exercise]]
+name = "run_conditions4"
+mode = "test"
+hint = """
+Replace `distributive_run_if` with a condition on the set itself:
+`app.configure_sets(Update, NightWatch.run_if(...))`. The systems stay in the
+set with `.in_set(NightWatch)`.
+"""
+
+[[exercise]]
+name = "run_conditions5"
+mode = "test"
+hint = """
+Guard the set with `configure_sets`, and add `.in_set(NightWatch)` to the lamp,
+the lens and the hail. The hail can have its own `run_if` on top. The horn is
+not part of the watch. For the orders, replace the two stacked `run_if`s with a
+single combined condition, so `resource_changed` only looks when it is dark.
+"""

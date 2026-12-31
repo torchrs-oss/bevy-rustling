@@ -1,0 +1,52 @@
+[package]
+name = "ch07_plugins"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "plugins1"
+path = "plugins1.rs"
+
+[[bin]]
+name = "plugins1_sol"
+path = "../../solutions/07_plugins/plugins1.rs"
+
+[[bin]]
+name = "plugins2"
+path = "plugins2.rs"
+
+[[bin]]
+name = "plugins2_sol"
+path = "../../solutions/07_plugins/plugins2.rs"
+
+[[bin]]
+name = "plugins3"
+path = "plugins3.rs"
+
+[[bin]]
+name = "plugins3_sol"
+path = "../../solutions/07_plugins/plugins3.rs"
+
+[[bin]]
+name = "plugins4"
+path = "plugins4.rs"
+
+[[bin]]
+name = "plugins4_sol"
+path = "../../solutions/07_plugins/plugins4.rs"
+
+[[bin]]
+name = "plugins5"
+path = "plugins5.rs"
+
+[[bin]]
+name = "plugins5_sol"
+path = "../../solutions/07_plugins/plugins5.rs"

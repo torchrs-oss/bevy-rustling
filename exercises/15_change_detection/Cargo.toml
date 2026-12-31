@@ -1,0 +1,68 @@
+[package]
+name = "ch15_change_detection"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "change_detection1"
+path = "change_detection1.rs"
+
+[[bin]]
+name = "change_detection1_sol"
+path = "../../solutions/15_change_detection/change_detection1.rs"
+
+[[bin]]
+name = "change_detection2"
+path = "change_detection2.rs"
+
+[[bin]]
+name = "change_detection2_sol"
+path = "../../solutions/15_change_detection/change_detection2.rs"
+
+[[bin]]
+name = "change_detection3"
+path = "change_detection3.rs"
+
+[[bin]]
+name = "change_detection3_sol"
+path = "../../solutions/15_change_detection/change_detection3.rs"
+
+[[bin]]
+name = "change_detection4"
+path = "change_detection4.rs"
+
+[[bin]]
+name = "change_detection4_sol"
+path = "../../solutions/15_change_detection/change_detection4.rs"
+
+[[bin]]
+name = "change_detection5"
+path = "change_detection5.rs"
+
+[[bin]]
+name = "change_detection5_sol"
+path = "../../solutions/15_change_detection/change_detection5.rs"
+
+[[bin]]
+name = "change_detection6"
+path = "change_detection6.rs"
+
+[[bin]]
+name = "change_detection6_sol"
+path = "../../solutions/15_change_detection/change_detection6.rs"
+
+[[bin]]
+name = "change_detection7"
+path = "change_detection7.rs"
+
+[[bin]]
+name = "change_detection7_sol"
+path = "../../solutions/15_change_detection/change_detection7.rs"

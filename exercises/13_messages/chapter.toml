@@ -1,0 +1,60 @@
+title = "Messages"
+intro = """
+The post office is open! Systems rarely call each other in Bevy. Instead they
+leave messages: one system writes, any number of others read, when their turn
+comes. You will learn to write, read, edit and drain messages, and why a letter
+can arrive late or get lost altogether.
+"""
+
+[[exercise]]
+name = "messages1"
+mode = "test"
+hint = """
+Three small jobs: add `Message` to the derive, call `app.add_message::<Letter>()`
+in the plugin, and loop over `tube.read()` in `deliver_letters`.
+"""
+
+[[exercise]]
+name = "messages2"
+mode = "test"
+hint = """
+The first `read()` moves the bookmark past everything, so go through the
+letters only once and update both ledger fields in that pass. `file_mail` just
+needs a `MessageReader<Letter>` parameter of its own.
+"""
+
+[[exercise]]
+name = "messages3"
+mode = "test"
+hint = """
+Gate the delivery, not the reading. One system (no `run_if`) pushes from the
+`MessageReader` into `Sack`; a second one, with `.run_if(office_is_open)`, moves
+the `Sack` into `Delivered` (`Vec::append` does that). Chain them.
+"""
+
+[[exercise]]
+name = "messages4"
+mode = "test"
+hint = """
+Writers must run before their readers: counter, then sorter, then courier.
+Put all three in one tuple and `.chain()` them.
+"""
+
+[[exercise]]
+name = "messages5"
+mode = "test"
+hint = """
+`add_surcharge` needs only one parameter, a `MessageMutator<Parcel>`; its
+`read()` yields `&mut Parcel`. `load_van` can take `ResMut<Messages<Parcel>>`
+and move whatever `drain()` returns into the van.
+"""
+
+[[exercise]]
+name = "messages6"
+mode = "test"
+hint = """
+Each station loops over `read()` and writes to the next with a
+`MessageWriter`. A station with two outcomes has two writers; `dispatch` has
+three readers. Register with `add_message` and `.chain()` the systems in the
+order parcels travel.
+"""

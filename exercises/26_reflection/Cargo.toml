@@ -1,0 +1,68 @@
+[package]
+name = "ch26_reflection"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "reflection1"
+path = "reflection1.rs"
+
+[[bin]]
+name = "reflection1_sol"
+path = "../../solutions/26_reflection/reflection1.rs"
+
+[[bin]]
+name = "reflection2"
+path = "reflection2.rs"
+
+[[bin]]
+name = "reflection2_sol"
+path = "../../solutions/26_reflection/reflection2.rs"
+
+[[bin]]
+name = "reflection3"
+path = "reflection3.rs"
+
+[[bin]]
+name = "reflection3_sol"
+path = "../../solutions/26_reflection/reflection3.rs"
+
+[[bin]]
+name = "reflection4"
+path = "reflection4.rs"
+
+[[bin]]
+name = "reflection4_sol"
+path = "../../solutions/26_reflection/reflection4.rs"
+
+[[bin]]
+name = "reflection5"
+path = "reflection5.rs"
+
+[[bin]]
+name = "reflection5_sol"
+path = "../../solutions/26_reflection/reflection5.rs"
+
+[[bin]]
+name = "reflection6"
+path = "reflection6.rs"
+
+[[bin]]
+name = "reflection6_sol"
+path = "../../solutions/26_reflection/reflection6.rs"
+
+[[bin]]
+name = "reflection7"
+path = "reflection7.rs"
+
+[[bin]]
+name = "reflection7_sol"
+path = "../../solutions/26_reflection/reflection7.rs"

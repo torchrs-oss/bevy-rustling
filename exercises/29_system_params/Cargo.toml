@@ -1,0 +1,68 @@
+[package]
+name = "ch29_system_params"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "system_params1"
+path = "system_params1.rs"
+
+[[bin]]
+name = "system_params1_sol"
+path = "../../solutions/29_system_params/system_params1.rs"
+
+[[bin]]
+name = "system_params2"
+path = "system_params2.rs"
+
+[[bin]]
+name = "system_params2_sol"
+path = "../../solutions/29_system_params/system_params2.rs"
+
+[[bin]]
+name = "system_params3"
+path = "system_params3.rs"
+
+[[bin]]
+name = "system_params3_sol"
+path = "../../solutions/29_system_params/system_params3.rs"
+
+[[bin]]
+name = "system_params4"
+path = "system_params4.rs"
+
+[[bin]]
+name = "system_params4_sol"
+path = "../../solutions/29_system_params/system_params4.rs"
+
+[[bin]]
+name = "system_params5"
+path = "system_params5.rs"
+
+[[bin]]
+name = "system_params5_sol"
+path = "../../solutions/29_system_params/system_params5.rs"
+
+[[bin]]
+name = "system_params6"
+path = "system_params6.rs"
+
+[[bin]]
+name = "system_params6_sol"
+path = "../../solutions/29_system_params/system_params6.rs"
+
+[[bin]]
+name = "system_params7"
+path = "system_params7.rs"
+
+[[bin]]
+name = "system_params7_sol"
+path = "../../solutions/29_system_params/system_params7.rs"

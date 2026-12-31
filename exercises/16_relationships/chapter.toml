@@ -1,0 +1,87 @@
+title = "Hierarchies and Relationships"
+intro = """
+Welcome to a feudal kingdom, where everybody belongs to somebody. Castles contain
+rooms, knights serve lords, and entities point at other entities.
+
+You will build trees with `ChildOf` and `Children`, walk up and down them, and then
+define relationships of your own. This chapter is only about who is linked to whom.
+Moving things around together comes later, with transforms. To see a hierarchy on
+screen (needs a window), run Bevy's official example:
+https://github.com/bevyengine/bevy/blob/v0.20.1/examples/ecs/hierarchy.rs
+"""
+
+[[exercise]]
+name = "relationships1"
+mode = "test"
+hint = """
+Nest what belongs together: put `children![..]` in the castle's spawn tuple, and
+another `children![..]` in the tuple of the keep. For the guards, chain
+`.with_children(|castle| { .. })` onto the castle's `spawn` call and spawn them
+through the closure's parameter instead of through `commands`.
+"""
+
+[[exercise]]
+name = "relationships2"
+mode = "test"
+hint = """
+`ChildOf` always goes on the child and names the parent. Which of the two entities
+in `move_households` is the child? For the banished knight, think about which single
+component ties him to the castle, and remove only that.
+"""
+
+[[exercise]]
+name = "relationships3"
+mode = "test"
+hint = """
+Loop over `children` before the castle is despawned. For each child that is a
+royal, use `commands.entity(..)` to remove the component that links it to its
+parent, as in the previous puzzle.
+"""
+
+[[exercise]]
+name = "relationships4"
+mode = "test"
+hint = """
+Climbing: `parents.iter_ancestors(sender)` is an iterator with one item per desk,
+and `parents.root_ancestor(sender)` returns the last one directly. Descending:
+`children.iter_descendants(lord)` visits everyone below, so filter for soldiers and
+count.
+"""
+
+[[exercise]]
+name = "relationships5"
+mode = "test"
+hint = """
+Each struct needs one extra attribute below its derive. `SwornTo` plays the role of
+`Aboard` in the header, and `Vassals` plays `Passengers`. The two attributes have
+different names, and each one mentions the *other* component.
+"""
+
+[[exercise]]
+name = "relationships6"
+mode = "test"
+hint = """
+`related!(Vassals[ .. ])` goes where a `children![ .. ]` would go. The Baroness needs
+both macros in the same spawn tuple: one for the falcon, one for her knights. Do not
+forget the macro nested inside Dame Isolde's tuple.
+"""
+
+[[exercise]]
+name = "relationships7"
+mode = "test"
+hint = """
+`linked_spawn` means "despawn my sources together with me", and it goes on the target
+component. Which list should take its members to the grave: `Vassals` or `Decrees`?
+"""
+
+[[exercise]]
+name = "relationships8"
+mode = "test"
+hint = """
+Realm: nest `related!(Vassals[..])`, with tuples like `(noble(..), related!(..))`.
+Chains: `lieges.iter_ancestors(noble)` already has the right order; look up each name.
+Taxes: first reset every treasury to the harvest. Then, for each sovereign (a noble
+`Without<SwornTo>`), collect `iter_descendants` of a `Query<&Vassals>` into a `Vec` and
+go through it with `.iter().rev()`. Each noble you meet has already been paid by
+their vassals, so move half of their treasury to their liege with two `get_mut` calls.
+"""

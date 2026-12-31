@@ -1,0 +1,75 @@
+title = "Assets"
+intro = """
+Welcome to the art gallery. Paintings are big, shared and slow to deliver, which is
+exactly what Bevy's assets are for: data that lives in one storeroom, while entities
+only hold tickets to it. You will hang paintings, share them, keep the janitor away
+from them, wait for couriers, teach Bevy a new file format, and run an opening night.
+
+No image files here: the "files" live in memory. To see real assets on screen, try
+https://github.com/bevyengine/bevy/blob/v0.20.1/examples/asset/asset_loading.rs
+"""
+
+[[exercise]]
+name = "assets1"
+mode = "test"
+hint = """
+`paintings` is the storeroom, and the header shows its method for storing a value.
+Keep what it returns in a variable: that is what belongs inside `Frame`.
+"""
+
+[[exercise]]
+name = "assets2"
+mode = "test"
+hint = """
+In the loop, `original` is a handle, and handles can be cloned. In `fix_title`, the
+frame's handle is `original.0`. Pass a reference to it to `paintings.get_mut`, and do
+not forget the `mut` in `Some(mut ..)`.
+"""
+
+[[exercise]]
+name = "assets3"
+mode = "test"
+hint = """
+Swap the two types: frames own (`Handle`), the catalogue only refers (`AssetId`).
+In `hang_paintings`, take the `.id()` before the handle moves into the frame. In
+`still_here`, `get` wants an `AssetId`, not a reference to one; it is `Copy`.
+"""
+
+[[exercise]]
+name = "assets4"
+mode = "test"
+hint = """
+Two changes. `unveil` should skip a frame whose painting is still `None` (`continue`
+leaves the curtain as it is). And it needs more than one chance to look, so move it
+to a schedule that runs in every frame.
+"""
+
+[[exercise]]
+name = "assets5"
+mode = "test"
+hint = """
+Start with an empty `Vec<u8>` and the `read_to_end` call from the header.
+`String::from_utf8` returns a `Result`, so `?` does the rest, and `parse_painting`
+already returns the right type. The extension is written without a dot. The method to
+register the loader can be chained after `init_asset`.
+"""
+
+[[exercise]]
+name = "assets6"
+mode = "test"
+hint = """
+Add a `MessageReader<AssetEvent<Painting>>` parameter and make `events.read()` the
+outer loop. Get the `id` out of the three variants from the rules and skip the other
+two. The loop you already have goes inside, and skips every frame whose handle has a
+different id.
+"""
+
+[[exercise]]
+name = "assets7"
+mode = "test"
+hint = """
+Asset: one attribute above `paintings`. Loader: `text.lines()` is an iterator, so
+`next()` gives the title (`ok_or("..")?` turns `None` into an error), and the rest can
+be mapped with `load_context.load` and collected. Doors: check for failure first, then
+return early unless everything is loaded, then look up the exhibition and each painting.
+"""

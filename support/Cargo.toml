@@ -1,0 +1,12 @@
+[package]
+name = "bevy_rustling_support"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+description = "Headless stand-ins for the exercises: files without a disk, a screen without a window."
+
+[lib]
+name = "support" # exercises write `use support::assets::..`
+
+[dependencies]
+bevy = { workspace = true }

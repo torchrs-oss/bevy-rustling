@@ -1,0 +1,52 @@
+title = "Plugins and App Structure"
+intro = """
+Welcome aboard Station Ferris, a space station assembled module by module.
+Bevy apps are assembled the same way, out of plugins. You will write your own
+plugins as structs and as functions, give them settings, pack them into plugin
+groups, and launch a headless app without any plugin being installed twice.
+"""
+
+[[exercise]]
+name = "plugins1"
+mode = "test"
+hint = """
+Inside `build`, use `app` just like in `main`: `init_resource` creates the
+resource from its default, and `add_systems` puts a system in a schedule.
+`Update` is the schedule that runs every frame.
+"""
+
+[[exercise]]
+name = "plugins2"
+mode = "test"
+hint = """
+`hydroponics` has the same shape as `solar_array`. Inside `station`, call
+`app.add_plugins` with the two function names (a tuple works), without calling
+them yourself.
+"""
+
+[[exercise]]
+name = "plugins3"
+mode = "test"
+hint = """
+`tank_size` can go straight into `Fuel`. For `burn_rate`, copy it into a local
+variable first and make the system closure `move` that variable in.
+"""
+
+[[exercise]]
+name = "plugins4"
+mode = "test"
+hint = """
+In the group, chain one `.add(..)` per plugin onto the builder. In
+`night_shift`, chain `.disable::<..>()` and `.set(..)` onto
+`StationPlugins.build()`; `set` takes a whole new `LightsPlugin` value.
+"""
+
+[[exercise]]
+name = "plugins5"
+mode = "test"
+hint = """
+Three separate jobs. Guard each `add_plugins(PowerPlugin)` with
+`is_plugin_added`. Add `is_unique` returning `false` to the airlock's
+`impl Plugin`. In `station_app`, add `MinimalPlugins`, using `set` to replace
+its `ScheduleRunnerPlugin` with a run-once one.
+"""

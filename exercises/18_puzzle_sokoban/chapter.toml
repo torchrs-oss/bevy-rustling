@@ -1,0 +1,55 @@
+title = "Puzzle: Sokoban"
+intro = """
+The Part II capstone. You are the new keeper of a very small warehouse, and you
+will build Sokoban, the classic crate-pushing puzzle, in four stages: load a
+level from text, walk, push crates, win. Each file contains the finished code of
+the stage before it, and each asks you to write a little more on your own.
+
+No new Bevy features here: messages, observers, states, hierarchies and query
+filters from the earlier chapters are all you need. There is no window and no
+keyboard either. The tests send the moves, and draw the warehouse as text when a
+rule is broken.
+"""
+
+[[exercise]]
+name = "sokoban1"
+hint = """
+The wall shows the pattern: `commands.spawn((Marker, pos, inside.clone()))`.
+Ask one question per kind of thing instead of one per symbol: "is there a crate
+here?" is true for both `$` and `*`, and "is there a goal here?" is true for
+three symbols. `matches!(symbol, 'a' | 'b')` reads nicely for that. Two answers
+can be yes for the same square, and then you spawn two entities.
+"""
+
+[[exercise]]
+name = "sokoban2"
+hint = """
+Loop over `moves.read()`. For each direction, compute the target square with
+`keeper.step(*direction)`, then ask whether any wall has that same `Pos`
+(`walls.iter().any(..)`). If so, `continue` with the next message: a `return`
+would throw away the orders still waiting. Otherwise assign to `**keeper`.
+"""
+
+[[exercise]]
+name = "sokoban3"
+hint = """
+The new query is `Query<&mut Pos, ..>` for entities with `Crate` and without
+`Keeper`; the walls then also need `Without<Crate>`. In the loop, first work out
+whether the square beyond the target is blocked by a wall or by any crate, and
+keep the answer in a `bool`. Only then look for the crate on the target with
+`crates.iter_mut().find(..)`. If there is one and the way is blocked, `continue`
+before anything has moved.
+"""
+
+[[exercise]]
+name = "sokoban4"
+hint = """
+1. `ResMut<Steps>`, increased right where the keeper's position is assigned.
+2. `detect_win` needs `Commands`, the goals, the crates and `Res<Steps>`. An
+   `all` over the goals with an `any` over the crates inside answers the
+   question, but `all` is also true for an empty list! Then `commands.trigger`.
+3. An observer is a system whose first parameter is `On<Solved>`. It can take
+   `ResMut<NextState<Phase>>` next to it.
+4. `.chain()` for the order, `.run_if(in_state(..))` on the whole tuple, and
+   `add_observer`. If `Solved` fires again and again, check the run condition.
+"""

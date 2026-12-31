@@ -1,0 +1,58 @@
+title = "Dynamic Components and Queries"
+intro = """
+Welcome to the shapeshifter's lab, where nobody knows at compile time what will
+have wings by teatime. So far the Rust compiler knew every component and every
+query. Here you decide while the program runs: you will handle components by
+number, X-ray unknown entities, build queries from a customer's wish list, and
+grow components that have no Rust type at all. This is the machinery behind
+editors, mods and scripting. The few lines of `unsafe` it needs are written for
+you and locked in a small module; everything you write is safe Rust.
+"""
+
+[[exercise]]
+name = "dynamic1"
+mode = "test"
+hint = """
+The header lists two ways to get an id. One only looks, the other registers the type
+if needed, and always has an answer: no `Option`, so the `filter_map` can go. In
+`has_trait`, get the id out of the map first, then ask `world.entity(specimen)`.
+"""
+
+[[exercise]]
+name = "dynamic2"
+mode = "test"
+hint = """
+`world.inspect_entity(specimen)` returns a `Result` with an iterator of `(id, info)`
+pairs. Turn each `info.name().shortname()` into a `String` with `to_string()`. For
+`same_shape`, remember that entities with the same set of components share one
+archetype, and that an archetype has an id.
+"""
+
+[[exercise]]
+name = "dynamic3"
+mode = "test"
+hint = """
+Next to `with_id` there is `without_id`. For "any of", call `builder.or(..)` once per
+rule and put the loop *inside* the closure: everything you add to the inner builder
+becomes one alternative.
+"""
+
+[[exercise]]
+name = "dynamic4"
+mode = "test"
+hint = """
+`world.resource::<TraitBook>().0.get(name)` tells you whether a name is known. `TraitId`
+is `Copy`, so copy it out of the map and return early. For "shed", do the same lookup
+(not `discover`, which would register the name), then call `remove_by_id` on
+`world.entity_mut(specimen)` with `id.component_id()`.
+"""
+
+[[exercise]]
+name = "dynamic5"
+mode = "test"
+hint = """
+First collect a `Vec<(Term, TraitId)>`, returning `Err` for an unknown name; do it
+before you create the builder, which borrows the world. Then one builder call per term:
+`with_id`, `without_id`, `mut_id`, and for a catalyst `optional` with a `ref_id` inside.
+In the loop, finish the sum of all catalysts before you change the first trait.
+"""

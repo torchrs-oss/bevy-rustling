@@ -1,0 +1,75 @@
+title = "Cameras, Meshes, Sprites, Visibility"
+intro = """
+Welcome backstage at the Grand Rustling Theatre. Before a play can be drawn, it has
+to be described: who looks at it, from where, what is on stage and what is hidden.
+In Bevy all of that is plain data on entities. You will set up cameras and their
+projections, turn pixels into places, work the curtain, build meshes, hang sprites
+and light the star.
+
+There is no renderer in this course, so your work is checked by the numbers and by
+Bevy's own visibility systems. To SEE these parts in action (with materials, which
+belong to the renderer), run the official examples, which open a window:
+https://github.com/bevyengine/bevy/tree/v0.20.1/examples (2d/, 3d/ and camera/).
+"""
+
+[[exercise]]
+name = "scene_parts1"
+mode = "test"
+hint = """
+Rule out the modes one by one: which ones can stretch the picture, and which ones
+can cut off part of the stage in a very wide or very tall window? The camera is
+spawned as a tuple: `Camera2d` plus a `Projection::Orthographic(..)`. Take
+everything you do not care about from `default_2d()`; the 3D defaults clip away
+whatever is in front of the camera's z.
+"""
+
+[[exercise]]
+name = "scene_parts2"
+mode = "test"
+hint = """
+You need the direction "viewport to world", in its 2D version. It takes the camera's
+`GlobalTransform` and the pointer, and returns a `Result<Vec2, _>`: put a `?` behind
+it. Do not try to do the arithmetic yourself, the tests move and zoom the camera.
+"""
+
+[[exercise]]
+name = "scene_parts3"
+mode = "test"
+hint = """
+In `build_act`: which entity between the act and the king has no `Visibility`? And
+which of the three settings ignores a hidden parent? In `work_the_curtain`, query
+`&mut Visibility` with `With<Act>`, and switch between `Hidden` and `Inherited`.
+"""
+
+[[exercise]]
+name = "scene_parts4"
+mode = "test"
+hint = """
+Put your finger on corner 0 of the drawing and trace a triangle counter-clockwise;
+then do the same for the corners that are left over. Six indices in total. Normals
+are computed from the triangles, so ask for them after inserting the indices. For
+the podium, look at `Cuboid::from_size` and `translated_by`: how far is it from the
+middle of a block to its bottom?
+"""
+
+[[exercise]]
+name = "scene_parts5"
+mode = "test"
+hint = """
+`Anchor` has constants such as `Anchor::CENTER` and `Anchor::TOP_LEFT`; one of them
+names the middle of the bottom edge. Add it to the beanstalk's tuple. The giant's
+picture is mirrored by a `bool` field of `Sprite`, so his query needs `&mut Sprite`
+and can read his `Transform` immutably. `Single::into_inner` helps to split a tuple.
+"""
+
+[[exercise]]
+name = "scene_parts6"
+mode = "test"
+hint = """
+Work through the prompt book one test at a time. Every mesh is
+`Mesh3d(meshes.add(..some primitive..))` plus a `Transform`. The cone is a right
+triangle: tan(angle) = radius / distance, and `f32` has an `atan` method. The stage
+manager needs `RenderLayers` with BOTH layers, because adding the component replaces
+the default layer 0. When looking straight down, "up" cannot be `Vec3::Y`: pass the
+direction that should be at the top of the picture.
+"""

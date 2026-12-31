@@ -1,0 +1,60 @@
+[package]
+name = "ch33_performance"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "performance1"
+path = "performance1.rs"
+
+[[bin]]
+name = "performance1_sol"
+path = "../../solutions/33_performance/performance1.rs"
+
+[[bin]]
+name = "performance2"
+path = "performance2.rs"
+
+[[bin]]
+name = "performance2_sol"
+path = "../../solutions/33_performance/performance2.rs"
+
+[[bin]]
+name = "performance3"
+path = "performance3.rs"
+
+[[bin]]
+name = "performance3_sol"
+path = "../../solutions/33_performance/performance3.rs"
+
+[[bin]]
+name = "performance4"
+path = "performance4.rs"
+
+[[bin]]
+name = "performance4_sol"
+path = "../../solutions/33_performance/performance4.rs"
+
+[[bin]]
+name = "performance5"
+path = "performance5.rs"
+
+[[bin]]
+name = "performance5_sol"
+path = "../../solutions/33_performance/performance5.rs"
+
+[[bin]]
+name = "performance6"
+path = "performance6.rs"
+
+[[bin]]
+name = "performance6_sol"
+path = "../../solutions/33_performance/performance6.rs"

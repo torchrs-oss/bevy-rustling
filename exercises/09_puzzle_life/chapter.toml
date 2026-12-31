@@ -1,0 +1,54 @@
+title = "Puzzle: Game of Life"
+intro = """
+The end of Part I, and a puzzle box instead of a lesson. In four stages you will
+grow a complete Game of Life: a dish of cells, a neighbour count, the rules of
+birth and death, and finally a plugin in which a glider circles the world.
+
+Nothing here is new. You will combine components, queries, resources, commands,
+ordering, sets and plugins, and you will write more code than usual. Once a stage
+is solved, run its program with `cargo run -p ch09_puzzle_life --bin life3` (or
+another stage) to see it live in your terminal.
+"""
+
+[[exercise]]
+name = "life1"
+mode = "test"
+hint = """
+Use two nested loops over y and x. `commands.spawn(..)` returns `EntityCommands`:
+keep it in a `let mut` variable, `insert(Alive)` only if `seed.living` contains
+the square, and use its `id()` for the entry in the `Grid`'s HashMap.
+"""
+
+[[exercise]]
+name = "life2"
+mode = "test"
+hint = """
+Add two parameters: `Res<Grid>` and a query filtered by `With<Alive>`. For every
+offset, `grid.0.get(&square)` gives an `Option<&Entity>` (None is off the board),
+and `contains` on the second query tells you whether that entity is alive. Count
+in a local variable and assign it at the end, so old counts never pile up.
+"""
+
+[[exercise]]
+name = "life3"
+mode = "test"
+hint = """
+Each rule system needs a query for `(Entity, &Neighbours)`: one filtered to the
+living, the other to the dead. Change the marker through `commands.entity(..)`.
+
+If everything passes except the blinker and the crowd, look at the schedule. The
+deaths are applied before the second count, so the births are judged by a board
+that is half old and half new. How many counts does one generation need?
+"""
+
+[[exercise]]
+name = "life4"
+mode = "test"
+hint = """
+1. `%` keeps the sign in Rust: -1 % 8 is -1. `(-1_i32).rem_euclid(8)` is 7. The
+   board size is in the `Seed` resource.
+2. The census needs `ResMut<Census>` and a query of the living.
+3. `configure_sets(Update, (..).chain())` orders the sets, and `.in_set(..)` puts a
+   system, or a tuple of systems, into one. `build` only gets `&self`, so the list
+   of living squares has to be cloned.
+"""

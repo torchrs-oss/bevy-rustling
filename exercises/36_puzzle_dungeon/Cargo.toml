@@ -1,0 +1,52 @@
+[package]
+name = "ch36_puzzle_dungeon"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "dungeon1"
+path = "dungeon1.rs"
+
+[[bin]]
+name = "dungeon1_sol"
+path = "../../solutions/36_puzzle_dungeon/dungeon1.rs"
+
+[[bin]]
+name = "dungeon2"
+path = "dungeon2.rs"
+
+[[bin]]
+name = "dungeon2_sol"
+path = "../../solutions/36_puzzle_dungeon/dungeon2.rs"
+
+[[bin]]
+name = "dungeon3"
+path = "dungeon3.rs"
+
+[[bin]]
+name = "dungeon3_sol"
+path = "../../solutions/36_puzzle_dungeon/dungeon3.rs"
+
+[[bin]]
+name = "dungeon4"
+path = "dungeon4.rs"
+
+[[bin]]
+name = "dungeon4_sol"
+path = "../../solutions/36_puzzle_dungeon/dungeon4.rs"
+
+[[bin]]
+name = "dungeon5"
+path = "dungeon5.rs"
+
+[[bin]]
+name = "dungeon5_sol"
+path = "../../solutions/36_puzzle_dungeon/dungeon5.rs"

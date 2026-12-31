@@ -1,0 +1,69 @@
+[package]
+name = "ch22_assets"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+bevy_rustling_support = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "assets1"
+path = "assets1.rs"
+
+[[bin]]
+name = "assets1_sol"
+path = "../../solutions/22_assets/assets1.rs"
+
+[[bin]]
+name = "assets2"
+path = "assets2.rs"
+
+[[bin]]
+name = "assets2_sol"
+path = "../../solutions/22_assets/assets2.rs"
+
+[[bin]]
+name = "assets3"
+path = "assets3.rs"
+
+[[bin]]
+name = "assets3_sol"
+path = "../../solutions/22_assets/assets3.rs"
+
+[[bin]]
+name = "assets4"
+path = "assets4.rs"
+
+[[bin]]
+name = "assets4_sol"
+path = "../../solutions/22_assets/assets4.rs"
+
+[[bin]]
+name = "assets5"
+path = "assets5.rs"
+
+[[bin]]
+name = "assets5_sol"
+path = "../../solutions/22_assets/assets5.rs"
+
+[[bin]]
+name = "assets6"
+path = "assets6.rs"
+
+[[bin]]
+name = "assets6_sol"
+path = "../../solutions/22_assets/assets6.rs"
+
+[[bin]]
+name = "assets7"
+path = "assets7.rs"
+
+[[bin]]
+name = "assets7_sol"
+path = "../../solutions/22_assets/assets7.rs"

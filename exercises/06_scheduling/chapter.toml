@@ -1,0 +1,67 @@
+title = "Ordering and System Sets"
+intro = """
+The dinner rush is here and your kitchen brigade is full of eager systems,
+all working at once unless you tell them otherwise. Learn to say who goes
+first: `before`, `after`, `chain`, sync points, system sets, the built-in
+schedules and `chain_weak`.
+
+Most tests in this chapter replay your kitchen with every undeclared order
+shuffled, so "it worked when I ran it" is not good enough.
+"""
+
+[[exercise]]
+name = "scheduling1"
+mode = "test"
+hint = """
+Two rules are enough: one between lighting and cooking, one between cooking
+and serving. `.after(other_system)` goes right on a system inside the tuple.
+"""
+
+[[exercise]]
+name = "scheduling2"
+mode = "test"
+hint = """
+One call on the whole tuple does it, as long as the tuple is written from the
+bottom of the burger to the top.
+"""
+
+[[exercise]]
+name = "scheduling3"
+mode = "test"
+hint = """
+`Commands` are applied at a sync point. One flavour of chaining inserts it
+automatically, and the other deliberately doesn't.
+"""
+
+[[exercise]]
+name = "scheduling4"
+mode = "test"
+hint = """
+`app.configure_sets(Update, (..).chain())` orders the sets. In each station
+function, `.in_set(..)` can be called on the whole tuple.
+"""
+
+[[exercise]]
+name = "scheduling5"
+mode = "test"
+hint = """
+Read the comment above each job, then the two timetable lines in the header.
+"Pre" comes before the ordinary one, "Post" after it.
+"""
+
+[[exercise]]
+name = "scheduling6"
+mode = "test"
+hint = """
+`chain_weak()` replaces `chain()` on the sets. Then ask which two systems talk
+through the bell, and give that pair its own `.after`.
+"""
+
+[[exercise]]
+name = "scheduling7"
+mode = "test"
+hint = """
+Derive `SystemSet, Debug, Clone, PartialEq, Eq, Hash`. You need
+`configure_sets` with `chain`, `(cook, serve).chain().in_set(..)` per course,
+and two more schedules: one for once at the start, one for the very end.
+"""

@@ -1,0 +1,60 @@
+[package]
+name = "ch02_systems"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "systems1"
+path = "systems1.rs"
+
+[[bin]]
+name = "systems1_sol"
+path = "../../solutions/02_systems/systems1.rs"
+
+[[bin]]
+name = "systems2"
+path = "systems2.rs"
+
+[[bin]]
+name = "systems2_sol"
+path = "../../solutions/02_systems/systems2.rs"
+
+[[bin]]
+name = "systems3"
+path = "systems3.rs"
+
+[[bin]]
+name = "systems3_sol"
+path = "../../solutions/02_systems/systems3.rs"
+
+[[bin]]
+name = "systems4"
+path = "systems4.rs"
+
+[[bin]]
+name = "systems4_sol"
+path = "../../solutions/02_systems/systems4.rs"
+
+[[bin]]
+name = "systems5"
+path = "systems5.rs"
+
+[[bin]]
+name = "systems5_sol"
+path = "../../solutions/02_systems/systems5.rs"
+
+[[bin]]
+name = "systems6"
+path = "systems6.rs"
+
+[[bin]]
+name = "systems6_sol"
+path = "../../solutions/02_systems/systems6.rs"

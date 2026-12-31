@@ -1,0 +1,66 @@
+title = "Transforms"
+intro = """
+A clockmaker needs help with her orrery, a brass model of the solar system. You
+will place, turn and resize things with `Transform`, mount moons on planets, learn
+when the world-space `GlobalTransform` is up to date, and convert between world and
+local space. Nothing is drawn here; to watch transforms move, see the official
+example (needs a window):
+https://github.com/bevyengine/bevy/blob/v0.20.1/examples/transforms/transform.rs
+"""
+
+[[exercise]]
+name = "transforms1"
+mode = "test"
+hint = """
+`Transform::from_xyz(..)` or `Transform::default()`, followed by
+`.with_scale(Vec3::splat(..))`, covers both bodies. The sun's spring: assigning
+`rotation` replaces the old rotation every frame. `Transform` has a `rotate_y`
+method that adds to it instead.
+"""
+
+[[exercise]]
+name = "transforms2"
+mode = "test"
+hint = """
+`comet.forward()` is the direction of the nose: multiply it by `SPEED` and add it
+to `comet.translation` (compute the step first, then add it). For the telescope,
+call `look_at` on it with the planet's `translation` and `Vec3::Y` as up.
+"""
+
+[[exercise]]
+name = "transforms3"
+mode = "test"
+hint = """
+Nest the parts with `children![..]`, one level inside the other, so that there is
+a single `commands.spawn` call for the sun. Keep every component and number each
+part already has.
+"""
+
+[[exercise]]
+name = "transforms4"
+mode = "test"
+hint = """
+Register `record_moon` on its own in `PostUpdate`, and order it
+`.after(TransformSystems::Propagate)`. Being in `PostUpdate` is not enough: without
+the ordering it may still run before propagation.
+"""
+
+[[exercise]]
+name = "transforms5"
+mode = "test"
+hint = """
+Ask for the moon's `Entity` (`Single<Entity, With<Moon>>`) and a `TransformHelper`,
+call `compute_global_transform`, and take `.translation()` of the `Ok` value.
+Remember to import the helper.
+"""
+
+[[exercise]]
+name = "transforms6"
+mode = "test"
+hint = """
+Both systems start by asking `helper.compute_global_transform(..)` for fresh values.
+For the asteroid, call `reparented_to` on its global transform with the planet's,
+then `insert` the resulting `Transform` together with `ChildOf(planet)`. For the
+flag, convert the site with the inverse of the planet's affine, and spawn
+`(Flag, Transform::from_translation(..), ChildOf(..))`.
+"""

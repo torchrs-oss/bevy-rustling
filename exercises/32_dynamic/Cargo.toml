@@ -1,0 +1,52 @@
+[package]
+name = "ch32_dynamic"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "dynamic1"
+path = "dynamic1.rs"
+
+[[bin]]
+name = "dynamic1_sol"
+path = "../../solutions/32_dynamic/dynamic1.rs"
+
+[[bin]]
+name = "dynamic2"
+path = "dynamic2.rs"
+
+[[bin]]
+name = "dynamic2_sol"
+path = "../../solutions/32_dynamic/dynamic2.rs"
+
+[[bin]]
+name = "dynamic3"
+path = "dynamic3.rs"
+
+[[bin]]
+name = "dynamic3_sol"
+path = "../../solutions/32_dynamic/dynamic3.rs"
+
+[[bin]]
+name = "dynamic4"
+path = "dynamic4.rs"
+
+[[bin]]
+name = "dynamic4_sol"
+path = "../../solutions/32_dynamic/dynamic4.rs"
+
+[[bin]]
+name = "dynamic5"
+path = "dynamic5.rs"
+
+[[bin]]
+name = "dynamic5_sol"
+path = "../../solutions/32_dynamic/dynamic5.rs"

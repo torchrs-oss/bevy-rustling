@@ -1,0 +1,60 @@
+title = "Query Conflicts and Borrowing"
+intro = """
+Welcome to the fencing hall. A duel has rules, and so does borrowing: a system
+may not hold two ways to change the same data. Here you will meet Bevy's
+access conflicts (errors B0001 and B0002, which panic when the system is first
+set up) and the tools that solve them: `Without`, `ParamSet`, `get_many_mut`.
+You will finish with the parameters that quietly skip a system altogether.
+"""
+
+[[exercise]]
+name = "conflicts1"
+mode = "test"
+hint = """
+The panic names the system and the second query. Add a `Without<..>` filter so
+that one query can never contain an entity that the other one holds. Filters can
+be combined in a tuple: `(With<A>, Without<B>)`.
+"""
+
+[[exercise]]
+name = "conflicts2"
+mode = "test"
+hint = """
+Use one parameter: `mut set: ParamSet<(FirstQuery, SecondQuery)>`. Read the
+captain through `set.p0()` and copy the number out (`.map(..)` on the result of
+`single()` helps). Only then loop over `&mut set.p1()`.
+"""
+
+[[exercise]]
+name = "conflicts3"
+mode = "test"
+hint = """
+A `ResMut<Score>` can do everything a `Res<Score>` can. Delete one parameter,
+and save the old number in a `let` before you add the point.
+"""
+
+[[exercise]]
+name = "conflicts4"
+mode = "test"
+hint = """
+`fencers.get_many_mut([a, b])` returns a `Result` holding an array, which you
+can take apart with `let Ok([mut x, mut y]) = .. else { return };`.
+"""
+
+[[exercise]]
+name = "conflicts5"
+mode = "test"
+hint = """
+`Query` takes a filter as its second type argument. You want the entities
+`Without` the marker that all resource entities have. Remember the `use` line.
+"""
+
+[[exercise]]
+name = "conflicts6"
+mode = "test"
+hint = """
+`advance`: `Without`, as in the first duel. `catch_breath`: `Single` skips when
+there are two matches; you want a parameter that accepts one or more, then a loop.
+`tick_clock`: a `Populated<(), With<..>>` parameter you never read is enough.
+`announce`: take `Option<Single<&Name, With<..>>>` and `match` on it.
+"""

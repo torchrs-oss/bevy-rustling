@@ -1,0 +1,44 @@
+[package]
+name = "ch18_puzzle_sokoban"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "sokoban1"
+path = "sokoban1.rs"
+
+[[bin]]
+name = "sokoban1_sol"
+path = "../../solutions/18_puzzle_sokoban/sokoban1.rs"
+
+[[bin]]
+name = "sokoban2"
+path = "sokoban2.rs"
+
+[[bin]]
+name = "sokoban2_sol"
+path = "../../solutions/18_puzzle_sokoban/sokoban2.rs"
+
+[[bin]]
+name = "sokoban3"
+path = "sokoban3.rs"
+
+[[bin]]
+name = "sokoban3_sol"
+path = "../../solutions/18_puzzle_sokoban/sokoban3.rs"
+
+[[bin]]
+name = "sokoban4"
+path = "sokoban4.rs"
+
+[[bin]]
+name = "sokoban4_sol"
+path = "../../solutions/18_puzzle_sokoban/sokoban4.rs"

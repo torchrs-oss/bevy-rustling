@@ -1,0 +1,68 @@
+[package]
+name = "ch21_math"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "math1"
+path = "math1.rs"
+
+[[bin]]
+name = "math1_sol"
+path = "../../solutions/21_math/math1.rs"
+
+[[bin]]
+name = "math2"
+path = "math2.rs"
+
+[[bin]]
+name = "math2_sol"
+path = "../../solutions/21_math/math2.rs"
+
+[[bin]]
+name = "math3"
+path = "math3.rs"
+
+[[bin]]
+name = "math3_sol"
+path = "../../solutions/21_math/math3.rs"
+
+[[bin]]
+name = "math4"
+path = "math4.rs"
+
+[[bin]]
+name = "math4_sol"
+path = "../../solutions/21_math/math4.rs"
+
+[[bin]]
+name = "math5"
+path = "math5.rs"
+
+[[bin]]
+name = "math5_sol"
+path = "../../solutions/21_math/math5.rs"
+
+[[bin]]
+name = "math6"
+path = "math6.rs"
+
+[[bin]]
+name = "math6_sol"
+path = "../../solutions/21_math/math6.rs"
+
+[[bin]]
+name = "math7"
+path = "math7.rs"
+
+[[bin]]
+name = "math7_sol"
+path = "../../solutions/21_math/math7.rs"

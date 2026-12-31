@@ -1,0 +1,64 @@
+title = "Time and Timers"
+intro = """
+All aboard the Bevy Valley Railway, where nothing matters more than the
+timetable. You will move trains at the same speed on every computer, drive the
+clock by hand, ring bells with `Timer`, measure delays with `Stopwatch`, pause
+and speed up game time, and meet `FixedUpdate`, the signalman's steady clock.
+"""
+
+[[exercise]]
+name = "time1"
+mode = "test"
+hint = """
+Add a `Res<Time>` parameter and scale the movement by the seconds this frame took.
+"""
+
+[[exercise]]
+name = "time2"
+mode = "test"
+hint = """
+Count frames: one priming `update()` that lasts zero seconds, then as many
+frames as it takes, each no longer than 250 ms.
+"""
+
+[[exercise]]
+name = "time3"
+mode = "test"
+hint = """
+The bell needs a timer that starts over (`TimerMode`). The guard needs the
+question that is true only on the tick where the timer ran out.
+"""
+
+[[exercise]]
+name = "time4"
+mode = "test"
+hint = """
+`Timer::times_finished_this_tick()` tells you how many churns to add, even zero.
+"""
+
+[[exercise]]
+name = "time5"
+mode = "test"
+hint = """
+`obey_orders` needs `ResMut<Time<Virtual>>`: pause, unpause, set_relative_speed.
+The `Delay` stopwatch has its own pause/unpause, and should be ticked with a
+clock that the halt does not stop: `Res<Time<Real>>`.
+"""
+
+[[exercise]]
+name = "time6"
+mode = "test"
+hint = """
+Two changes in `signalling`: choose the schedule for fixed steps, and insert a
+`Time::<Fixed>` with the right number of steps per second.
+"""
+
+[[exercise]]
+name = "time7"
+mode = "test"
+hint = """
+Add a system in `PreUpdate` that only sets `pull_waiting`; let `throw_points`
+read and clear that flag. For the trains, a resource holding a repeating
+`Timer`, ticked with `time.delta()` in `FixedUpdate`, does the job. If the order
+of your two fixed systems matters to you, `.chain()` them.
+"""

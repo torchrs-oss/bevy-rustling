@@ -1,0 +1,77 @@
+title = "Custom System Params and Query Data"
+intro = """
+This is Pip, who fixes things for the whole village and wants a toolbelt like a
+Swiss-army knife: many tools that fold into one handle.
+
+You will fold parameters into your own `SystemParam`, give names to query tuples
+and filters, write generic systems, and pipe systems together. You also decide
+what happens when a parameter cannot be fetched. The last puzzle uses it all.
+Everything here runs without a window.
+"""
+
+[[exercise]]
+name = "system_params1"
+mode = "test"
+hint = """
+"Does not describe a valid system configuration" often means that one parameter of the
+system is not a `SystemParam`. Put `#[derive(SystemParam)]` on the struct. The new field looks just like the one
+for `Screws`: a `ResMut` with the lifetime `'w`. A field is reached through `self`
+inside `fix`.
+"""
+
+[[exercise]]
+name = "system_params2"
+mode = "test"
+hint = """
+Three changes to the struct: `&'static mut` for the edge, the `mutable` option in a
+`#[query_data(..)]` attribute, and an `Option<&'static ..>` field. In `hone`,
+`self.edge.0` is an ordinary number: `.min(..)` keeps it below the limit.
+"""
+
+[[exercise]]
+name = "system_params3"
+mode = "test"
+hint = """
+Add two fields. One is a plain `Without<..>`. "Rusty or loose" is a single field
+of type `Or<(.., ..)>`: two separate `With` fields would demand both problems.
+"""
+
+[[exercise]]
+name = "system_params4"
+mode = "test"
+hint = """
+Add `<T: Component>` after the function name and replace `Knife` by `T` in the
+parameters. Do the same inside `track`. When you pass a generic system to
+`add_systems`, say which one you mean with the turbofish: `system::<T>`.
+"""
+
+[[exercise]]
+name = "system_params5"
+mode = "test"
+hint = """
+`saw_planks`: the smaller of the order and the wood is what you can saw. The line:
+`read_note` returns a `Result`, but `saw_planks` wants a `u32`, so put a `.map(..)`
+between them that replaces an error by 0 (see `Result::unwrap_or`). Then `.pipe(..)`
+twice.
+"""
+
+[[exercise]]
+name = "system_params6"
+mode = "test"
+hint = """
+`repair` should be skipped: `If<Workbench>`. `write_diary` must run anyway but does
+not care why: `Option<Workbench>`. `update_sign` wants the reason: take a `Result`
+and `match` on it; the message becomes a `String` with `.to_string()`. For the lamp,
+copy the attribute that the `item` field has.
+"""
+
+[[exercise]]
+name = "system_params7"
+mode = "test"
+hint = """
+1: `Has<Oiled>` or `Option<&'static Oiled>`. 2: one more `Without` field.
+3: move both queries, unchanged, into the tuple of one `ParamSet<'w, 's, (..)>`
+field, and add a `Local<'s, u32>`. 4: read the goal through `p0()` into a plain
+number first; then loop over `&mut self.<field>.p1()`. Count only blades that are
+below the goal. The local is changed with `*self.<field> += 1`. 5: `pipe`.
+"""

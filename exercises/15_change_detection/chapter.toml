@@ -1,0 +1,65 @@
+title = "Change Detection"
+intro = """
+The museum closes at six, and you are the night guard. Nobody can watch every
+painting all the time, so Bevy keeps track of what was added, changed or
+removed. Learn to react to exactly that: `Added`, `Changed`, `Ref`,
+`set_if_neq`, `RemovedComponents` and changed resources.
+"""
+
+[[exercise]]
+name = "change_detection1"
+mode = "test"
+hint = """
+A second type parameter of `Query` is a filter. `Changed<Tilt>` can filter
+on a component that the query does not fetch.
+"""
+
+[[exercise]]
+name = "change_detection2"
+mode = "test"
+hint = """
+`Changed<Visitor>` matches every write, and `wander` writes all the time.
+There is a narrower filter that only matches newly arrived components.
+"""
+
+[[exercise]]
+name = "change_detection3"
+mode = "test"
+hint = """
+Fetch `Ref<Room>` and call `is_added()` and `is_changed()` on it. A new
+component is both added and changed, so think about which you ask first.
+"""
+
+[[exercise]]
+name = "change_detection4"
+mode = "test"
+hint = """
+Writing through `*lamp = ...` always flags the component. `Lamp` derives
+`PartialEq`, so `set_if_neq` is available on `lamp`.
+"""
+
+[[exercise]]
+name = "change_detection5"
+mode = "test"
+hint = """
+`.chain()` runs systems in the order you list them. Which one has to go
+first so that the other can see its work in the same frame?
+"""
+
+[[exercise]]
+name = "change_detection6"
+mode = "test"
+hint = """
+Add a `mut removed: RemovedComponents<OnDisplay>` parameter and loop over
+`removed.read()`. Despawned entities show up there too.
+"""
+
+[[exercise]]
+name = "change_detection7"
+mode = "test"
+hint = """
+`assess` needs `Ref<Position>` (moved means changed but not added) and
+`RemovedComponents<Exhibit>`. Read all removals every run, even if you already
+know there is an alert (beware of `||` skipping the read), or they linger.
+Finish with `set_if_neq`, and give `announce` a `run_if`.
+"""

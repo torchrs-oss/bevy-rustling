@@ -1,0 +1,59 @@
+title = "Sub-apps and Extraction"
+intro = """
+Welcome to the shadow-puppet theatre: puppets move on a stage, the audience sees
+only a screen. Bevy's renderer works like that. It lives in a second world, and
+each frame is EXTRACTED from the main world into it. You will build such a screen
+by hand: a sub-app, an extract function, partner entities, extraction plugins.
+Our screen paints with text. The real one (`RenderApp`, in `bevy::render`) adds the
+GPU: pipelines, bind groups, draw calls, often on a thread of its own. This course
+has no GPU, so continue with `examples/ecs/extraction.rs`, `examples/shader/` and
+`examples/shader_advanced/` at https://github.com/bevyengine/bevy/tree/v0.20.1/examples
+"""
+
+[[exercise]]
+name = "render_world1"
+mode = "test"
+hint = """
+`update_schedule` is a public field holding an `Option`: wrap the interned label
+of the schedule that `flicker` was added to. `App` has a method for adopting a
+finished sub-app: look for `insert_sub_app`.
+"""
+
+[[exercise]]
+name = "render_world2"
+mode = "test"
+hint = """
+You hold both worlds as `&mut World`, so ordinary `World` methods are enough:
+`stage.query::<..>().iter(stage)`, `stage.resource::<..>()` and `screen.spawn(..)`.
+Read the zoom into a variable before you loop. To get rid of the old shadows,
+`World::despawn_all` takes a query filter as its type parameter.
+"""
+
+[[exercise]]
+name = "render_world3"
+mode = "test"
+hint = """
+Two changes. The puppet must require `SyncToSubWorld<ScreenApp>`, or it gets no
+partner. And the query must ask for the partner's id, `SubEntity<ScreenApp>`,
+instead of the puppet's own `Entity`. The loop can stay as it is.
+"""
+
+[[exercise]]
+name = "render_world4"
+mode = "test"
+hint = """
+Plugins in a tuple are built from first to last. Which one creates the sub-app,
+and which one needs it? For the lamp, copy what `Pose` does, with the `Resource`
+flavours of the derive and the plugin (the `#[extract_app(..)]` line is the same).
+"""
+
+[[exercise]]
+name = "render_world5"
+mode = "test"
+hint = """
+Curtain: let `QueryData` be a tuple that also asks `Has<BehindCurtain>`, and return
+`None` when it is true. That removes `Target`, so `Target` must name the component
+to take away. Leave `QueryFilter` alone: filtered-out puppets keep their old shadow.
+Sparks: in `ExtractSchedule`, read `mut sparks: Extract<MessageReader<Spark>>` and
+spawn the glow together with `TemporaryEntity::<ScreenApp>::default()`.
+"""

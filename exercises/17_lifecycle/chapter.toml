@@ -1,0 +1,69 @@
+title = "Required Components, Hooks, Immutability"
+intro = """
+The Grand Library has thousands of books and very forgetful clerks. Instead of
+reminding the clerks, you will build the house rules into the components:
+components that bring their own paperwork, hooks that run whenever a component
+comes or goes, values that nobody can change in secret, and books that hide from
+queries. The centrepiece is a card catalogue that is never out of date.
+"""
+
+[[exercise]]
+name = "lifecycle1"
+hint = """
+`#[require(..)]` takes a comma-separated list, and each entry may carry a value,
+written just as you would construct it. If `RareBook` requires `Book`, it inherits
+the 21 days: what does a requirement placed directly on `RareBook` do to that?
+"""
+
+[[exercise]]
+name = "lifecycle2"
+hint = """
+Renewing inserts over an existing value. Which hook runs only when the component
+was *not* there before? The attribute takes several hooks, separated by commas.
+`take_back` is the mirror image of `lend_out`.
+"""
+
+[[exercise]]
+name = "lifecycle3"
+hint = """
+The partner of `on_insert` is `on_discard`. The hook body looks almost like `load`:
+inside it, `world.get::<Weight>(..)` still returns the old value. If only the
+rebinding test fails, you attached it to `on_remove`, which skips overwrites.
+"""
+
+[[exercise]]
+name = "lifecycle4"
+hint = """
+Add `immutable` to the list inside `#[component(..)]`. The error about
+`Mutability` then points at the query asking for `&mut Weight`. Ask for `&Weight`
+instead, and let `commands.entity(book)` insert a freshly computed `Weight`.
+"""
+
+[[exercise]]
+name = "lifecycle5"
+hint = """
+Both hooks start alike: `world.get::<ShelfMark>(context.entity)` and clone the
+string, so that the borrow of `world` ends before you call
+`world.resource_mut::<Catalogue>()`. In `pull_card`, compare `catalogue.find(..)`
+with this entity before removing anything. Attach them as `on_insert` and
+`on_discard`.
+"""
+
+[[exercise]]
+name = "lifecycle6"
+hint = """
+`Disabled` is an ordinary component: insert it to hide, remove it to show.
+The restorer wants only hidden books (`With`), the insurance wants both kinds
+(`Allow`). `remove` accepts a tuple if two components have to go.
+"""
+
+[[exercise]]
+name = "lifecycle7"
+hint = """
+Take the rules one at a time; each has its own test.
+Rule 2 is lifecycle5 with a set per subject: `entry(..).or_default()` helps when
+filing, and remember to drop a set once it is empty. Rule 3: which hook ignores
+overwrites? A `DeferredWorld` has `get_mut::<T>(entity)`. Rule 5: a query
+`Without<OnLoan>` already skips disabled books, and `query.contains(entity)` tells
+you whether a book from the index passes.
+"""

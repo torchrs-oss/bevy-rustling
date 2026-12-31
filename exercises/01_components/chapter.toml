@@ -1,0 +1,57 @@
+title = "Entities and Components"
+intro = """
+Welcome to the beehive! An entity is just an ID; components are the data that
+make it a queen, a worker or a drone. Here you will define components, spawn
+bees, read them back from the `World`, change them, bundle them, and learn what
+happens to an ID when its bee is gone.
+"""
+
+[[exercise]]
+name = "components1"
+mode = "test"
+hint = """
+The compiler says a type is not a `Component` or `Bundle`. Rust can write that
+implementation for you: look at how the header's examples are annotated.
+"""
+
+[[exercise]]
+name = "components2"
+mode = "test"
+hint = """
+Call `world.spawn` three times, each with the `Bee` marker and one `Role`, and
+keep each `.id()`.
+"""
+
+[[exercise]]
+name = "components3"
+mode = "test"
+hint = """
+`spawn` accepts `Name::new(..)` like any other component. In `roll_call`,
+`bee.get::<Nectar>()` is an `Option`: use `match` or `if let` for both cases.
+"""
+
+[[exercise]]
+name = "components4"
+mode = "test"
+hint = """
+Start from `world.entity_mut(bee)`. `insert` takes one component or a tuple of
+them, and `remove::<T>()` takes a component off.
+"""
+
+[[exercise]]
+name = "components5"
+mode = "test"
+hint = """
+Add a derive for `Bundle` above the struct, then give it one more field and
+fill that field in `worker`.
+"""
+
+[[exercise]]
+name = "components6"
+mode = "test"
+hint = """
+Loop over the roster and start with `world.get_entity_mut(id)`; on `Err`,
+`continue`. An entity you hold can `get`, `remove` and `despawn`. Add up the
+nectar as you go and update the hive's `Honey` once the loop is done
+(`world.get_mut::<Honey>(hive)` or `insert` a new value).
+"""

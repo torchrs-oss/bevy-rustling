@@ -1,0 +1,68 @@
+title = "Exclusive Systems and Direct World Access"
+intro = """
+Ordinary systems see the stage from the audience. You are the stage manager, and you
+work behind the curtain, where you can reach everything at once: scenery, costumes,
+cue sheet and fuse box. This chapter hands you the `World` itself. You will learn to
+borrow it in pieces, to use queries and commands inside exclusive code, what hooks and
+observers get instead, and how to show a query to a helper through a lens. With this
+power comes a price: while you hold the whole world, nobody else can work.
+"""
+
+[[exercise]]
+name = "world_access1"
+hint = """
+Start with the signature `fn change_scene(world: &mut World)`; the compiler then lists
+every line that has to change. `world.query_filtered::<Entity, (..)>().iter(world)`
+replaces the first query: collect it into a `Vec` so the borrow ends. Store the final
+count in a variable before you reach for `world.resource_mut`.
+"""
+
+[[exercise]]
+name = "world_access2"
+hint = """
+`actor.take::<UpNext>()` returns an `Option<UpNext>`, and `let Some(UpNext(new)) = ..
+else { return }` unpacks it. Inserting over an existing `Costume` destroys the old
+one, so `take` that first. `actor.resource_mut::<Laundry>()` finds the basket.
+"""
+
+[[exercise]]
+name = "world_access3"
+hint = """
+The body of the function barely changes: it moves into a closure
+`|world, mut sheet: Mut<CueSheet>| { .. }` passed to `world.resource_scope`. A `return`
+in the closure only leaves the closure. Removing and inserting is no longer your job.
+"""
+
+[[exercise]]
+name = "world_access4"
+hint = """
+`state` can be the second parameter of the system: `&mut SystemState<(..)>` with the same
+tuple inside. Then the line with `SystemState::new` goes away. Call `state.apply(world)`
+after the loop, when `reports` and `commands` are no longer needed.
+"""
+
+[[exercise]]
+name = "world_access5"
+hint = """
+Replace `&mut World` in `on_surge` by `DeferredWorld`. In `blow_lamp`, the `Mut<Lamp>` from
+`world.get_mut::<Lamp>(..)` borrows the world: copy `watts` and `circuit` out of it before
+you ask for the `Circuit`. The smoke goes through `world.commands()`.
+"""
+
+[[exercise]]
+name = "world_access6"
+hint = """
+`standing.transmute_lens::<&Weight>()` gives a lens, and `.query()` on it is what the
+helper wants. For `join`, write the type of the result on the variable, so that Bevy
+knows what to show: `QueryLens<(&Weight, &Ropes)>`. A lens in a variable must be `mut`.
+"""
+
+[[exercise]]
+name = "world_access7"
+hint = """
+Build it one cue at a time; each kind has its own test. Frame: `world.resource_scope(|world,
+mut script: Mut<Script>| { .. Ok(()) })` around a `while script.next < script.cues.len()`
+loop. Copy the index and advance `next` first, then `match &script.cues[index]`, so that
+`Interval` can simply `break`. For the swap, `take` both costumes before inserting either.
+Inside the closure, `?` works on `run_system_once`, because the closure returns a `Result`.
+"""

@@ -1,0 +1,76 @@
+[package]
+name = "ch14_observers"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "observers1"
+path = "observers1.rs"
+
+[[bin]]
+name = "observers1_sol"
+path = "../../solutions/14_observers/observers1.rs"
+
+[[bin]]
+name = "observers2"
+path = "observers2.rs"
+
+[[bin]]
+name = "observers2_sol"
+path = "../../solutions/14_observers/observers2.rs"
+
+[[bin]]
+name = "observers3"
+path = "observers3.rs"
+
+[[bin]]
+name = "observers3_sol"
+path = "../../solutions/14_observers/observers3.rs"
+
+[[bin]]
+name = "observers4"
+path = "observers4.rs"
+
+[[bin]]
+name = "observers4_sol"
+path = "../../solutions/14_observers/observers4.rs"
+
+[[bin]]
+name = "observers5"
+path = "observers5.rs"
+
+[[bin]]
+name = "observers5_sol"
+path = "../../solutions/14_observers/observers5.rs"
+
+[[bin]]
+name = "observers6"
+path = "observers6.rs"
+
+[[bin]]
+name = "observers6_sol"
+path = "../../solutions/14_observers/observers6.rs"
+
+[[bin]]
+name = "observers7"
+path = "observers7.rs"
+
+[[bin]]
+name = "observers7_sol"
+path = "../../solutions/14_observers/observers7.rs"
+
+[[bin]]
+name = "observers8"
+path = "observers8.rs"
+
+[[bin]]
+name = "observers8_sol"
+path = "../../solutions/14_observers/observers8.rs"

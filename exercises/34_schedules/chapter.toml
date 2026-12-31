@@ -1,0 +1,71 @@
+title = "Custom Schedules and Executors"
+intro = """
+It is game night, and the Goose Race is on the table: roll the die, move your
+goose, first one home wins. A board game does not care about frames, it goes turn
+by turn. So you will build schedules of your own: run them on demand, slip them
+into Bevy's frame, run them many times in a blink, choose the threads they run on,
+and have Bevy check the rulebook for gaps. In the end you direct the TV final,
+with a remote control that steps through a turn.
+
+The finer tool for that, stepping through single systems, needs an extra cargo
+feature. See Bevy's official example `ecs/system_stepping` for it in action.
+"""
+
+[[exercise]]
+name = "schedules1"
+mode = "test"
+hint = """
+There are two gaps. In `goose_race`, the first argument of `add_systems` says which
+schedule the systems go into, and it takes your own label just as well as `Update`.
+In `take_turn` you have the `World`: it can run a schedule if you give it the label.
+"""
+
+[[exercise]]
+name = "schedules2"
+mode = "test"
+hint = """
+Copy the derive line of `Referee` for `Unboxing`. After the `add_systems` calls, get
+`MainScheduleOrder` with `app.world_mut().resource_mut::<..>()`. The referee goes on
+the every-frame list (`insert_after`), the unboxing on the startup list
+(`insert_startup_after`). The first argument is the neighbour, the second is yours.
+"""
+
+[[exercise]]
+name = "schedules3"
+mode = "test"
+hint = """
+Use a `loop` that ends with `world.run_schedule(Turn)` and starts with the reasons to
+`return`. Read the `Table` afresh in every round of the loop, because a turn changes
+it. Look at the button only when the current player is human, and set it back to
+`false` right before that turn.
+"""
+
+[[exercise]]
+name = "schedules4"
+mode = "test"
+hint = """
+Which systems call the `antique_cup`, and which schedule are they in? Use
+`app.edit_schedule` with that label, and `set_executor` inside, as in the header. A
+schedule that you leave alone already has the multi-threaded executor.
+"""
+
+[[exercise]]
+name = "schedules5"
+mode = "test"
+hint = """
+Use `app.edit_schedule(Turn, |schedule| ..)` for the settings, as in the last puzzle.
+Then read the panic message of `the_rulebook_has_no_gaps`: it lists the pairs. Three
+of the systems form a chain. The other two only need `.ambiguous_with(..)` on one of
+them, naming the other. Tuples of systems can be nested.
+"""
+
+[[exercise]]
+name = "schedules6"
+mode = "test"
+hint = """
+Start with the setup: `for phase in PHASES { app.edit_schedule(phase, ..) }`. For
+`direct`, first write a helper that runs `PHASES[next]` and moves the cursor on, with
+`% PHASES.len()` to wrap around. All three buttons are then the same loop, "while
+there is no winner, run the next phase", and differ only in when they leave it: `Step`
+at once, `Continue` when the cursor is back at 0, `Play` never.
+"""

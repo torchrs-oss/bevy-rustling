@@ -1,0 +1,50 @@
+title = "Systems and the App"
+intro = """
+Up in the attic sits Tock, a clockwork automaton that has stopped working.
+Repair it by learning what drives a Bevy app: systems are plain functions,
+schedules decide when they run, and each `app.update()` plays one frame.
+You will also build systems from closures and decode the compiler's
+"not a valid system" complaint.
+"""
+
+[[exercise]]
+name = "systems1"
+mode = "test"
+hint = """
+`assemble` already registers one system with `add_systems`. Do the same for `turn_gear`, but in the schedule that runs every frame.
+"""
+
+[[exercise]]
+name = "systems2"
+mode = "test"
+hint = """
+Ask of each system: should this happen once, or every frame? `Startup` is for once, `Update` is for every frame.
+"""
+
+[[exercise]]
+name = "systems3"
+mode = "test"
+hint = """
+One `app.update()` is one frame. A plain Rust `for` loop over `0..turns` is all the gearbox you need.
+"""
+
+[[exercise]]
+name = "systems4"
+mode = "test"
+hint = """
+Give `drive_arms` a second parameter, a read-only `Query` of `Spring`. Then, for each arm, add up the springs instead of adding 1.
+"""
+
+[[exercise]]
+name = "systems5"
+mode = "test"
+hint = """
+Use `teeth` inside the closure; it needs `move` to take the value with it. Then add `gear(10)` the same way `gear(1)` is added.
+"""
+
+[[exercise]]
+name = "systems6"
+mode = "test"
+hint = """
+A system cannot take `&mut Bell`; take a `Query<&mut Bell>` and loop over it. Then you need a `Startup` system that spawns one entity with all three components, an `Update` system for the hand (`% 12` wraps it), and `oil_can(3)`.
+"""

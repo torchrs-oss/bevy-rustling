@@ -1,0 +1,86 @@
+title = "Events and Observers"
+intro = """
+You are standing at the mouth of a trapped dungeon corridor. Plates click, wires
+snap, levers creak, and every trap must answer at once. That is a job for events
+and observers: code that runs the moment something happens, not when the schedule
+gets around to it. You will aim events at single entities, listen to components
+coming and going, let a blow travel through layers of armour, and finally set off
+a chain reaction.
+"""
+
+[[exercise]]
+name = "observers1"
+mode = "test"
+hint = """
+The event is triggered and the observer function is finished, but the app has
+never heard of it. `App` has a method for observers next to `add_systems`. It
+takes only the function: which event it reacts to is already in its `On<..>`.
+"""
+
+[[exercise]]
+name = "observers2"
+mode = "test"
+hint = """
+There are four places to change: the derive (`Event`), `snap_wire` (it needs
+`Commands` and `trigger`), `swing_axe` (its first parameter becomes
+`On<WireSnapped>`, and the loop goes away: an observer runs once per event), and
+the plugin (`add_observer` replaces both the message and the `PostUpdate` system).
+"""
+
+[[exercise]]
+name = "observers3"
+mode = "test"
+hint = """
+Give `HammerBlow` an `entity: Entity` field and derive `EntityEvent` instead of
+`Event`. In the observer, `blow.entity` tells you who was hit, and
+`statues.get_mut(..)` looks up a single entity instead of looping over all.
+"""
+
+[[exercise]]
+name = "observers4"
+mode = "test"
+hint = """
+`commands.spawn(..)` returns `EntityCommands`, and those have an `observe` method
+that takes the same functions as `add_observer`. Do not forget to take the global
+observers out of the plugin.
+"""
+
+[[exercise]]
+name = "observers5"
+mode = "test"
+hint = """
+Go through the table in the header row by row. For rules 1 and 2, ask which events
+do not run when a value is merely replaced. For rule 3, check two things: which
+event is only about despawning, and which component every torch has, even a cold one.
+"""
+
+[[exercise]]
+name = "observers6"
+mode = "test"
+hint = """
+`count_in` and `count_out` have the right bodies but follow the presence of a
+pouch, while the sum depends on its value. Which pair of events follows the value?
+The third observer looks almost like `count_out`, with `ResMut<FloorGold>`; it
+must not run for a swap, so it needs the event that follows the presence.
+"""
+
+[[exercise]]
+name = "observers7"
+mode = "test"
+hint = """
+The attribute goes between the derive and the struct, exactly as in the header.
+To change the event, the parameter has to be `mut strike: On<Strike>`; then you can
+assign to `strike.damage`. `saturating_sub` avoids going below zero. Call
+`strike.propagate(false)` only when the damage has dropped to zero.
+"""
+
+[[exercise]]
+name = "observers8"
+mode = "test"
+hint = """
+Work rule by rule. `Ignite` needs the same attribute as in the last puzzle. The
+observer for `Ignite` looks up the keg with `kegs.get(..)` and returns early on
+`Err`; it queues the despawn first and the `Blast` second. The observer for `Blast`
+loops over kegs and doors and compares `(a - b).abs()` with the power. For rule 4,
+one lifecycle event covers both a despawn and a removed component.
+"""

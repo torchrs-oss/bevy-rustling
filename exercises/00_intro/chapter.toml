@@ -1,0 +1,24 @@
+title = "Hello, ECS"
+intro = """
+Welcome to Bevy Rustling! Bevy is a data-driven game engine built on an
+Entity Component System (ECS). In this first chapter you will start an App,
+evict a troublesome System, and give a hero something to live for.
+
+Fix the file named below, save it, and watch the result. Press `h` if stuck.
+"""
+
+[[exercise]]
+name = "intro1"
+mode = "test"
+hint = """
+Look at what is passed to `add_systems`. A system only runs if it is added to
+a schedule, so what happens if the troublemaker is simply not in the list?
+"""
+
+[[exercise]]
+name = "intro2"
+mode = "test"
+hint = """
+`commands.spawn` accepts a tuple of components, so one call can give the
+entity both `Hero` and a `Health` value.
+"""

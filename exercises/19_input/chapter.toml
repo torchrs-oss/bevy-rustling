@@ -1,0 +1,54 @@
+title = "Input"
+intro = """
+A player piano has turned up at auction! You will read keys and mouse, play the
+keyboard from a paper roll, and keep the music apart from the buttons. There is
+no window here: input arrives as messages, sent by your code and by the tests.
+Gamepads are not covered here, as they need a real controller. Optional reading:
+https://github.com/bevyengine/bevy/blob/v0.20.1/examples/input/gamepad_input.rs
+"""
+
+[[exercise]]
+name = "input1"
+mode = "test"
+hint = """
+`ButtonInput` has `pressed`, `just_pressed` and `just_released`. Match each one
+to its sentence: "while it is down", "the moment it goes down", "the moment
+it comes up".
+"""
+
+[[exercise]]
+name = "input2"
+mode = "test"
+hint = """
+Add a `MessageWriter<KeyboardInput>` to `turn_roll` and write one message per
+hole (`keycap` gives you the `logical_key`). Schedule it in `PreUpdate`,
+`.before(InputSystems)`, so the message is read in the same frame.
+"""
+
+[[exercise]]
+name = "input3"
+mode = "test"
+hint = """
+The parameters are `Res<ButtonInput<MouseButton>>`, `Res<AccumulatedMouseMotion>`
+and `Res<AccumulatedMouseScroll>`. The lever needs `pressed` for dragging and
+`just_pressed` for the reset; `f32::clamp` makes end stops.
+"""
+
+[[exercise]]
+name = "input4"
+mode = "test"
+hint = """
+Put `.run_if(...)` on each system inside the tuple: `input_just_pressed`,
+`input_toggle_active(false, ..)`, `input_pressed` and `input_just_released`.
+Match them to the four sentences in the header.
+"""
+
+[[exercise]]
+name = "input5"
+mode = "test"
+hint = """
+`read_controls` takes both `ButtonInput` resources and a `MessageWriter<Action>`,
+and `match`es each binding to know which resource to ask. `perform` loops over a
+`MessageReader<Action>`. Add both systems to `Update`,
+`.chain()`ed.
+"""

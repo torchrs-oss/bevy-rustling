@@ -1,0 +1,76 @@
+[package]
+name = "ch16_relationships"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "relationships1"
+path = "relationships1.rs"
+
+[[bin]]
+name = "relationships1_sol"
+path = "../../solutions/16_relationships/relationships1.rs"
+
+[[bin]]
+name = "relationships2"
+path = "relationships2.rs"
+
+[[bin]]
+name = "relationships2_sol"
+path = "../../solutions/16_relationships/relationships2.rs"
+
+[[bin]]
+name = "relationships3"
+path = "relationships3.rs"
+
+[[bin]]
+name = "relationships3_sol"
+path = "../../solutions/16_relationships/relationships3.rs"
+
+[[bin]]
+name = "relationships4"
+path = "relationships4.rs"
+
+[[bin]]
+name = "relationships4_sol"
+path = "../../solutions/16_relationships/relationships4.rs"
+
+[[bin]]
+name = "relationships5"
+path = "relationships5.rs"
+
+[[bin]]
+name = "relationships5_sol"
+path = "../../solutions/16_relationships/relationships5.rs"
+
+[[bin]]
+name = "relationships6"
+path = "relationships6.rs"
+
+[[bin]]
+name = "relationships6_sol"
+path = "../../solutions/16_relationships/relationships6.rs"
+
+[[bin]]
+name = "relationships7"
+path = "relationships7.rs"
+
+[[bin]]
+name = "relationships7_sol"
+path = "../../solutions/16_relationships/relationships7.rs"
+
+[[bin]]
+name = "relationships8"
+path = "relationships8.rs"
+
+[[bin]]
+name = "relationships8_sol"
+path = "../../solutions/16_relationships/relationships8.rs"

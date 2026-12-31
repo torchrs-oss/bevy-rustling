@@ -1,0 +1,76 @@
+[package]
+name = "ch03_queries"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "queries1"
+path = "queries1.rs"
+
+[[bin]]
+name = "queries1_sol"
+path = "../../solutions/03_queries/queries1.rs"
+
+[[bin]]
+name = "queries2"
+path = "queries2.rs"
+
+[[bin]]
+name = "queries2_sol"
+path = "../../solutions/03_queries/queries2.rs"
+
+[[bin]]
+name = "queries3"
+path = "queries3.rs"
+
+[[bin]]
+name = "queries3_sol"
+path = "../../solutions/03_queries/queries3.rs"
+
+[[bin]]
+name = "queries4"
+path = "queries4.rs"
+
+[[bin]]
+name = "queries4_sol"
+path = "../../solutions/03_queries/queries4.rs"
+
+[[bin]]
+name = "queries5"
+path = "queries5.rs"
+
+[[bin]]
+name = "queries5_sol"
+path = "../../solutions/03_queries/queries5.rs"
+
+[[bin]]
+name = "queries6"
+path = "queries6.rs"
+
+[[bin]]
+name = "queries6_sol"
+path = "../../solutions/03_queries/queries6.rs"
+
+[[bin]]
+name = "queries7"
+path = "queries7.rs"
+
+[[bin]]
+name = "queries7_sol"
+path = "../../solutions/03_queries/queries7.rs"
+
+[[bin]]
+name = "queries8"
+path = "queries8.rs"
+
+[[bin]]
+name = "queries8_sol"
+path = "../../solutions/03_queries/queries8.rs"

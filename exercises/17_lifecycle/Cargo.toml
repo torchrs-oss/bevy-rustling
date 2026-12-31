@@ -1,0 +1,68 @@
+[package]
+name = "ch17_lifecycle"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "lifecycle1"
+path = "lifecycle1.rs"
+
+[[bin]]
+name = "lifecycle1_sol"
+path = "../../solutions/17_lifecycle/lifecycle1.rs"
+
+[[bin]]
+name = "lifecycle2"
+path = "lifecycle2.rs"
+
+[[bin]]
+name = "lifecycle2_sol"
+path = "../../solutions/17_lifecycle/lifecycle2.rs"
+
+[[bin]]
+name = "lifecycle3"
+path = "lifecycle3.rs"
+
+[[bin]]
+name = "lifecycle3_sol"
+path = "../../solutions/17_lifecycle/lifecycle3.rs"
+
+[[bin]]
+name = "lifecycle4"
+path = "lifecycle4.rs"
+
+[[bin]]
+name = "lifecycle4_sol"
+path = "../../solutions/17_lifecycle/lifecycle4.rs"
+
+[[bin]]
+name = "lifecycle5"
+path = "lifecycle5.rs"
+
+[[bin]]
+name = "lifecycle5_sol"
+path = "../../solutions/17_lifecycle/lifecycle5.rs"
+
+[[bin]]
+name = "lifecycle6"
+path = "lifecycle6.rs"
+
+[[bin]]
+name = "lifecycle6_sol"
+path = "../../solutions/17_lifecycle/lifecycle6.rs"
+
+[[bin]]
+name = "lifecycle7"
+path = "lifecycle7.rs"
+
+[[bin]]
+name = "lifecycle7_sol"
+path = "../../solutions/17_lifecycle/lifecycle7.rs"

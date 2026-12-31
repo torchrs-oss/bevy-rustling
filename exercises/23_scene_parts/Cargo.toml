@@ -1,0 +1,60 @@
+[package]
+name = "ch23_scene_parts"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+autobins = false
+
+[dependencies]
+bevy = { workspace = true }
+
+[lints.rust]
+warnings = { level = "allow", priority = -1 }
+
+[[bin]]
+name = "scene_parts1"
+path = "scene_parts1.rs"
+
+[[bin]]
+name = "scene_parts1_sol"
+path = "../../solutions/23_scene_parts/scene_parts1.rs"
+
+[[bin]]
+name = "scene_parts2"
+path = "scene_parts2.rs"
+
+[[bin]]
+name = "scene_parts2_sol"
+path = "../../solutions/23_scene_parts/scene_parts2.rs"
+
+[[bin]]
+name = "scene_parts3"
+path = "scene_parts3.rs"
+
+[[bin]]
+name = "scene_parts3_sol"
+path = "../../solutions/23_scene_parts/scene_parts3.rs"
+
+[[bin]]
+name = "scene_parts4"
+path = "scene_parts4.rs"
+
+[[bin]]
+name = "scene_parts4_sol"
+path = "../../solutions/23_scene_parts/scene_parts4.rs"
+
+[[bin]]
+name = "scene_parts5"
+path = "scene_parts5.rs"
+
+[[bin]]
+name = "scene_parts5_sol"
+path = "../../solutions/23_scene_parts/scene_parts5.rs"
+
+[[bin]]
+name = "scene_parts6"
+path = "scene_parts6.rs"
+
+[[bin]]
+name = "scene_parts6_sol"
+path = "../../solutions/23_scene_parts/scene_parts6.rs"
