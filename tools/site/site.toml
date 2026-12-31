@@ -1,0 +1,92 @@
+# What the documentation site is made of. tools/site/build.py and
+# tools/gen_guide.py read this. The name, the addresses and every colour are in
+# tools/brand.toml.
+
+[site]
+branch = "main"
+tagline = "A course of small broken programs that teaches the Bevy game engine."
+
+# A guide is a directory of numbered .md files. `chapters` makes it a part of
+# the course: the first and last chapter under exercises/ that belong to it,
+# whose pages tools/gen_guide.py writes. `part` is its colour in brand.toml.
+# `icon` is one of the line glyphs drawn in build.py.
+
+[[guide]]
+dir = "docs/guide/0-course"
+slug = "course"
+icon = "book"
+
+[[guide]]
+dir = "docs/guide/1-foundations"
+slug = "foundations"
+part = "foundations"
+label = "Part I"
+icon = "table"
+chapters = [0, 9]
+
+[[guide]]
+dir = "docs/guide/2-control-flow"
+slug = "control-flow"
+part = "control"
+label = "Part II"
+icon = "signal"
+chapters = [10, 18]
+
+[[guide]]
+dir = "docs/guide/3-engine"
+slug = "engine"
+part = "engine"
+label = "Part III"
+icon = "gear"
+chapters = [19, 28]
+
+[[guide]]
+dir = "docs/guide/4-advanced"
+slug = "advanced"
+part = "advanced"
+label = "Part IV"
+icon = "layers"
+chapters = [29, 36]
+
+# One sentence per chapter, under 150 characters: what the reader will be able
+# to do. It opens the chapter's page and stands beside its title in every list.
+# A chapter without one, or one without a chapter, is an error.
+
+[summaries]
+00_intro = "Start an app, choose which systems it runs, and spawn an entity with components."
+01_components = "Define components, spawn entities with them, read and change them, and see what happens to an ID after a despawn."
+02_systems = "Write functions that Bevy can run, add them to a schedule, and step an app one frame at a time."
+03_queries = "Find the entities a system works on with data, filters, lookups by ID and pairwise comparisons."
+04_resources = "Keep data that belongs to no entity of yours in resources, and give a system private memory with `Local`."
+05_commands = "Order entities to be created, changed and despawned, and know when those orders are carried out."
+06_scheduling = "Say which system goes first with `before`, `after`, `chain` and system sets."
+07_plugins = "Pack parts of an app into plugins, give them settings, and collect them in plugin groups."
+08_conflicts = "Read Bevy's access conflict errors and resolve them with `Without`, `ParamSet` and `get_many_mut`."
+09_puzzle_life = "Build Conway's Game of Life in four stages from everything in Part I."
+10_run_conditions = "Decide whether a system runs at all, with conditions of your own and the ones Bevy provides."
+11_states = "Move an app between screens with states, and tie systems and entities to the state they belong to."
+12_time = "Move things at the same speed on every computer, and use timers, pauses and the fixed timestep."
+13_messages = "Let systems talk through messages, and know when a message arrives late or is lost."
+14_observers = "Run code at the moment something happens, on one entity or along a chain of them."
+15_change_detection = "React only to what was added, changed or removed since a system last ran."
+16_relationships = "Link entities into trees with `ChildOf`, walk those trees, and define relationships of your own."
+17_lifecycle = "Build rules into components: what they require, what runs when they come and go, and what cannot change."
+18_puzzle_sokoban = "Build the crate-pushing puzzle Sokoban in four stages from everything in Part II."
+19_input = "Read the keyboard and the mouse, and keep the actions of a game apart from its buttons."
+20_transforms = "Place, turn and scale entities, nest them, and convert between local space and world space."
+21_math = "Use Bevy's vectors, rotations, shapes, ray casts, easing curves and colour spaces."
+22_assets = "Store, share and load assets through handles, and teach Bevy a file format of your own."
+23_scene_parts = "Describe cameras, meshes, sprites and lights as data on entities, and control what is visible."
+24_ui = "Lay out a user interface, style its text, and make it work with a pointer and with the keyboard."
+25_animation = "Write animation clips from curves, play and blend them, and fire events from inside a clip."
+26_reflection = "Inspect and change values whose types you do not know, by the names of their fields."
+27_scenes = "Describe entities with `bsn!`, combine such scenes, and save a world to text and load it again."
+28_tasks = "Do slow work on background threads, record diagnostics, and log at the right level."
+29_system_params = "Bundle system parameters and query data into types of your own, and write generic systems."
+30_one_shot = "Run a system on demand, store one on an entity as a callback, and decide who handles its errors."
+31_world_access = "Work on the whole `World` at once in exclusive systems, and borrow it in pieces."
+32_dynamic = "Handle components and queries that are only known while the program runs."
+33_performance = "See how Bevy stores components, what moving an entity costs, and how to spread work over threads."
+34_schedules = "Create schedules of your own, run them when you choose, and pick the executor that runs them."
+35_render_world = "Copy data from the main world into a second one each frame, as Bevy's renderer does."
+36_puzzle_dungeon = "Build a small roguelike in five stages from everything in the course."

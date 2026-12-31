@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="f18-title f18-desc" class="f18">
+<title id="f18-title">Look two squares ahead</title>
+<desc id="f18-desc">Three small warehouses. In the first the square beyond the crate is free, so keeper and crate move. In the second another crate is behind it and nothing moves. In the third every goal has a crate and Solved is triggered.</desc>
+<style>.f18{--paper:#f6f1e7;--panel:#ece4d4;--ink:#1d1a16;--muted:#6b6357;--rule:#cfc4ae;--part:#9077c9;--second:#2c7a70;--second-t:#29675e;--stop:#c2551d}@media (prefers-color-scheme:dark){.f18{--paper:#12110f;--panel:#1c1a17;--ink:#efe8da;--muted:#9a917f;--rule:#35312a;--part:#a98bf0;--second:#58b8ab;--second-t:#76c2b4;--stop:#ee8245}}.f18 .sans{font-family:Geist, Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;font-variant-ligatures:none}.f18 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-variant-ligatures:none}.f18 .f-ink{fill:var(--ink)}.f18 .f-muted{fill:var(--muted)}.f18 .f-panel{fill:var(--panel)}.f18 .f-paper{fill:var(--paper)}.f18 .f-part{fill:var(--part)}.f18 .f-rule{fill:var(--rule)}.f18 .f-second{fill:var(--second)}.f18 .f-second-t{fill:var(--second-t)}.f18 .s-ink{stroke:var(--ink)}.f18 .s-paper{stroke:var(--paper)}.f18 .s-part{stroke:var(--part)}.f18 .s-rule{stroke:var(--rule)}.f18 .s-second{stroke:var(--second)}.f18 .s-stop{stroke:var(--stop)}.f18 .card{fill:var(--paper);stroke:var(--rule)}.f18-a1{transform:translate(0px,0px);animation:f18-a1 6s ease-in-out infinite}@keyframes f18-a1{0%{transform:translate(0px,0px)}30%{transform:translate(0px,0px)}45%{transform:translate(40px,0px)}85%{transform:translate(40px,0px)}97%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}@media (prefers-reduced-motion:reduce){.f18-a1{animation:none}}.f18-a2{transform:translate(0px,0px);animation:f18-a2 6s ease-in-out infinite}@keyframes f18-a2{0%{transform:translate(0px,0px)}30%{transform:translate(0px,0px)}45%{transform:translate(40px,0px)}85%{transform:translate(40px,0px)}97%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}@media (prefers-reduced-motion:reduce){.f18-a2{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="439" rx="6" class="card"/>
+<text x="40" y="54" class="sans f-ink" font-size="26" font-weight="700">Look two squares ahead</text>
+<text x="920" y="52" class="mono f-muted" font-size="16" text-anchor="end" xml:space="preserve">Move::Right</text>
+<rect x="40" y="389" width="34" height="28" rx="3" class="f-part" stroke="none"/>
+<text x="57" y="408.5" class="mono f-paper" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">18</text>
+<text x="88" y="408.5" class="sans f-ink" font-size="17">First ask about both squares, then move. A refused push moves nothing at all.</text>
+<text x="160" y="98" class="sans f-muted" font-size="15" text-anchor="middle">the way is clear</text>
+<rect x="40" y="110" width="240" height="200" rx="0" class="f-panel s-ink" stroke-width="1.5"/>
+<rect x="40" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="120" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="160" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="200" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="240" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="150" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="200" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="240" y="150" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="190" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="200" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<circle cx="220" cy="210" r="6" class="f-second"/>
+<rect x="240" y="190" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="230" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="200" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="240" y="230" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="120" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="160" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="200" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="240" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<g class="f18-a1"><circle cx="100" cy="204" r="6.5" class="f-ink"/><path d="M89,224 a11,12 0 0 1 22,0 z" class="f-ink"/></g>
+<g class="f18-a2"><rect x="126" y="196" width="28" height="28" rx="2" class="f-paper"/><rect x="126" y="196" width="28" height="28" rx="2" class="f-part s-part" fill-opacity="0.5" stroke-width="2"/><path d="M126,196 L154,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/><path d="M154,196 L126,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/></g>
+<rect x="121" y="191" width="38" height="38" rx="2" class="s-second" fill="none" stroke-width="2.6"/>
+<path d="M114,322 L138,240.7" class="s-second" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="140,234 131.9,242 142.4,245.1" class="f-second"/>
+<text x="114" y="338" class="mono f-second-t" font-size="15" text-anchor="middle" xml:space="preserve">target</text>
+<rect x="161" y="191" width="38" height="38" rx="2" class="s-second" fill="none" stroke-width="2.6"/>
+<path d="M206,322 L182,240.7" class="s-second" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="180,234 177.6,245.1 188.1,242" class="f-second"/>
+<text x="206" y="338" class="mono f-second-t" font-size="15" text-anchor="middle" xml:space="preserve">beyond</text>
+<text x="160" y="362" class="sans f-ink" font-size="16" font-weight="600" text-anchor="middle">both move one square</text>
+<text x="480" y="98" class="sans f-muted" font-size="15" text-anchor="middle">a second crate is in the way</text>
+<rect x="360" y="110" width="240" height="200" rx="0" class="f-panel s-ink" stroke-width="1.5"/>
+<rect x="360" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="400" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="440" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="480" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="520" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="560" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="360" y="150" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="400" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="440" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="480" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="520" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="560" y="150" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="360" y="190" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="400" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="440" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="480" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="520" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<circle cx="540" cy="210" r="6" class="f-second"/>
+<rect x="560" y="190" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="360" y="230" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="400" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="440" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="480" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="520" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="560" y="230" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="360" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="400" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="440" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="480" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="520" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="560" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<circle cx="420" cy="204" r="6.5" class="f-ink"/><path d="M409,224 a11,12 0 0 1 22,0 z" class="f-ink"/>
+<rect x="446" y="196" width="28" height="28" rx="2" class="f-paper"/><rect x="446" y="196" width="28" height="28" rx="2" class="f-part s-part" fill-opacity="0.5" stroke-width="2"/><path d="M446,196 L474,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/><path d="M474,196 L446,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="486" y="196" width="28" height="28" rx="2" class="f-paper"/><rect x="486" y="196" width="28" height="28" rx="2" class="f-part s-part" fill-opacity="0.5" stroke-width="2"/><path d="M486,196 L514,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/><path d="M514,196 L486,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="441" y="191" width="38" height="38" rx="2" class="s-second" fill="none" stroke-width="2.6"/>
+<path d="M434,322 L458,240.7" class="s-second" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="460,234 451.9,242 462.4,245.1" class="f-second"/>
+<text x="434" y="338" class="mono f-second-t" font-size="15" text-anchor="middle" xml:space="preserve">target</text>
+<rect x="481" y="191" width="38" height="38" rx="2" class="s-stop" fill="none" stroke-width="2.6"/>
+<path d="M526,322 L502,240.7" class="s-second" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="500,234 497.6,245.1 508.1,242" class="f-second"/>
+<text x="526" y="338" class="mono f-second-t" font-size="15" text-anchor="middle" xml:space="preserve">beyond</text>
+<text x="480" y="362" class="sans f-ink" font-size="16" font-weight="600" text-anchor="middle">nobody moves</text>
+<text x="800" y="98" class="sans f-muted" font-size="15" text-anchor="middle">a crate on every goal</text>
+<rect x="680" y="110" width="240" height="200" rx="0" class="f-panel s-ink" stroke-width="1.5"/>
+<rect x="680" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="720" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="760" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="800" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="840" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="880" y="110" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="680" y="150" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="720" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="760" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="800" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="840" y="150" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="880" y="150" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="680" y="190" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="720" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="760" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="800" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="840" y="190" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<circle cx="860" cy="210" r="6" class="f-second"/>
+<rect x="880" y="190" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="680" y="230" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="720" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="760" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="800" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="840" y="230" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="880" y="230" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="680" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="720" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="760" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="800" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="840" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="880" y="270" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<circle cx="820" cy="204" r="6.5" class="f-ink"/><path d="M809,224 a11,12 0 0 1 22,0 z" class="f-ink"/>
+<rect x="846" y="196" width="28" height="28" rx="2" class="f-paper"/><rect x="846" y="196" width="28" height="28" rx="2" class="f-part s-part" fill-opacity="0.5" stroke-width="2"/><path d="M846,196 L874,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/><path d="M874,196 L846,224" class="s-part" fill="none" stroke-width="1.6" stroke-linejoin="round"/><circle cx="860" cy="210" r="6" class="f-second"/>
+<text x="800" y="362" class="mono f-ink" font-size="15" font-weight="600" text-anchor="middle" xml:space="preserve">trigger(Solved { .. })</text>
+</svg>

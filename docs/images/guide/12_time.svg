@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="f12-title f12-desc" class="f12">
+<title id="f12-title">Frames wander, fixed steps do not</title>
+<desc id="f12-desc">One second of game time with seven frames of different length. Whenever a frame runs, FixedUpdate catches up in steps of 125 milliseconds, so it runs 0, 1 or 2 times. A repeating timer of 250 milliseconds fills and starts over, and just_finished is true in the first frame after each wrap.</desc>
+<style>.f12{--paper:#f6f1e7;--ink:#1d1a16;--muted:#6b6357;--rule:#cfc4ae;--part:#9077c9;--second:#2c7a70;--stop:#c2551d}@media (prefers-color-scheme:dark){.f12{--paper:#12110f;--ink:#efe8da;--muted:#9a917f;--rule:#35312a;--part:#a98bf0;--second:#58b8ab;--stop:#ee8245}}.f12 .sans{font-family:Geist, Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;font-variant-ligatures:none}.f12 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-variant-ligatures:none}.f12 .f-ink{fill:var(--ink)}.f12 .f-muted{fill:var(--muted)}.f12 .f-paper{fill:var(--paper)}.f12 .f-part{fill:var(--part)}.f12 .f-second{fill:var(--second)}.f12 .f-stop{fill:var(--stop)}.f12 .s-muted{stroke:var(--muted)}.f12 .s-part{stroke:var(--part)}.f12 .s-rule{stroke:var(--rule)}.f12 .s-stop{stroke:var(--stop)}.f12 .card{fill:var(--paper);stroke:var(--rule)}.f12-a1{transform:translate(0px,0px);opacity:0;animation:f12-a1 9s linear infinite}@keyframes f12-a1{0%{transform:translate(0px,0px);opacity:1}91.11%{transform:translate(730px,0px);opacity:1}94.44%{transform:translate(730px,0px);opacity:0}96.44%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f12-a1{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="439" rx="6" class="card"/>
+<text x="40" y="54" class="sans f-ink" font-size="26" font-weight="700">Frames wander, fixed steps do not</text>
+<text x="920" y="52" class="mono f-muted" font-size="16" text-anchor="end" xml:space="preserve">Time::&lt;Fixed&gt;::from_hz(8.0)</text>
+<rect x="40" y="389" width="34" height="28" rx="3" class="f-part" stroke="none"/>
+<text x="57" y="408.5" class="mono f-paper" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">12</text>
+<text x="88" y="408.5" class="sans f-ink" font-size="17">FixedUpdate runs as often as whole steps have piled up: in one frame never, in another twice.</text>
+<text x="40" y="138" class="mono f-ink" font-size="16" font-weight="600" xml:space="preserve">Update</text>
+<text x="40" y="159" class="sans f-muted" font-size="15">once a frame</text>
+<text x="40" y="226" class="mono f-ink" font-size="16" font-weight="600" xml:space="preserve">FixedUpdate</text>
+<text x="40" y="247" class="sans f-muted" font-size="15">every 125 ms</text>
+<text x="40" y="316" class="mono f-ink" font-size="16" font-weight="600" xml:space="preserve">Timer</text>
+<text x="40" y="337" class="sans f-muted" font-size="15">250 ms, repeats</text>
+<line x1="190" y1="190" x2="190" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="281.2" y1="190" x2="281.2" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="372.5" y1="190" x2="372.5" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="463.8" y1="190" x2="463.8" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="555" y1="190" x2="555" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="646.2" y1="190" x2="646.2" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="737.5" y1="190" x2="737.5" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="828.8" y1="190" x2="828.8" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="920" y1="190" x2="920" y2="256" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="190" y1="142" x2="920" y2="142" class="s-muted" stroke-width="1.5"/>
+<line x1="190" y1="226" x2="920" y2="226" class="s-rule" stroke-width="1.5"/>
+<rect x="256" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="223.5" y="122" class="sans f-muted" font-size="15" text-anchor="middle">100 ms</text>
+<rect x="259" y="222" width="8" height="8" rx="4" class="f-paper s-muted" stroke-width="1.5"/>
+<text x="263" y="273" class="mono f-muted" font-size="15" text-anchor="middle" xml:space="preserve">x0</text>
+<rect x="299.8" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="284.9" y="122" class="sans f-muted" font-size="15" text-anchor="middle">60</text>
+<circle cx="306.8" cy="226" r="7" class="f-second"/>
+<text x="306.8" y="273" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">x1</text>
+<rect x="475" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="394.4" y="122" class="sans f-muted" font-size="15" text-anchor="middle">240 ms</text>
+<circle cx="482" cy="217" r="7" class="f-second"/>
+<circle cx="482" cy="235" r="7" class="f-second"/>
+<text x="482" y="273" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">x2</text>
+<path d="M476,362 l4,5 l8,-10" class="s-part" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="533.4" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="511.2" y="122" class="sans f-muted" font-size="15" text-anchor="middle">80</text>
+<rect x="536.4" y="222" width="8" height="8" rx="4" class="f-paper s-muted" stroke-width="1.5"/>
+<text x="540.4" y="273" class="mono f-muted" font-size="15" text-anchor="middle" xml:space="preserve">x0</text>
+<rect x="694" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="620.7" y="122" class="sans f-muted" font-size="15" text-anchor="middle">220 ms</text>
+<circle cx="701" cy="217" r="7" class="f-second"/>
+<circle cx="701" cy="235" r="7" class="f-second"/>
+<text x="701" y="273" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">x2</text>
+<path d="M695,362 l4,5 l8,-10" class="s-part" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="730.5" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="719.2" y="122" class="sans f-muted" font-size="15" text-anchor="middle">50</text>
+<circle cx="737.5" cy="226" r="7" class="f-second"/>
+<text x="737.5" y="273" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">x1</text>
+<path d="M731.5,362 l4,5 l8,-10" class="s-part" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="913" y="128" width="14" height="28" rx="2" class="f-part" stroke="none"/>
+<text x="828.8" y="122" class="sans f-muted" font-size="15" text-anchor="middle">250 ms</text>
+<circle cx="920" cy="217" r="7" class="f-second"/>
+<circle cx="920" cy="235" r="7" class="f-second"/>
+<text x="920" y="273" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">x2</text>
+<path d="M914,362 l4,5 l8,-10" class="s-part" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,340 L372.5,290 L372.5,340 L555,290 L555,340 L737.5,290 L737.5,340 L920,290 L920,340Z" class="f-part" stroke="none" stroke-width="0" stroke-linejoin="round" fill-opacity="0.18"/>
+<path d="M190,340 L372.5,290 L372.5,340 L555,290 L555,340 L737.5,290 L737.5,340 L920,290 L920,340" class="s-part" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="40" y="367" class="mono f-muted" font-size="15" xml:space="preserve">just_finished()</text>
+<g class="f12-a1"><line x1="190" y1="106" x2="190" y2="352" class="s-stop" stroke-width="2"/><path d="M184,98 h12 l-6,9 z" class="f-stop"/></g>
+</svg>

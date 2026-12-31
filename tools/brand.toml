@@ -1,0 +1,41 @@
+# The look of bevy-rustling, in one place. The README slides, the guide figures
+# and the site theme all read their colours from here.
+
+[brand]
+name = "bevy-rustling"
+tagline = "Learn the Bevy game engine by fixing small broken programs."
+repo = "https://github.com/torchrs-oss/bevy-rustling"
+site = "https://torchrs-oss.github.io/bevy-rustling"
+
+# A leaf: the course is named for the sound of one. Its veins are drawn as the
+# rows and columns of an ECS table. Never Bevy's own bird logo or wordmark.
+mark = "leaf"
+
+[font]
+sans = "Geist"
+mono = "Geist Mono"
+
+[light]
+paper = "#f6f1e7"
+panel = "#ece4d4"
+ink = "#1d1a16"
+muted = "#6b6357"
+rule = "#cfc4ae"
+accent = "#c2551d"      # rust
+accent2 = "#2c7a70"     # verdigris
+
+[dark]
+paper = "#12110f"
+panel = "#1c1a17"
+ink = "#efe8da"
+muted = "#9a917f"
+rule = "#35312a"
+accent = "#ee8245"
+accent2 = "#58b8ab"
+
+# One colour per part of the course, used for chapter cards and figures.
+[parts]
+foundations = "#58b86a"   # green
+control = "#a98bf0"       # violet
+engine = "#e6a23c"        # amber
+advanced = "#e5607a"      # red

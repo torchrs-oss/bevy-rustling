@@ -1,0 +1,69 @@
+name: docs
+
+# The guide in docs/guide and the site that is built from it. Runs when the
+# guide changes, or anything it is made from: the exercises, the figures, the
+# brand file and the tools. A pull request gets the checks and a build; a push
+# to main also publishes. ci.yml ignores documentation-only changes, so this is
+# the only workflow they start.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - '*.md'
+      - 'tools/**'
+      - 'exercises/**'
+      - '.github/workflows/docs.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - '*.md'
+      - 'tools/**'
+      - 'exercises/**'
+      - '.github/workflows/docs.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  # The build fails on a chapter page that is out of date, and on a link to a
+  # page, heading, file or asset that does not exist.
+  site:
+    name: site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check that the chapter pages match the exercises
+        run: python3 tools/gen_guide.py --check
+      - name: Build
+        run: |
+          pip install -r tools/site/requirements.txt
+          python3 tools/site/build.py --out _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publish:
+    name: publish to GitHub Pages
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

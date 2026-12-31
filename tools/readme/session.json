@@ -1,0 +1,573 @@
+{
+"exercise": "commands2",
+"file": "exercises/05_commands/commands2.rs",
+"fail": [
+[],
+[
+[
+"1;36",
+"=== Commands ==="
+]
+],
+[
+[
+"",
+"You are apprenticed to a wizard with a summoning circle. Systems don't create"
+]
+],
+[
+[
+"",
+"or destroy things on the spot: they write orders called `Commands`. Learn to"
+]
+],
+[
+[
+"",
+"spawn, change and banish entities, what \"deferred\" really means, how to survive"
+]
+],
+[
+[
+"",
+"orders that fail, and how to write your own commands, even delayed ones."
+]
+],
+[],
+[
+[
+"",
+"["
+],
+[
+"1;32",
+"###"
+],
+[
+"",
+"---------------------------] 29/224  Commands"
+]
+],
+[
+[
+"1",
+"Exercise:"
+],
+[
+"",
+" commands2  (exercises/05_commands/commands2.rs)"
+]
+],
+[],
+[
+[
+"2",
+"checking... (the very first build takes a few minutes)"
+]
+],
+[],
+[
+[
+"",
+"running 2 tests"
+]
+],
+[
+[
+"",
+"test tests::strays_are_bound_too ... "
+],
+[
+"31",
+"FAILED"
+]
+],
+[
+[
+"",
+"test tests::the_new_spirit_is_bound_at_once ... "
+],
+[
+"31",
+"FAILED"
+]
+],
+[],
+[
+[
+"",
+"failures:"
+]
+],
+[],
+[
+[
+"",
+"---- tests::strays_are_bound_too stdout ----"
+]
+],
+[],
+[
+[
+"",
+"thread 'tests::strays_are_bound_too' (2106346) panicked at exercises/05_commands/commands2.rs:98:9:"
+]
+],
+[
+[
+"",
+"assertion `left == right` failed: the stray (or the newcomer) is still loose"
+]
+],
+[
+[
+"",
+"  left: 1"
+]
+],
+[
+[
+"",
+" right: 0"
+]
+],
+[
+[
+"",
+"note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+]
+],
+[],
+[
+[
+"",
+"---- tests::the_new_spirit_is_bound_at_once stdout ----"
+]
+],
+[],
+[
+[
+"",
+"thread 'tests::the_new_spirit_is_bound_at_once' (2106347) panicked at exercises/05_commands/commands2.rs:80:13:"
+]
+],
+[
+[
+"",
+"assertion `left == right` failed: a spirit is loose after night 1"
+]
+],
+[
+[
+"",
+"  left: 1"
+]
+],
+[
+[
+"",
+" right: 0"
+]
+],
+[],
+[],
+[
+[
+"",
+"failures:"
+]
+],
+[
+[
+"",
+"    tests::strays_are_bound_too"
+]
+],
+[
+[
+"",
+"    tests::the_new_spirit_is_bound_at_once"
+]
+],
+[],
+[
+[
+"",
+"test result: "
+],
+[
+"31",
+"FAILED"
+],
+[
+"",
+". 0 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s"
+]
+],
+[],
+[],
+[
+[
+"1;31",
+"NOT YET: commands2 (test mode). Edit exercises/05_commands/commands2.rs"
+]
+],
+[],
+[
+[
+"1",
+"h"
+],
+[
+"",
+":hint  "
+],
+[
+"1",
+"l"
+],
+[
+"",
+":list  "
+],
+[
+"1",
+"r"
+],
+[
+"",
+":reset  "
+],
+[
+"1",
+"c"
+],
+[
+"",
+":re-check  "
+],
+[
+"1",
+"q"
+],
+[
+"",
+":quit   "
+],
+[
+"2",
+"(saving the file re-checks)"
+]
+],
+[]
+],
+"pass": [
+[
+[
+"",
+"["
+],
+[
+"1;32",
+"###"
+],
+[
+"",
+"---------------------------] 29/224  Commands"
+]
+],
+[
+[
+"1",
+"Exercise:"
+],
+[
+"",
+" commands2  (exercises/05_commands/commands2.rs)"
+]
+],
+[],
+[
+[
+"2",
+"checking... (the very first build takes a few minutes)"
+]
+],
+[],
+[
+[
+"",
+"running 2 tests"
+]
+],
+[
+[
+"",
+"test tests::strays_are_bound_too ... "
+],
+[
+"32",
+"ok"
+]
+],
+[
+[
+"",
+"test tests::the_new_spirit_is_bound_at_once ... "
+],
+[
+"32",
+"ok"
+]
+],
+[],
+[
+[
+"",
+"test result: "
+],
+[
+"32",
+"ok"
+],
+[
+"",
+". 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s"
+]
+],
+[],
+[],
+[
+[
+"1;32",
+"PASSED: commands2 is done. Nicely played!"
+]
+],
+[],
+[
+[
+"1",
+"n"
+],
+[
+"",
+":next  "
+],
+[
+"1",
+"h"
+],
+[
+"",
+":hint  "
+],
+[
+"1",
+"l"
+],
+[
+"",
+":list  "
+],
+[
+"1",
+"r"
+],
+[
+"",
+":reset  "
+],
+[
+"1",
+"c"
+],
+[
+"",
+":re-check  "
+],
+[
+"1",
+"q"
+],
+[
+"",
+":quit   "
+],
+[
+"2",
+"(saving the file re-checks)"
+]
+],
+[]
+],
+"next": [
+[
+[
+"",
+"["
+],
+[
+"1;32",
+"####"
+],
+[
+"",
+"--------------------------] 30/224  Commands"
+]
+],
+[
+[
+"1",
+"Exercise:"
+],
+[
+"",
+" commands3  (exercises/05_commands/commands3.rs)"
+]
+],
+[],
+[
+[
+"2",
+"checking... (the very first build takes a few minutes)"
+]
+],
+[],
+[
+[
+"",
+"running 1 test"
+]
+],
+[
+[
+"",
+"test tests::only_the_cursed_become_frogs ... "
+],
+[
+"31",
+"FAILED"
+]
+],
+[],
+[
+[
+"",
+"failures:"
+]
+],
+[],
+[
+[
+"",
+"---- tests::only_the_cursed_become_frogs stdout ----"
+]
+],
+[],
+[
+[
+"",
+"thread 'tests::only_the_cursed_become_frogs' (2106725) panicked at exercises/05_commands/commands3.rs:60:9:"
+]
+],
+[
+[
+"",
+"Pip was cursed, but is not a Frog"
+]
+],
+[
+[
+"",
+"note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace"
+]
+],
+[],
+[],
+[
+[
+"",
+"failures:"
+]
+],
+[
+[
+"",
+"    tests::only_the_cursed_become_frogs"
+]
+],
+[],
+[
+[
+"",
+"test result: "
+],
+[
+"31",
+"FAILED"
+],
+[
+"",
+". 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s"
+]
+],
+[],
+[],
+[
+[
+"1;31",
+"NOT YET: commands3 (test mode). Edit exercises/05_commands/commands3.rs"
+]
+],
+[],
+[
+[
+"1",
+"h"
+],
+[
+"",
+":hint  "
+],
+[
+"1",
+"l"
+],
+[
+"",
+":list  "
+],
+[
+"1",
+"r"
+],
+[
+"",
+":reset  "
+],
+[
+"1",
+"c"
+],
+[
+"",
+":re-check  "
+],
+[
+"1",
+"q"
+],
+[
+"",
+":quit   "
+],
+[
+"2",
+"(saving the file re-checks)"
+]
+],
+[]
+],
+"life4": "Census { generation: 1, population: 5 }\n........\n#.#.....\n.##.....\n.#......\n........\n........\n........\n........\n\nCensus { generation: 2, population: 5 }\n........\n..#.....\n#.#.....\n.##.....\n........\n........\n........\n........\n\nCensus { generation: 3, population: 5 }\n........\n.#......\n..##....\n.##.....\n........\n........\n........\n........\n\nCensus { generation: 4, population: 5 }\n........\n..#.....\n...#....\n.###....\n........\n........\n........\n........\n\nCensus { generation: 5, population: 5 }\n........\n........\n.#.#....\n..##....\n..#.....\n........\n........\n........\n\nCensus { generation: 6, population: 5 }\n........\n........\n...#....\n.#.#....\n..##....\n........\n........\n........\n\nCensus { generation: 7, population: 5 }\n........\n........\n..#.....\n...##...\n..##....\n........\n........\n........\n\nCensus { generation: 8, population: 5 }\n........\n........\n...#....\n....#...\n..###...\n........\n........\n........\n\nCensus { generation: 9, population: 5 }\n........\n........\n........\n..#.#...\n...##...\n...#....\n........\n........\n\nCensus { generation: 10, population: 5 }\n........\n........\n........\n....#...\n..#.#...\n...##...\n........\n........\n\nCensus { generation: 11, population: 5 }\n........\n........\n........\n...#....\n....##..\n...##...\n........\n........\n\nCensus { generation: 12, population: 5 }\n........\n........\n........\n....#...\n.....#..\n...###..\n........\n........\n\nCensus { generation: 13, population: 5 }\n........\n........\n........\n........\n...#.#..\n....##..\n....#...\n........\n\nCensus { generation: 14, population: 5 }\n........\n........\n........\n........\n.....#..\n...#.#..\n....##..\n........\n\nCensus { generation: 15, population: 5 }\n........\n........\n........\n........\n....#...\n.....##.\n....##..\n........\n\nCensus { generation: 16, population: 5 }\n........\n........\n........\n........\n.....#..\n......#.\n....###.\n........\n\nCensus { generation: 17, population: 5 }\n........\n........\n........\n........\n........\n....#.#.\n.....##.\n.....#..\n\nCensus { generation: 18, population: 5 }\n........\n........\n........\n........\n........\n......#.\n....#.#.\n.....##.\n\nCensus { generation: 19, population: 5 }\n........\n........\n........\n........\n........\n.....#..\n......##\n.....##.\n\nCensus { generation: 20, population: 5 }\n........\n........\n........\n........\n........\n......#.\n.......#\n.....###\n\nCensus { generation: 21, population: 5 }\n......#.\n........\n........\n........\n........\n........\n.....#.#\n......##\n\nCensus { generation: 22, population: 5 }\n......##\n........\n........\n........\n........\n........\n.......#\n.....#.#\n\nCensus { generation: 23, population: 5 }\n......##\n........\n........\n........\n........\n........\n......#.\n#......#\n\nCensus { generation: 24, population: 5 }\n#.....##\n........\n........\n........\n........\n........\n.......#\n#.......\n\nCensus { generation: 25, population: 5 }\n#......#\n.......#\n........\n........\n........\n........\n........\n#.....#.\n\nCensus { generation: 26, population: 5 }\n#.....#.\n#......#\n........\n........\n........\n........\n........\n#.......\n\nCensus { generation: 27, population: 5 }\n##......\n#......#\n........\n........\n........\n........\n........\n.......#\n\nCensus { generation: 28, population: 5 }\n.#......\n##.....#\n........\n........\n........\n........\n........\n#.......\n\nCensus { generation: 29, population: 5 }\n.#.....#\n##......\n#.......\n........\n........\n........\n........\n........\n\nCensus { generation: 30, population: 5 }\n.#......\n.#.....#\n##......\n........\n........\n........\n........\n........\n\nCensus { generation: 31, population: 5 }\n#.......\n.##.....\n##......\n........\n........\n........\n........\n........\n\nCensus { generation: 32, population: 5 }\n.#......\n..#.....\n###.....\n........\n........\n........\n........\n........\n\n",
+"dungeon5": "##########\n#@..#...<#\n#...#.##.#\n#!..g..b.#\n#...##.#.#\n#!..#..g.#\n##########\nhp 10, carries [], wears nothing\n\n##########\n#...#...<#\n#@..#.##.#\n#!.g...b.#\n#...##.#.#\n#!..#.g..#\n##########\nhp 10, carries [], wears nothing\n\n##########\n#...#...<#\n#...#.##.#\n#@g....b.#\n#...##.#.#\n#!..#g...#\n##########\nhp 10, carries [\"sword\"], wears nothing\n\n##########\n#...#...<#\n#...#.##.#\n#@....b..#\n#...##.#.#\n#!..#g...#\n##########\nhp 10, carries [\"sword\"], wears nothing\n\n##########\n#...#...<#\n#...#.##.#\n#......b.#\n#@..##.#.#\n#!..#g...#\n##########\nhp 10, carries [\"sword\"], wears nothing\n\n##########\n#...#...<#\n#...#.##.#\n#......b.#\n#...##.#.#\n#@..#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#......b.#\n#@..##.#.#\n#...#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#@......b#\n#...##.#.#\n#...#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##b#\n#.@......#\n#...##.#.#\n#...#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#..@....b#\n#...##.#.#\n#...#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#...@..b.#\n#...##.#.#\n#...#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#....@.b.#\n#...##.#.#\n#...#g...#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#.....@b.#\n#...##.#.#\n#...#.g..#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#.....@..#\n#...##g#.#\n#...#....#\n##########\nhp 10, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#.....@..#\n#...##g#.#\n#...#....#\n##########\nhp 9, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#.....@..#\n#...##!#.#\n#...#....#\n##########\nhp 9, carries [\"chainmail\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#........#\n#...##@#.#\n#...#....#\n##########\nhp 9, carries [\"amulet\", \"chainmail\", \"leather\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#.....@..#\n#...##.#.#\n#...#....#\n##########\nhp 9, carries [\"amulet\", \"chainmail\", \"leather\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#......@.#\n#...##.#.#\n#...#....#\n##########\nhp 9, carries [\"amulet\", \"chainmail\", \"leather\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##.#\n#.......@#\n#...##.#.#\n#...#....#\n##########\nhp 9, carries [\"amulet\", \"chainmail\", \"leather\", \"sword\"], wears chainmail\n\n##########\n#...#...<#\n#...#.##@#\n#........#\n#...##.#.#\n#...#....#\n##########\nhp 9, carries [\"amulet\", \"chainmail\", \"leather\", \"sword\"], wears chainmail\n\n##########\n#...#...@#\n#...#.##.#\n#........#\n#...##.#.#\n#...#....#\n##########\nhp 9, carries [\"amulet\", \"chainmail\", \"leather\", \"sword\"], wears chainmail\n\nWon\n"
+}

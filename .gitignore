@@ -1,3 +1,5 @@
 target/
 .reference/
 .bevy-rustling-state.toml
+_site/
+__pycache__/

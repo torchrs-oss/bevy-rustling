@@ -1,6 +1,6 @@
 //! intro1 -- "The Gremlin in the Schedule"
 //!
-//! Welcome to Bevy Rustling! Bevy is a game engine built around ECS:
+//! Welcome to bevy-rustling! Bevy is a game engine built around ECS:
 //!
 //! * `World`     -- the big box that holds all your game data.
 //! * `Entity`    -- just an ID ("thing number 42").

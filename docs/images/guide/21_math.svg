@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="f21-title f21-desc" class="f21">
+<title id="f21-title">Off the cushion, along a curve</title>
+<desc id="f21-desc">Left, a billiard ball hits a cushion and its velocity is mirrored along the cushion's normal. Right, the QuadraticIn easing curve from SOFT to HARD, flat at first and steep at the end.</desc>
+<style>.f21{--paper:#f6f1e7;--panel:#ece4d4;--ink:#1d1a16;--muted:#6b6357;--rule:#cfc4ae;--part:#c28a35;--part-t:#7d5b28;--second:#2c7a70;--second-t:#29675e;--stop-t:#a1491c}@media (prefers-color-scheme:dark){.f21{--paper:#12110f;--panel:#1c1a17;--ink:#efe8da;--muted:#9a917f;--rule:#35312a;--part:#e6a23c;--part-t:#e8b05c;--second:#58b8ab;--second-t:#76c2b4;--stop-t:#ee9663}}.f21 .sans{font-family:Geist, Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;font-variant-ligatures:none}.f21 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-variant-ligatures:none}.f21 .f-ink{fill:var(--ink)}.f21 .f-muted{fill:var(--muted)}.f21 .f-panel{fill:var(--panel)}.f21 .f-paper{fill:var(--paper)}.f21 .f-part{fill:var(--part)}.f21 .f-part-t{fill:var(--part-t)}.f21 .f-rule{fill:var(--rule)}.f21 .f-second{fill:var(--second)}.f21 .f-second-t{fill:var(--second-t)}.f21 .f-stop-t{fill:var(--stop-t)}.f21 .s-ink{stroke:var(--ink)}.f21 .s-muted{stroke:var(--muted)}.f21 .s-part{stroke:var(--part)}.f21 .s-rule{stroke:var(--rule)}.f21 .s-second{stroke:var(--second)}.f21 .card{fill:var(--paper);stroke:var(--rule)}.f21-a1{transform:translate(0px,0px);animation:f21-a1 6s linear infinite}@keyframes f21-a1{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}38%{transform:translate(178px,-149px)}64%{transform:translate(356px,0px)}80%{transform:translate(356px,0px)}97%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}@media (prefers-reduced-motion:reduce){.f21-a1{animation:none}}.f21-a2{transform:translate(0px,0px);opacity:0;animation:f21-a2 6s linear infinite}@keyframes f21-a2{0%{transform:translate(0px,0px);opacity:1}4.17%{transform:translate(12.5px,-0.5px);opacity:1}8.33%{transform:translate(25px,-1.9px);opacity:1}12.5%{transform:translate(37.5px,-4.2px);opacity:1}16.67%{transform:translate(50px,-7.4px);opacity:1}20.83%{transform:translate(62.5px,-11.6px);opacity:1}25%{transform:translate(75px,-16.7px);opacity:1}29.17%{transform:translate(87.5px,-22.8px);opacity:1}33.33%{transform:translate(100px,-29.8px);opacity:1}37.5%{transform:translate(112.5px,-37.7px);opacity:1}41.67%{transform:translate(125px,-46.5px);opacity:1}45.83%{transform:translate(137.5px,-56.3px);opacity:1}50%{transform:translate(150px,-67px);opacity:1}54.17%{transform:translate(162.5px,-78.6px);opacity:1}58.33%{transform:translate(175px,-91.1px);opacity:1}62.5%{transform:translate(187.5px,-104.6px);opacity:1}66.67%{transform:translate(200px,-119px);opacity:1}70.83%{transform:translate(212.5px,-134.4px);opacity:1}75%{transform:translate(225px,-150.7px);opacity:1}79.17%{transform:translate(237.5px,-167.9px);opacity:1}83.33%{transform:translate(250px,-186px);opacity:1}88.33%{transform:translate(250px,-186px);opacity:0}94.67%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f21-a2{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="439" rx="6" class="card"/>
+<text x="40" y="54" class="sans f-ink" font-size="26" font-weight="700">Off the cushion, along a curve</text>
+<rect x="40" y="389" width="34" height="28" rx="3" class="f-part" stroke="none"/>
+<text x="57" y="408.5" class="mono f-paper" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">21</text>
+<text x="88" y="408.5" class="sans f-ink" font-size="17">Vectors say where things go. A curve maps a number to a value, here a push that starts gently.</text>
+<rect x="40" y="92" width="520" height="236" rx="8" class="f-rule s-ink" stroke-width="1.5"/>
+<rect x="62" y="114" width="476" height="192" rx="3" class="f-panel"/><rect x="62" y="114" width="476" height="192" rx="3" class="f-part s-ink" fill-opacity="0.08" stroke-width="1.5"/>
+<circle cx="56" cy="108" r="9" class="f-ink"/>
+<circle cx="544" cy="108" r="9" class="f-ink"/>
+<circle cx="56" cy="312" r="9" class="f-ink"/>
+<circle cx="544" cy="312" r="9" class="f-ink"/>
+<circle cx="300" cy="108" r="9" class="f-ink"/>
+<circle cx="300" cy="312" r="9" class="f-ink"/>
+<line x1="112" y1="276" x2="290" y2="127" class="s-part" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="290" y1="127" x2="468" y2="276" class="s-part" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M146,247.5 L206.6,196.8" class="s-part" fill="none" stroke-width="2.6" stroke-linejoin="round"/><polygon points="212,192.3 200.8,194.5 207.9,202.9" class="f-part"/>
+<path d="M324,155.5 L384.6,206.2" class="s-part" fill="none" stroke-width="2.6" stroke-linejoin="round"/><polygon points="390,210.7 385.9,200.1 378.8,208.5" class="f-part"/>
+<path d="M290,127 L290,189" class="s-second" fill="none" stroke-width="2.6" stroke-linejoin="round"/><polygon points="290,196 295.5,186 284.5,186" class="f-second"/>
+<text x="290" y="216" class="mono f-second-t" font-size="15" text-anchor="middle" xml:space="preserve">normal</text>
+<text x="168" y="196" class="mono f-part-t" font-size="15" text-anchor="end" xml:space="preserve">velocity</text>
+<text x="376" y="178" class="mono f-part-t" font-size="15" xml:space="preserve">mirrored</text>
+<circle cx="468" cy="276" r="13" class="s-muted" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g class="f21-a1"><circle cx="112" cy="276" r="13" class="f-paper s-ink" stroke-width="1.8"/></g>
+<text x="40" y="358" class="mono f-ink" font-size="16" xml:space="preserve"><tspan class="f-stop-t">let</tspan> after = velocity.reflect(*normal);</text>
+<line x1="660" y1="116" x2="660" y2="302" class="s-ink" stroke-width="1.5"/>
+<line x1="660" y1="302" x2="910" y2="302" class="s-ink" stroke-width="1.5"/>
+<line x1="660" y1="302" x2="910" y2="116" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M660,302 L666.2,301.9 L672.5,301.5 L678.8,301 L685,300.1 L691.2,299.1 L697.5,297.8 L703.8,296.3 L710,294.6 L716.2,292.6 L722.5,290.4 L728.8,287.9 L735,285.3 L741.2,282.4 L747.5,279.2 L753.8,275.8 L760,272.2 L766.2,268.4 L772.5,264.3 L778.8,260 L785,255.5 L791.2,250.7 L797.5,245.7 L803.8,240.5 L810,235 L816.2,229.3 L822.5,223.4 L828.8,217.3 L835,210.9 L841.2,204.2 L847.5,197.4 L853.8,190.3 L860,183 L866.2,175.4 L872.5,167.6 L878.8,159.6 L885,151.3 L891.2,142.9 L897.5,134.1 L903.8,125.2 L910,116" class="s-part" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<text x="650" y="122" class="mono f-muted" font-size="15" text-anchor="end" xml:space="preserve">HARD</text>
+<text x="650" y="306" class="mono f-muted" font-size="15" text-anchor="end" xml:space="preserve">SOFT</text>
+<text x="660" y="324" class="mono f-muted" font-size="15" text-anchor="middle" xml:space="preserve">0</text>
+<text x="910" y="324" class="mono f-muted" font-size="15" text-anchor="middle" xml:space="preserve">1</text>
+<text x="785" y="324" class="sans f-muted" font-size="15" text-anchor="middle">input</text>
+<text x="594" y="358" class="mono f-ink" font-size="16" xml:space="preserve"><tspan class="f-second-t">EaseFunction</tspan>::<tspan class="f-second-t">QuadraticIn</tspan></text>
+<g class="f21-a2"><circle cx="660" cy="302" r="7" class="f-second"/></g>
+</svg>

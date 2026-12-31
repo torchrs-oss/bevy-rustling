@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="f25-title f25-desc" class="f25">
+<title id="f25-title">Curves that drive a puppet</title>
+<desc id="f25-desc">Top, a curve through three keyframes gives the height of a puppet at every moment, with a playhead and the puppet moving together. Below, a crossfade: the weight of rest falls to 0 as soar rises to 1.</desc>
+<style>.f25{--paper:#f6f1e7;--panel:#ece4d4;--ink:#1d1a16;--muted:#6b6357;--rule:#cfc4ae;--part:#c28a35;--part-t:#7d5b28;--second:#2c7a70;--second-t:#29675e}@media (prefers-color-scheme:dark){.f25{--paper:#12110f;--panel:#1c1a17;--ink:#efe8da;--muted:#9a917f;--rule:#35312a;--part:#e6a23c;--part-t:#e8b05c;--second:#58b8ab;--second-t:#76c2b4}}.f25 .sans{font-family:Geist, Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;font-variant-ligatures:none}.f25 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-variant-ligatures:none}.f25 .f-ink{fill:var(--ink)}.f25 .f-muted{fill:var(--muted)}.f25 .f-panel{fill:var(--panel)}.f25 .f-paper{fill:var(--paper)}.f25 .f-part{fill:var(--part)}.f25 .f-part-t{fill:var(--part-t)}.f25 .f-second-t{fill:var(--second-t)}.f25 .s-ink{stroke:var(--ink)}.f25 .s-muted{stroke:var(--muted)}.f25 .s-part{stroke:var(--part)}.f25 .s-rule{stroke:var(--rule)}.f25 .s-second{stroke:var(--second)}.f25 .card{fill:var(--paper);stroke:var(--rule)}.f25-a1{transform:translate(0px,0px);animation:f25-a1 8s linear infinite}@keyframes f25-a1{0%{transform:translate(0px,0px)}30%{transform:translate(0px,-104px)}90%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}@media (prefers-reduced-motion:reduce){.f25-a1{animation:none}}.f25-a2{transform:translate(0px,0px);opacity:1;animation:f25-a2 8s linear infinite}@keyframes f25-a2{0%{transform:translate(0px,0px);opacity:1}90%{transform:translate(520px,0px);opacity:1}93%{transform:translate(520px,0px);opacity:0}97%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f25-a2{animation:none}}.f25-a3{transform:translate(0px,0px);opacity:1;animation:f25-a3 8s linear infinite}@keyframes f25-a3{0%{transform:translate(0px,0px);opacity:1}90%{transform:translate(520px,0px);opacity:1}93%{transform:translate(520px,0px);opacity:0}97%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f25-a3{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="439" rx="6" class="card"/>
+<text x="40" y="54" class="sans f-ink" font-size="26" font-weight="700">Curves that drive a puppet</text>
+<rect x="40" y="389" width="34" height="28" rx="3" class="f-part" stroke="none"/>
+<text x="57" y="408.5" class="mono f-paper" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">25</text>
+<text x="88" y="408.5" class="sans f-ink" font-size="17">A clip says how a property changes over time. Two clips at once are mixed by their weights.</text>
+<text x="40" y="109" class="sans f-muted" font-size="15">height 2</text>
+<text x="40" y="213" class="sans f-muted" font-size="15">height 0</text>
+<line x1="140" y1="208" x2="660" y2="208" class="s-muted" stroke-width="1.5"/>
+<line x1="140" y1="104" x2="660" y2="104" class="s-rule" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M140,208 L313.3,104 L660,208" class="s-part" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<path d="M140,200 L148,208 L140,216 L132,208Z" class="f-paper s-part" stroke-width="2" stroke-linejoin="round"/>
+<text x="140" y="234" class="sans f-muted" font-size="15" text-anchor="middle">0 s</text>
+<path d="M313.3,96 L321.3,104 L313.3,112 L305.3,104Z" class="f-paper s-part" stroke-width="2" stroke-linejoin="round"/>
+<text x="313.3" y="234" class="sans f-muted" font-size="15" text-anchor="middle">1 s</text>
+<path d="M660,200 L668,208 L660,216 L652,208Z" class="f-paper s-part" stroke-width="2" stroke-linejoin="round"/>
+<text x="660" y="234" class="sans f-muted" font-size="15" text-anchor="middle">3 s</text>
+<text x="492.7" y="146" class="mono f-part-t" font-size="15" xml:space="preserve">Transform::translation</text>
+<line x1="730" y1="88" x2="910" y2="88" class="s-ink" stroke-width="3"/>
+<line x1="730" y1="230" x2="910" y2="230" class="s-muted" stroke-width="1.5"/>
+<clipPath id="f25-stage"><rect x="700" y="88" width="240" height="160"/></clipPath>
+<g clip-path="url(#f25-stage)">
+<g class="f25-a1"><line x1="820" y1="-36" x2="820" y2="194" class="s-muted" stroke-width="1.5"/><circle cx="820" cy="200.0" r="8" class="f-part"/><path d="M820,208 L836,229 L804,229Z" class="f-part" stroke="none" stroke-width="0" stroke-linejoin="round"/></g>
+</g>
+<g class="f25-a2"><line x1="140" y1="94" x2="140" y2="216" class="s-second" stroke-width="2"/></g>
+<line x1="40" y1="250" x2="920" y2="250" class="s-rule" stroke-width="1.5"/>
+<text x="40" y="291" class="sans f-muted" font-size="15">weight 1</text>
+<text x="40" y="351" class="sans f-muted" font-size="15">weight 0</text>
+<line x1="140" y1="346" x2="660" y2="346" class="s-muted" stroke-width="1.5"/>
+<rect x="313.3" y="278" width="173.3" height="68" rx="3" class="f-panel" stroke="none"/>
+<path d="M140,286 L313.3,286 L486.7,346 L660,346" class="s-second" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<path d="M140,346 L313.3,346 L486.7,286 L660,286" class="s-part" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<text x="200" y="277" class="mono f-second-t" font-size="15" font-weight="600" xml:space="preserve">rest</text>
+<text x="600" y="277" class="mono f-part-t" font-size="15" font-weight="600" text-anchor="end" xml:space="preserve">soar</text>
+<text x="400" y="368" class="sans f-muted" font-size="15" text-anchor="middle">both play for one second</text>
+<text x="700" y="288" class="mono f-ink" font-size="15" xml:space="preserve">transitions.play(</text><text x="700" y="310" class="mono f-ink" font-size="15" xml:space="preserve">  &amp;mut player, soar,</text><text x="700" y="332" class="mono f-ink" font-size="15" xml:space="preserve">  Duration::from_secs(1)</text><text x="700" y="354" class="mono f-ink" font-size="15" xml:space="preserve">);</text>
+<g class="f25-a3"><line x1="140" y1="282" x2="140" y2="354" class="s-second" stroke-width="2"/></g>
+</svg>

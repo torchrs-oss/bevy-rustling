@@ -1,6 +1,6 @@
 title = "Hello, ECS"
 intro = """
-Welcome to Bevy Rustling! Bevy is a data-driven game engine built on an
+Welcome to bevy-rustling! Bevy is a data-driven game engine built on an
 Entity Component System (ECS). In this first chapter you will start an App,
 evict a troublesome System, and give a hero something to live for.
 

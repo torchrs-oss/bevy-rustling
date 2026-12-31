@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="f10-title f10-desc" class="f10">
+<title id="f10-title">A gate in front of a system</title>
+<desc id="f10-desc">Six frames. When the sky is dark the condition is_dark returns true, the gate opens and turn_lens runs. In the other frames the gate stays shut and the system is skipped.</desc>
+<style>.f10{--paper:#f6f1e7;--panel:#ece4d4;--ink:#1d1a16;--muted:#6b6357;--rule:#cfc4ae;--part:#9077c9;--stop:#c2551d}@media (prefers-color-scheme:dark){.f10{--paper:#12110f;--panel:#1c1a17;--ink:#efe8da;--muted:#9a917f;--rule:#35312a;--part:#a98bf0;--stop:#ee8245}}.f10 .sans{font-family:Geist, Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;font-variant-ligatures:none}.f10 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-variant-ligatures:none}.f10 .f-ink{fill:var(--ink)}.f10 .f-muted{fill:var(--muted)}.f10 .f-panel{fill:var(--panel)}.f10 .f-paper{fill:var(--paper)}.f10 .f-part{fill:var(--part)}.f10 .f-stop{fill:var(--stop)}.f10 .s-ink{stroke:var(--ink)}.f10 .s-muted{stroke:var(--muted)}.f10 .s-part{stroke:var(--part)}.f10 .s-rule{stroke:var(--rule)}.f10 .s-stop{stroke:var(--stop)}.f10 .card{fill:var(--paper);stroke:var(--rule)}.f10-a1{opacity:0;animation:f10-a1 9s linear infinite}@keyframes f10-a1{0%{opacity:1}12.78%{opacity:1}16.67%{opacity:0}96.11%{opacity:0}100%{opacity:1}}@media (prefers-reduced-motion:reduce){.f10-a1{animation:none}}.f10-a2{opacity:0;animation:f10-a2 9s linear infinite}@keyframes f10-a2{0%{opacity:0}16.67%{opacity:0}20.56%{opacity:1}29.44%{opacity:1}33.33%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f10-a2{animation:none}}.f10-a3{opacity:0;animation:f10-a3 9s linear infinite}@keyframes f10-a3{0%{opacity:0}33.33%{opacity:0}37.22%{opacity:1}46.11%{opacity:1}50%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f10-a3{animation:none}}.f10-a4{opacity:0;animation:f10-a4 9s linear infinite}@keyframes f10-a4{0%{opacity:0}50%{opacity:0}53.89%{opacity:1}62.78%{opacity:1}66.67%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f10-a4{animation:none}}.f10-a5{opacity:0;animation:f10-a5 9s linear infinite}@keyframes f10-a5{0%{opacity:0}66.67%{opacity:0}70.56%{opacity:1}79.44%{opacity:1}83.33%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f10-a5{animation:none}}.f10-a6{opacity:0;animation:f10-a6 9s linear infinite}@keyframes f10-a6{0%{opacity:0}83.33%{opacity:0}87.22%{opacity:1}96.11%{opacity:1}100%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f10-a6{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="439" rx="6" class="card"/>
+<text x="40" y="54" class="sans f-ink" font-size="26" font-weight="700">A gate in front of a system</text>
+<text x="920" y="52" class="mono f-muted" font-size="16" text-anchor="end" xml:space="preserve">turn_lens.run_if(is_dark)</text>
+<rect x="40" y="389" width="34" height="28" rx="3" class="f-part" stroke="none"/>
+<text x="57" y="408.5" class="mono f-paper" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">10</text>
+<text x="88" y="408.5" class="sans f-ink" font-size="17">A run condition is a system that returns a bool. It is asked each time the schedule runs.</text>
+<text x="40" y="154" class="mono f-ink" font-size="16" font-weight="600" xml:space="preserve">Sky.dark</text>
+<text x="40" y="175" class="sans f-muted" font-size="15">a resource</text>
+<text x="40" y="236" class="mono f-ink" font-size="16" font-weight="600" xml:space="preserve">is_dark</text>
+<text x="40" y="257" class="sans f-muted" font-size="15">the gate</text>
+<text x="40" y="326" class="mono f-ink" font-size="16" font-weight="600" xml:space="preserve">turn_lens</text>
+<text x="40" y="347" class="sans f-muted" font-size="15">the system</text>
+<text x="233" y="104" class="sans f-muted" font-size="15" text-anchor="middle">frame 1</text>
+<rect x="176" y="116" width="114" height="250" rx="3" class="s-rule" fill="none" stroke-width="1.5"/>
+<circle cx="233.0" cy="158" r="12" class="s-muted" fill="none" stroke-width="1.8"/>
+<line x1="233" y1="141" x2="233" y2="136" class="s-muted" stroke-width="1.8"/>
+<line x1="244.9" y1="146.1" x2="248.4" y2="142.6" class="s-muted" stroke-width="1.8"/>
+<line x1="250" y1="158" x2="255" y2="158" class="s-muted" stroke-width="1.8"/>
+<line x1="244.9" y1="169.9" x2="248.4" y2="173.4" class="s-muted" stroke-width="1.8"/>
+<line x1="233" y1="175" x2="233" y2="180" class="s-muted" stroke-width="1.8"/>
+<line x1="221.1" y1="169.9" x2="217.6" y2="173.4" class="s-muted" stroke-width="1.8"/>
+<line x1="216" y1="158" x2="211" y2="158" class="s-muted" stroke-width="1.8"/>
+<line x1="221.1" y1="146.1" x2="217.6" y2="142.6" class="s-muted" stroke-width="1.8"/>
+<line x1="207" y1="222" x2="207" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="259" y1="222" x2="259" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="207" y1="240" x2="259" y2="240" class="s-stop" stroke-width="3.4"/>
+<line x1="233" y1="194" x2="233" y2="226" class="s-muted" stroke-width="1.8" stroke-dasharray="5 5"/>
+<rect x="184" y="300" width="98" height="50" rx="3" class="f-panel s-muted" stroke-width="1.5" stroke-dasharray="6 5"/><text x="233" y="330.6" class="mono f-muted" font-size="16" text-anchor="middle" xml:space="preserve">skipped</text>
+<g class="f10-a1"><rect x="176" y="116" width="114" height="250" rx="3" class="f-stop s-stop" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="359" y="104" class="sans f-muted" font-size="15" text-anchor="middle">frame 2</text>
+<rect x="302" y="116" width="114" height="250" rx="3" class="s-rule" fill="none" stroke-width="1.5"/>
+<circle cx="359.0" cy="158" r="12" class="s-muted" fill="none" stroke-width="1.8"/>
+<line x1="359" y1="141" x2="359" y2="136" class="s-muted" stroke-width="1.8"/>
+<line x1="370.9" y1="146.1" x2="374.4" y2="142.6" class="s-muted" stroke-width="1.8"/>
+<line x1="376" y1="158" x2="381" y2="158" class="s-muted" stroke-width="1.8"/>
+<line x1="370.9" y1="169.9" x2="374.4" y2="173.4" class="s-muted" stroke-width="1.8"/>
+<line x1="359" y1="175" x2="359" y2="180" class="s-muted" stroke-width="1.8"/>
+<line x1="347.1" y1="169.9" x2="343.6" y2="173.4" class="s-muted" stroke-width="1.8"/>
+<line x1="342" y1="158" x2="337" y2="158" class="s-muted" stroke-width="1.8"/>
+<line x1="347.1" y1="146.1" x2="343.6" y2="142.6" class="s-muted" stroke-width="1.8"/>
+<line x1="333" y1="222" x2="333" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="385" y1="222" x2="385" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="333" y1="240" x2="385" y2="240" class="s-stop" stroke-width="3.4"/>
+<line x1="359" y1="194" x2="359" y2="226" class="s-muted" stroke-width="1.8" stroke-dasharray="5 5"/>
+<rect x="310" y="300" width="98" height="50" rx="3" class="f-panel s-muted" stroke-width="1.5" stroke-dasharray="6 5"/><text x="359" y="330.6" class="mono f-muted" font-size="16" text-anchor="middle" xml:space="preserve">skipped</text>
+<g class="f10-a2"><rect x="302" y="116" width="114" height="250" rx="3" class="f-stop s-stop" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="485" y="104" class="sans f-muted" font-size="15" text-anchor="middle">frame 3</text>
+<rect x="428" y="116" width="114" height="250" rx="3" class="s-rule" fill="none" stroke-width="1.5"/>
+<path d="M489.0,142 a18,18 0 1 0 12,28 a14,14 0 0 1 -12,-28 z" class="f-part"/>
+<line x1="459" y1="222" x2="459" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="511" y1="222" x2="511" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="459" y1="240" x2="441" y2="204" class="s-part" stroke-width="3.4"/>
+<path d="M485,194 L485,289" class="s-part" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="485,296 490.5,286 479.5,286" class="f-part"/>
+<rect x="436" y="300" width="98" height="50" rx="3" class="f-panel"/><rect x="436" y="300" width="98" height="50" rx="3" class="f-part s-part" fill-opacity="0.16" stroke-width="1.5"/><text x="485" y="330.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">runs</text>
+<g class="f10-a3"><rect x="428" y="116" width="114" height="250" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="611" y="104" class="sans f-muted" font-size="15" text-anchor="middle">frame 4</text>
+<rect x="554" y="116" width="114" height="250" rx="3" class="s-rule" fill="none" stroke-width="1.5"/>
+<path d="M615.0,142 a18,18 0 1 0 12,28 a14,14 0 0 1 -12,-28 z" class="f-part"/>
+<line x1="585" y1="222" x2="585" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="637" y1="222" x2="637" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="585" y1="240" x2="567" y2="204" class="s-part" stroke-width="3.4"/>
+<path d="M611,194 L611,289" class="s-part" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="611,296 616.5,286 605.5,286" class="f-part"/>
+<rect x="562" y="300" width="98" height="50" rx="3" class="f-panel"/><rect x="562" y="300" width="98" height="50" rx="3" class="f-part s-part" fill-opacity="0.16" stroke-width="1.5"/><text x="611" y="330.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">runs</text>
+<g class="f10-a4"><rect x="554" y="116" width="114" height="250" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="737" y="104" class="sans f-muted" font-size="15" text-anchor="middle">frame 5</text>
+<rect x="680" y="116" width="114" height="250" rx="3" class="s-rule" fill="none" stroke-width="1.5"/>
+<path d="M741.0,142 a18,18 0 1 0 12,28 a14,14 0 0 1 -12,-28 z" class="f-part"/>
+<line x1="711" y1="222" x2="711" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="763" y1="222" x2="763" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="711" y1="240" x2="693" y2="204" class="s-part" stroke-width="3.4"/>
+<path d="M737,194 L737,289" class="s-part" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="737,296 742.5,286 731.5,286" class="f-part"/>
+<rect x="688" y="300" width="98" height="50" rx="3" class="f-panel"/><rect x="688" y="300" width="98" height="50" rx="3" class="f-part s-part" fill-opacity="0.16" stroke-width="1.5"/><text x="737" y="330.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">runs</text>
+<g class="f10-a5"><rect x="680" y="116" width="114" height="250" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="863" y="104" class="sans f-muted" font-size="15" text-anchor="middle">frame 6</text>
+<rect x="806" y="116" width="114" height="250" rx="3" class="s-rule" fill="none" stroke-width="1.5"/>
+<circle cx="863.0" cy="158" r="12" class="s-muted" fill="none" stroke-width="1.8"/>
+<line x1="863" y1="141" x2="863" y2="136" class="s-muted" stroke-width="1.8"/>
+<line x1="874.9" y1="146.1" x2="878.4" y2="142.6" class="s-muted" stroke-width="1.8"/>
+<line x1="880" y1="158" x2="885" y2="158" class="s-muted" stroke-width="1.8"/>
+<line x1="874.9" y1="169.9" x2="878.4" y2="173.4" class="s-muted" stroke-width="1.8"/>
+<line x1="863" y1="175" x2="863" y2="180" class="s-muted" stroke-width="1.8"/>
+<line x1="851.1" y1="169.9" x2="847.6" y2="173.4" class="s-muted" stroke-width="1.8"/>
+<line x1="846" y1="158" x2="841" y2="158" class="s-muted" stroke-width="1.8"/>
+<line x1="851.1" y1="146.1" x2="847.6" y2="142.6" class="s-muted" stroke-width="1.8"/>
+<line x1="837" y1="222" x2="837" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="889" y1="222" x2="889" y2="264" class="s-ink" stroke-width="2.4"/>
+<line x1="837" y1="240" x2="889" y2="240" class="s-stop" stroke-width="3.4"/>
+<line x1="863" y1="194" x2="863" y2="226" class="s-muted" stroke-width="1.8" stroke-dasharray="5 5"/>
+<rect x="814" y="300" width="98" height="50" rx="3" class="f-panel s-muted" stroke-width="1.5" stroke-dasharray="6 5"/><text x="863" y="330.6" class="mono f-muted" font-size="16" text-anchor="middle" xml:space="preserve">skipped</text>
+<g class="f10-a6"><rect x="806" y="116" width="114" height="250" rx="3" class="f-stop s-stop" fill-opacity=".13" stroke-width="2.6"/></g>
+</svg>

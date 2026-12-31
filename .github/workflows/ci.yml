@@ -1,0 +1,82 @@
+name: ci
+
+# Runs for pushes to main and for pull requests, and not when only
+# documentation changed. A newer push to the same branch cancels the run before
+# it. The guide and the site are in docs.yml.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'docs/**', 'tools/**', 'LICENSE', '.github/workflows/docs.yml']
+  pull_request:
+    paths-ignore: ['**.md', 'docs/**', 'tools/**', 'LICENSE', '.github/workflows/docs.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+
+# The course uses Bevy without its window, renderer and sound, so a runner needs
+# no system packages beyond the C toolchain it comes with.
+jobs:
+  runner:
+    name: runner and support crate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update Rust
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Test
+        run: cargo test --locked -p bevy-rustling -p bevy_rustling_support
+
+  # Every solution passes and every unsolved exercise fails. Each program has
+  # Bevy linked into it, so the course is split by part, and a chapter's programs
+  # are deleted before the next chapter: together they would fill the disk.
+  course:
+    name: course / ${{ matrix.part }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { part: foundations,  first: 0,  last: 9 }
+          - { part: control-flow, first: 10, last: 18 }
+          - { part: engine,       first: 19, last: 28 }
+          - { part: advanced,     first: 29, last: 99 }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update Rust
+        run: rustup toolchain install stable --profile minimal && rustup default stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.part }}
+      - name: Build the runner
+        run: cargo build --locked -p bevy-rustling
+      - name: Check the exercises
+        env:
+          FIRST: ${{ matrix.first }}
+          LAST: ${{ matrix.last }}
+        run: |
+          failed=""
+          for path in exercises/*/; do
+            chapter=$(basename "$path")
+            number=$((10#${chapter%%_*}))
+            if [ "$number" -lt "$FIRST" ] || [ "$number" -gt "$LAST" ]; then continue; fi
+            echo "::group::$chapter"
+            target/debug/bevy-rustling dev check --chapter "$chapter" || failed="$failed $chapter"
+            cargo clean --quiet -p "ch$chapter"
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "::error::chapters that failed:$failed"
+            exit 1
+          fi

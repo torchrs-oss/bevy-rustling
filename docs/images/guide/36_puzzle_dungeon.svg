@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="f36-title f36-desc" class="f36">
+<title id="f36-title">One order, one turn</title>
+<desc id="f36-desc">A small dungeon with a hero, a goblin, a bat and an amulet. An order from the queue runs the schedule Turn: Phase::Hero, Phase::Monsters, Phase::End. Below, an attack hits the armour first, then its wearer.</desc>
+<style>.f36{--paper:#f6f1e7;--panel:#ece4d4;--ink:#1d1a16;--muted:#6b6357;--rule:#cfc4ae;--soft:#4c463d;--part:#c15368;--part-t:#7c3b46;--second:#2c7a70;--stop:#c2551d}@media (prefers-color-scheme:dark){.f36{--paper:#12110f;--panel:#1c1a17;--ink:#efe8da;--muted:#9a917f;--rule:#35312a;--soft:#bcb4a3;--part:#e5607a;--part-t:#e77b8d;--second:#58b8ab;--stop:#ee8245}}.f36 .sans{font-family:Geist, Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;font-variant-ligatures:none}.f36 .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-variant-ligatures:none}.f36 .f-ink{fill:var(--ink)}.f36 .f-muted{fill:var(--muted)}.f36 .f-panel{fill:var(--panel)}.f36 .f-paper{fill:var(--paper)}.f36 .f-part{fill:var(--part)}.f36 .f-part-t{fill:var(--part-t)}.f36 .f-rule{fill:var(--rule)}.f36 .f-second{fill:var(--second)}.f36 .f-soft{fill:var(--soft)}.f36 .f-stop{fill:var(--stop)}.f36 .s-ink{stroke:var(--ink)}.f36 .s-paper{stroke:var(--paper)}.f36 .s-part{stroke:var(--part)}.f36 .s-part-t{stroke:var(--part-t)}.f36 .s-rule{stroke:var(--rule)}.f36 .s-second{stroke:var(--second)}.f36 .s-stop{stroke:var(--stop)}.f36 .card{fill:var(--paper);stroke:var(--rule)}.f36-a1{transform:translate(0px,0px);opacity:1;animation:f36-a1 9s ease-in-out infinite}@keyframes f36-a1{0%{transform:translate(0px,0px);opacity:1}5.56%{transform:translate(0px,0px);opacity:1}10%{transform:translate(40px,0px);opacity:1}36.67%{transform:translate(40px,0px);opacity:1}41.11%{transform:translate(80px,0px);opacity:1}67.78%{transform:translate(80px,0px);opacity:1}72.22%{transform:translate(120px,0px);opacity:1}93%{transform:translate(120px,0px);opacity:1}95.5%{transform:translate(120px,0px);opacity:0}96%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f36-a1{animation:none}}.f36-a2{transform:translate(0px,0px);opacity:1;animation:f36-a2 9s ease-in-out infinite}@keyframes f36-a2{0%{transform:translate(0px,0px);opacity:1}15.56%{transform:translate(0px,0px);opacity:1}20%{transform:translate(0px,-40px);opacity:1}46.67%{transform:translate(0px,-40px);opacity:1}51.11%{transform:translate(0px,-80px);opacity:1}77.78%{transform:translate(0px,-80px);opacity:1}82.22%{transform:translate(-40px,-80px);opacity:1}93%{transform:translate(-40px,-80px);opacity:1}95.5%{transform:translate(-40px,-80px);opacity:0}96%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f36-a2{animation:none}}.f36-a3{transform:translate(0px,0px);opacity:1;animation:f36-a3 9s ease-in-out infinite}@keyframes f36-a3{0%{transform:translate(0px,0px);opacity:1}15.56%{transform:translate(0px,0px);opacity:1}20%{transform:translate(40px,0px);opacity:1}46.67%{transform:translate(40px,0px);opacity:1}51.11%{transform:translate(40px,-40px);opacity:1}77.78%{transform:translate(40px,-40px);opacity:1}82.22%{transform:translate(80px,-40px);opacity:1}93%{transform:translate(80px,-40px);opacity:1}95.5%{transform:translate(80px,-40px);opacity:0}96%{transform:translate(0px,0px);opacity:0}100%{transform:translate(0px,0px);opacity:1}}@media (prefers-reduced-motion:reduce){.f36-a3{animation:none}}.f36-a4{opacity:0;animation:f36-a4 9s linear infinite}@keyframes f36-a4{0%{opacity:1}6.11%{opacity:1}10%{opacity:0}96.11%{opacity:0}100%{opacity:1}}@media (prefers-reduced-motion:reduce){.f36-a4{animation:none}}.f36-a5{opacity:0;animation:f36-a5 9s linear infinite}@keyframes f36-a5{0%{opacity:0}31.11%{opacity:0}35%{opacity:1}37.22%{opacity:1}41.11%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a5{animation:none}}.f36-a6{opacity:0;animation:f36-a6 9s linear infinite}@keyframes f36-a6{0%{opacity:0}62.22%{opacity:0}66.11%{opacity:1}68.33%{opacity:1}72.22%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a6{animation:none}}.f36-a7{opacity:0;animation:f36-a7 9s linear infinite}@keyframes f36-a7{0%{opacity:1}6.67%{opacity:1}10.56%{opacity:0}96.11%{opacity:0}100%{opacity:1}}@media (prefers-reduced-motion:reduce){.f36-a7{animation:none}}.f36-a8{opacity:0;animation:f36-a8 9s linear infinite}@keyframes f36-a8{0%{opacity:0}31.11%{opacity:0}35%{opacity:1}37.78%{opacity:1}41.67%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a8{animation:none}}.f36-a9{opacity:0;animation:f36-a9 9s linear infinite}@keyframes f36-a9{0%{opacity:0}62.22%{opacity:0}66.11%{opacity:1}68.89%{opacity:1}72.78%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a9{animation:none}}.f36-a10{opacity:0;animation:f36-a10 9s linear infinite}@keyframes f36-a10{0%{opacity:0}10%{opacity:0}13.89%{opacity:1}16.67%{opacity:1}20.56%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a10{animation:none}}.f36-a11{opacity:0;animation:f36-a11 9s linear infinite}@keyframes f36-a11{0%{opacity:0}41.11%{opacity:0}45%{opacity:1}47.78%{opacity:1}51.67%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a11{animation:none}}.f36-a12{opacity:0;animation:f36-a12 9s linear infinite}@keyframes f36-a12{0%{opacity:0}72.22%{opacity:0}76.11%{opacity:1}78.89%{opacity:1}82.78%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a12{animation:none}}.f36-a13{opacity:0;animation:f36-a13 9s linear infinite}@keyframes f36-a13{0%{opacity:0}20%{opacity:0}23.89%{opacity:1}26.67%{opacity:1}30.56%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a13{animation:none}}.f36-a14{opacity:0;animation:f36-a14 9s linear infinite}@keyframes f36-a14{0%{opacity:0}51.11%{opacity:0}55%{opacity:1}57.78%{opacity:1}61.67%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a14{animation:none}}.f36-a15{opacity:0;animation:f36-a15 9s linear infinite}@keyframes f36-a15{0%{opacity:0}82.22%{opacity:0}86.11%{opacity:1}88.89%{opacity:1}92.78%{opacity:0}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.f36-a15{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="439" rx="6" class="card"/>
+<text x="40" y="54" class="sans f-ink" font-size="26" font-weight="700">One order, one turn</text>
+<rect x="40" y="389" width="34" height="28" rx="3" class="f-part" stroke="none"/>
+<text x="57" y="408.5" class="mono f-paper" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">36</text>
+<text x="88" y="408.5" class="sans f-ink" font-size="17">Nothing moves until the hero does. Then everyone acts, always in the same order.</text>
+<rect x="40" y="96" width="320" height="240" rx="0" class="f-panel s-ink" stroke-width="1.5"/>
+<rect x="40" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="120" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="160" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="200" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="240" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="280" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="320" y="96" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="136" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="136" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="136" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="136" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="200" y="136" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="240" y="136" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="280" y="136" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="320" y="136" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="176" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="176" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="176" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="176" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="200" y="176" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="240" y="176" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="280" y="176" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="320" y="176" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="216" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="216" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="216" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="216" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="200" y="216" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="240" y="216" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="280" y="216" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="320" y="216" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="256" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="256" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="120" y="256" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="160" y="256" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="200" y="256" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="240" y="256" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<rect x="280" y="256" width="40" height="40" rx="0" class="s-rule" fill="none" stroke-width="1"/>
+<path d="M300,265 L309,276 L300,287 L291,276Z" class="f-second s-second" stroke-width="2" stroke-linejoin="round" fill-opacity="0.4"/>
+<rect x="320" y="256" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="40" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="80" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="120" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="160" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="200" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="240" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="280" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<rect x="320" y="296" width="40" height="40" rx="0" class="f-rule s-paper" stroke-width="1"/>
+<g class="f36-a1"><circle cx="100" cy="149" r="6.5" class="f-ink"/><path d="M89,169 a11,12 0 0 1 22,0 z" class="f-ink"/></g>
+<g class="f36-a2"><path d="M288,226 L294,230 L306,230 L312,226 L308,240 L300,248 L292,240Z" class="f-part" stroke="none" stroke-width="0" stroke-linejoin="round"/><circle cx="296" cy="236" r="2" class="f-paper"/><circle cx="304" cy="236" r="2" class="f-paper"/></g>
+<g class="f36-a3"><path d="M83,268 L93,272 L96,266 L98,270 L102,270 L104,266 L107,272 L117,268 L114,281 L107,278 L100,286 L93,278 L86,281Z" class="f-part" stroke="none" stroke-width="0" stroke-linejoin="round"/></g>
+<text x="40" y="362" class="sans f-muted" font-size="15">hero, bat, goblin, and an amulet to carry out</text>
+<text x="400" y="112" class="mono f-ink" font-size="15" font-weight="600" xml:space="preserve">Orders</text>
+<rect x="474" y="94" width="63.1" height="26" rx="3" class="f-paper"/><rect x="474" y="94" width="63.1" height="26" rx="3" class="f-second s-second" fill-opacity="0.16" stroke-width="1.5"/><text x="505.6" y="112.2" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">Right</text>
+<g class="f36-a4"><rect x="474" y="94" width="63.1" height="26" rx="3" class="f-second s-second" fill-opacity=".13" stroke-width="2.6"/></g>
+<rect x="547.1" y="94" width="63.1" height="26" rx="3" class="f-paper"/><rect x="547.1" y="94" width="63.1" height="26" rx="3" class="f-second s-second" fill-opacity="0.16" stroke-width="1.5"/><text x="578.7" y="112.2" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">Right</text>
+<g class="f36-a5"><rect x="547.1" y="94" width="63.1" height="26" rx="3" class="f-second s-second" fill-opacity=".13" stroke-width="2.6"/></g>
+<rect x="620.3" y="94" width="63.1" height="26" rx="3" class="f-paper"/><rect x="620.3" y="94" width="63.1" height="26" rx="3" class="f-second s-second" fill-opacity="0.16" stroke-width="1.5"/><text x="651.9" y="112.2" class="mono f-ink" font-size="15" text-anchor="middle" xml:space="preserve">Right</text>
+<g class="f36-a6"><rect x="620.3" y="94" width="63.1" height="26" rx="3" class="f-second s-second" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="699.4" y="112" class="sans f-muted" font-size="15">one per turn</text>
+<rect x="400" y="142" width="520" height="118" rx="3" class="s-part-t" fill="none" stroke-width="1.5"/><rect x="412" y="134" width="48.1" height="16" rx="0" class="f-paper" stroke="none"/><text x="418" y="147" class="mono f-part-t" font-size="15" font-weight="600" xml:space="preserve">Turn</text>
+<rect x="414" y="160" width="152" height="86" rx="3" class="f-panel"/><rect x="414" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity="0.16" stroke-width="1.5"/>
+<text x="490" y="184" class="mono f-ink" font-size="15" font-weight="600" text-anchor="middle" xml:space="preserve">Phase::Hero</text>
+<text x="490" y="210" class="mono f-soft" font-size="15" text-anchor="middle" xml:space="preserve">hero_acts</text>
+<text x="490" y="231" class="mono f-soft" font-size="15" text-anchor="middle" xml:space="preserve">pick_up</text>
+<path d="M568,203 L576,203" class="s-ink" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="583,203 573,197.5 573,208.5" class="f-ink"/>
+<g class="f36-a7"><rect x="414" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<g class="f36-a8"><rect x="414" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<g class="f36-a9"><rect x="414" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<rect x="584" y="160" width="152" height="86" rx="3" class="f-panel"/><rect x="584" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity="0.16" stroke-width="1.5"/>
+<text x="660" y="184" class="mono f-ink" font-size="15" font-weight="600" text-anchor="middle" xml:space="preserve">Phase::Monsters</text>
+<text x="660" y="210" class="mono f-soft" font-size="15" text-anchor="middle" xml:space="preserve">monsters_act</text>
+<path d="M738,203 L746,203" class="s-ink" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="753,203 743,197.5 743,208.5" class="f-ink"/>
+<g class="f36-a10"><rect x="584" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<g class="f36-a11"><rect x="584" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<g class="f36-a12"><rect x="584" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<rect x="754" y="160" width="152" height="86" rx="3" class="f-panel"/><rect x="754" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity="0.16" stroke-width="1.5"/>
+<text x="830" y="184" class="mono f-ink" font-size="15" font-weight="600" text-anchor="middle" xml:space="preserve">Phase::End</text>
+<text x="830" y="210" class="mono f-soft" font-size="15" text-anchor="middle" xml:space="preserve">count_turn</text>
+<text x="830" y="231" class="mono f-soft" font-size="15" text-anchor="middle" xml:space="preserve">judge</text>
+<g class="f36-a13"><rect x="754" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<g class="f36-a14"><rect x="754" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<g class="f36-a15"><rect x="754" y="160" width="152" height="86" rx="3" class="f-part s-part" fill-opacity=".13" stroke-width="2.6"/></g>
+<text x="400" y="290" class="sans f-muted" font-size="15">a blow, as events</text>
+<rect x="400" y="304" width="112" height="58" rx="3" class="f-panel"/><rect x="400" y="304" width="112" height="58" rx="3" class="f-second s-second" fill-opacity="0.16" stroke-width="1.5"/><text x="456" y="327.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">Attack</text><text x="456" y="348.6" class="sans f-soft" font-size="15" text-anchor="middle">by, on</text>
+<path d="M514,333 L527,333" class="s-ink" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="534,333 524,327.5 524,338.5" class="f-ink"/>
+<rect x="536" y="304" width="112" height="58" rx="3" class="f-panel"/><rect x="536" y="304" width="112" height="58" rx="3" class="f-second s-second" fill-opacity="0.16" stroke-width="1.5"/><text x="592" y="327.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">Hit</text><text x="592" y="348.6" class="sans f-soft" font-size="15" text-anchor="middle">the armour</text>
+<path d="M650,333 L663,333" class="s-ink" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="670,333 660,327.5 660,338.5" class="f-ink"/>
+<rect x="672" y="304" width="112" height="58" rx="3" class="f-panel"/><rect x="672" y="304" width="112" height="58" rx="3" class="f-second s-second" fill-opacity="0.16" stroke-width="1.5"/><text x="728" y="327.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">Hit</text><text x="728" y="348.6" class="sans f-soft" font-size="15" text-anchor="middle">the wearer</text>
+<path d="M786,333 L799,333" class="s-ink" fill="none" stroke-width="1.8" stroke-linejoin="round"/><polygon points="806,333 796,327.5 796,338.5" class="f-ink"/>
+<rect x="808" y="304" width="112" height="58" rx="3" class="f-panel"/><rect x="808" y="304" width="112" height="58" rx="3" class="f-stop s-stop" fill-opacity="0.16" stroke-width="1.5"/><text x="864" y="327.6" class="mono f-ink" font-size="16" font-weight="600" text-anchor="middle" xml:space="preserve">Died</text><text x="864" y="348.6" class="sans f-soft" font-size="15" text-anchor="middle">loot</text>
+</svg>
