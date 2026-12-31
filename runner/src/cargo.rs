@@ -7,7 +7,7 @@ use std::collections::{HashMap, HashSet};
 use std::io::Read;
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
-use std::sync::OnceLock;
+use std::sync::{Mutex, OnceLock};
 use std::time::{Duration, Instant};
 
 use anyhow::{Context, Result};
@@ -58,8 +58,9 @@ fn add_library_path(cmd: &mut Command, exe: &Path) {
     } else {
         "LD_LIBRARY_PATH"
     };
-    let mut paths: Vec<PathBuf> = Vec::new();
-    // `target/debug/x` for plain builds, `target/debug/deps/x` for tests.
+    // Where cargo said it put the shared libraries, first. The two guesses after
+    // that are for a cargo that puts everything in `target/debug` and `deps`.
+    let mut paths: Vec<PathBuf> = LIBRARY_DIRS.lock().map(|dirs| dirs.clone()).unwrap_or_default();
     if let Some(dir) = exe.parent() {
         paths.push(dir.to_path_buf());
         paths.push(dir.join("deps"));
@@ -137,12 +138,34 @@ fn run_cargo(root: &Path, package: &str, bins: &[String], tests: bool, opts: Bui
     Ok(build)
 }
 
+/// The directories of the shared libraries that cargo reported building. Cargo
+/// has changed where it puts them, so the runner reads the places and does not
+/// guess them.
+static LIBRARY_DIRS: Mutex<Vec<PathBuf>> = Mutex::new(Vec::new());
+
+fn note_shared_libraries(msg: &Value) {
+    let Some(files) = msg["filenames"].as_array() else {
+        return;
+    };
+    for file in files.iter().filter_map(Value::as_str).map(Path::new) {
+        let shared = matches!(file.extension().and_then(|e| e.to_str()), Some("so" | "dylib" | "dll"));
+        if let (true, Some(dir), Ok(mut dirs)) = (shared, file.parent(), LIBRARY_DIRS.lock())
+            && !dirs.iter().any(|known| known == dir)
+        {
+            dirs.push(dir.to_path_buf());
+        }
+    }
+}
+
 fn parse_messages(stdout: &str, build: &mut Build) {
     let mut seen = HashSet::new();
     for line in stdout.lines() {
         let Ok(msg) = serde_json::from_str::<Value>(line) else {
             continue;
         };
+        if msg["reason"] == "compiler-artifact" {
+            note_shared_libraries(&msg);
+        }
         let Some(target) = msg["target"]["name"].as_str() else {
             continue;
         };
@@ -267,6 +290,22 @@ pub fn check_exercise(root: &Path, ex: ExerciseRef<'_>, opts: BuildOptions) -> R
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn notes_where_shared_libraries_are() {
+        let stdout = concat!(
+            r#"{"reason":"compiler-artifact","target":{"name":"bevy_dylib","kind":["dylib"]},"filenames":["/t/build/bevy_dylib/abc/out/libbevy_dylib.so"]}"#,
+            "
+",
+            r#"{"reason":"compiler-artifact","target":{"name":"serde","kind":["lib"]},"filenames":["/t/elsewhere/libserde.rlib"]}"#,
+            "
+",
+        );
+        parse_messages(stdout, &mut Build::default());
+        let dirs = LIBRARY_DIRS.lock().unwrap();
+        assert!(dirs.contains(&PathBuf::from("/t/build/bevy_dylib/abc/out")));
+        assert!(!dirs.contains(&PathBuf::from("/t/elsewhere")));
+    }
 
     #[test]
     fn parses_artifacts_and_errors_per_bin() {
